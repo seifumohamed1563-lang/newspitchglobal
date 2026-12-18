@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NewsPitchGlobal</title>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --surface: #141821;
+      --surface-2: #1c2230;
+      --text: #f3f5f8;
+      --muted: #9aa4b2;
+      --accent: #e11d48;
+      --accent-2: #2563eb;
+      --border: rgba(255,255,255,0.09);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      padding-bottom: 76px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(11,13,18,0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 14px;
+    }
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 18px;
+    }
+    .live-pill {
+      background: var(--accent);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+      letter-spacing: 0.04em;
+    }
+    .actions-top {
+      display: flex;
+      gap: 6px;
+    }
+    .icon-btn {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .search-box {
+      margin-top: 10px;
+      width: 100%;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 14px;
+      outline: none;
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 14px;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: #fff;
+      color: #0b0d12;
+      border-color: #fff;
+    }
+    .status-bar {
+      padding: 0 14px 8px;
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    main {
+      padding: 0 14px;
+      display: grid;
+      gap: 12px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+    }
+    .meta {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .title {
+      margin: 0 0 6px;
+      font-size: 17px;
+      line-height: 1.35;
+      font-weight: 700;
+    }
+    .desc {
+      margin: 0 0 12px;
+      color: #cbd5e1;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 7px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .btn.active {
+      background: var(--accent-2);
+      border-color: var(--accent-2);
+      color: #fff;
+    }
+    .reader-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.8);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 50;
+    }
+    .reader-modal.open { display: flex; }
+    .reader-box {
+      width: 100%;
+      max-width: 640px;
+      max-height: 85vh;
+      overflow: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    nav.bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(11,13,18,0.96);
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding: 8px 6px;
+      z-index: 30;
+    }
+    .nav-item {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 4px;
+      cursor: pointer;
+    }
+    .nav-item.active { color: #fff; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <div class="brand">
+        <span class="live-pill">LIVE</span>
+        <span>NewsPitchGlobal</span>
+      </div>
+      <div class="actions-top">
+        <button class="icon-btn" id="refreshBtn" type="button">↻ Sync</button>
+      </div>
+    </div>
+    <input class="search-box" id="searchInput" type="search" placeholder="Search news, sports, videos, channels..." />
+  </header>
+
+  <div class="tabs" id="categoryTabs">
+    <button class="tab active" data-cat="all" type="button">All</button>
+    <button class="tab" data-cat="news" type="button">News</button>
+    <button class="tab" data-cat="sports" type="button">Sports</button>
+    <button class="tab" data-cat="videos" type="button">Videos</button>
+    <button class="tab" data-cat="live" type="button">Live</button>
+    <button class="tab" data-cat="saved" type="button">Saved</button>
+  </div>
+
+  <div class="status-bar">
+    <span id="sourceLabel">Source: initializing...</span>
+    <span id="countLabel">0 items</span>
+  </div>
+
+  <main id="feedContainer"></main>
+
+  <div class="reader-modal" id="readerModal">
+    <div class="reader-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+        <strong id="readerSource">Article</strong>
+        <button class="btn" id="closeReader" type="button">Close</button>
+      </div>
+      <h2 id="readerTitle" style="margin:0 0 10px;font-size:20px;"></h2>
+      <p id="readerBody" style="color:#cbd5e1;line-height:1.6;"></p>
+      <a id="readerLink" class="btn primary" target="_blank" rel="noopener noreferrer">Open Original</a>
+    </div>
+  </div>
+
+  <nav class="bottom-nav">
+    <button class="nav-item active" data-nav="home" type="button">Home</button>
+    <button class="nav-item" data-nav="videos" type="button">Videos</button>
+    <button class="nav-item" data-nav="live" type="button">Live</button>
+    <button class="nav-item" data-nav="saved" type="button">Saved</button>
+  </nav>
+
+  <script>
+    const API_FEED_URL = "https://seifumohamed9014.workers.dev/api/feed";
+    const FALLBACK_FEED_URL = "./feed.json";
+    const FALLBACK_LIVE_URL = "./live.json";
+
+    const state = {
+      items: [],
+      liveItems: [],
+      category: "all",
+      query: "",
+      isSyncing: false,
+      likes: JSON.parse(localStorage.getItem("npg_likes") || "{}"),
+      saved: JSON.parse(localStorage.getItem("npg_saved") || "{}"),
+      subs: JSON.parse(localStorage.getItem("npg_subs") || "{}")
+    };
+
+    const feedContainer = document.getElementById("feedContainer");
+    const sourceLabel = document.getElementById("sourceLabel");
+    const countLabel = document.getElementById("countLabel");
+    const searchInput = document.getElementById("searchInput");
+
+    function savePrefs() {
+      localStorage.setItem("npg_likes", JSON.stringify(state.likes));
+      localStorage.setItem("npg_saved", JSON.stringify(state.saved));
+      localStorage.setItem("npg_subs", JSON.stringify(state.subs));
+    }
+
+    async function fetchJsonSafe(url, timeoutMs = 8000) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      try {
+        const res = await fetch(url, {
+          signal: controller.signal,
+          headers: { "Accept": "application/json" }
+        });
+        if (!res.ok) return null;
+        return await res.json();
+      } catch {
+        return null;
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+
+    function normalizeItems(raw) {
+      const list = Array.isArray(raw) ? raw : (Array.isArray(raw?.items) ? raw.items : []);
+      return list.map((it, idx) => ({
+        id: String(it.id || it.url || it.link || it.title || idx),
+        title: it.title || "Untitled",
+        summary: it.summary || it.description || "Open in-app reader for details.",
+        source: it.source || it.channel || "NewsPitchGlobal",
+        published: it.published || it.pubDate || it.updated_at || "",
+        category: String(it.category || (it.video || it.youtube ? "videos" : "news")).toLowerCase(),
+        url: it.url || it.link || "#"
+      }));
+    }
+
+    async function syncAllFeeds() {
+      if (state.isSyncing) return;
+      state.isSyncing = true;
+      sourceLabel.textContent = "Source: syncing...";
+
+      try {
+        // 1) Primary API feed
+        const apiData = await fetchJsonSafe(API_FEED_URL);
+        let items = normalizeItems(apiData);
+        let origin = "Worker /api/feed";
+
+        // 2) Fallback to static feed.json if API empty/unreachable
+        if (items.length === 0) {
+          const localFeed = await fetchJsonSafe(FALLBACK_FEED_URL);
+          const localItems = normalizeItems(localFeed);
+          if (localItems.length > 0) {
+            items = localItems;
+            origin = "feed.json fallback";
+          }
+        }
+
+        // 3) Cached items last resort
+        if (items.length === 0) {
+          const cached = JSON.parse(localStorage.getItem("npg_cache_items") || "[]");
+          if (cached.length > 0) {
+            items = cached;
+            origin = "Local cache";
+          }
+        } else {
+          localStorage.setItem("npg_cache_items", JSON.stringify(items.slice(0, 120)));
+        }
+
+        state.items = items;
+        sourceLabel.textContent = `Source: ${origin}`;
+
+        // 4) Isolated live feed (never blocks main items)
+        const liveData = await fetchJsonSafe(FALLBACK_LIVE_URL);
+        state.liveItems = normalizeItems(liveData);
+
+        render();
+      } finally {
+        state.isSyncing = false;
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, s => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[s]));
+    }
+
+    function getFilteredItems() {
+      const q = state.query.trim().toLowerCase();
+      let pool = state.category === "live" ? state.liveItems : state.items;
+
+      if (state.category === "saved") {
+        pool = state.items.filter(it => Boolean(state.saved[it.id]));
+      } else if (state.category === "videos") {
+        pool = state.items.filter(it => it.category.includes("video"));
+      } else if (state.category === "sports") {
+        pool = state.items.filter(it => it.category.includes("sport"));
+      } else if (state.category === "news") {
+        pool = state.items.filter(it => !it.category.includes("video"));
+      }
+
+      if (!q) return pool;
+      return pool.filter(it =>
+        `${it.title} ${it.source} ${it.summary} ${it.category}`.toLowerCase().includes(q)
+      );
+    }
+
+    function render() {
+      const list = getFilteredItems();
+      countLabel.textContent = `${list.length} items`;
+
+      if (list.length === 0) {
+        feedContainer.innerHTML = `<div class="card"><p class="desc" style="margin:0;">No items match this view yet. Tap Sync or check feed.json.</p></div>`;
+        return;
+      }
+
+      feedContainer.innerHTML = list.map(it => {
+        const liked = Boolean(state.likes[it.id]);
+        const saved = Boolean(state.saved[it.id]);
+        const subbed = Boolean(state.subs[it.source]);
+        return `
+          <article class="card" data-id="${escapeHtml(it.id)}">
+            <div class="meta">${escapeHtml(it.source)}${it.published ? " · " + escapeHtml(it.published) : ""}</div>
+            <h3 class="title">${escapeHtml(it.title)}</h3>
+            <p class="desc">${escapeHtml(it.summary)}</p>
+            <div class="card-actions">
+              <button class="btn primary" data-act="read" type="button">Read</button>
+              <button class="btn ${liked ? "active" : ""}" data-act="like" type="button">👍 Like ${liked ? 1 : 0}</button>
+              <button class="btn ${subbed ? "active" : ""}" data-act="sub" type="button">${subbed ? "Subscribed" : "Subscribe"}</button>
+              <button class="btn ${saved ? "active" : ""}" data-act="save" type="button">${saved ? "Saved" : "Save"}</button>
+              <button class="btn" data-act="share" type="button">↗ Share</button>
+              <a class="btn" href="${escapeHtml(it.url)}" download>↓ Download</a>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    feedContainer.addEventListener("click", async (e) => {
+      const btn = e.target.closest("[data-act]");
+      if (!btn) return;
+      const card = e.target.closest(".card");
+      const id = card?.dataset.id;
+      const item = [...state.items, ...state.liveItems].find(x => x.id === id);
+      if (!item) return;
+
+      const act = btn.dataset.act;
+      if (act === "like") {
+        state.likes[id] = !state.likes[id];
+        savePrefs();
+        render();
+      } else if (act === "save") {
+        state.saved[id] = !state.saved[id];
+        savePrefs();
+        render();
+      } else if (act === "sub") {
+        state.subs[item.source] = !state.subs[item.source];
+        savePrefs();
+        render();
+      } else if (act === "read") {
+        document.getElementById("readerSource").textContent = item.source;
+        document.getElementById("readerTitle").textContent = item.title;
+        document.getElementById("readerBody").textContent = item.summary;
+        const link = document.getElementById("readerLink");
+        link.href = item.url;
+        document.getElementById("readerModal").classList.add("open");
+      } else if (act === "share") {
+        if (navigator.share) {
+          await navigator.share({ title: item.title, url: item.url }).catch(() => {});
+        } else {
+          await navigator.clipboard?.writeText(item.url).catch(() => {});
+          btn.textContent = "Copied";
+        }
+      }
+    });
+
+    document.getElementById("closeReader").addEventListener("click", () => {
+      document.getElementById("readerModal").classList.remove("open");
+    });
+
+    document.getElementById("categoryTabs").addEventListener("click", (e) => {
+      const tab = e.target.closest(".tab");
+      if (!tab) return;
+      state.category = tab.dataset.cat;
+      document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === tab));
+      render();
+    });
+
+    document.querySelector(".bottom-nav").addEventListener("click", (e) => {
+      const nav = e.target.closest(".nav-item");
+      if (!nav) return;
+      const mode = nav.dataset.nav;
+      state.category = mode === "home" ? "all" : mode;
+      document.querySelectorAll(".nav-item").forEach(n => n.classList.toggle("active", n === nav));
+      document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.dataset.cat === state.category));
+      render();
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      state.query = e.target.value;
+      render();
+    });
+
+    document.getElementById("refreshBtn").addEventListener("click", syncAllFeeds);
+
+    syncAllFeeds();
+    setInterval(syncAllFeeds, 60000);
+  </script>
+</body>
+</html>
