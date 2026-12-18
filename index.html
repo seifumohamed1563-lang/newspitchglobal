@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="manifest" href="manifest.json" />
+  <title>NewsPitchGlobal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; padding-bottom: 84px; }
+    header { padding: 12px 14px; background: #1e293b; position: sticky; top: 0; z-index: 20; border-bottom: 1px solid #334155; }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+    h1 { margin: 0; font-size: 19px; white-space: nowrap; }
+    #search { flex: 1; max-width: 260px; padding: 8px 12px; border-radius: 999px; border: 1px solid #475569; background: #0f172a; color: #fff; font-size: 13px; }
+    .controls { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }
+    .controls::-webkit-scrollbar { display: none; }
+    button { padding: 7px 13px; border: none; border-radius: 999px; background: #334155; color: #fff; cursor: pointer; font-size: 13px; white-space: nowrap; }
+    button.primary, button.active { background: #22c55e; color: #052e16; font-weight: 700; }
+    button.danger { background: #ef4444; color: #fff; font-weight: 600; }
+    input, select, textarea { padding: 10px 12px; border-radius: 10px; border: 1px solid #475569; background: #0f172a; color: #fff; font-size: 14px; width: 100%; }
+    .live-strip { display: flex; gap: 10px; overflow-x: auto; padding: 12px 14px 4px; }
+    .live-card { min-width: 235px; background: #1e293b; border: 1px solid #ef4444; border-radius: 12px; padding: 10px; text-decoration: none; color: inherit; flex-shrink: 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; padding: 12px 14px 20px; }
+    .card { background: #1e293b; border-radius: 14px; overflow: hidden; border: 1px solid #334155; display: flex; flex-direction: column; }
+    .card img, .card video, .card iframe { width: 100%; height: 205px; object-fit: cover; background: #000; border: 0; display: block; }
+    .info { padding: 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .meta-row { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+    .meta { font-size: 11px; color: #22c55e; text-transform: uppercase; font-weight: 700; }
+    .meta.live { color: #f87171; }
+    .time { font-size: 11px; color: #94a3b8; }
+    .title { font-size: 15px; line-height: 1.4; font-weight: 700; color: #f8fafc; text-decoration: none; }
+    .sub { font-size: 13px; color: #cbd5e1; line-height: 1.4; }
+    .bar { display: flex; justify-content: space-between; gap: 6px; padding: 8px 12px; border-top: 1px solid #334155; background: #172033; }
+    .bar button { background: transparent; border-radius: 8px; padding: 6px 8px; font-size: 12px; color: #cbd5e1; flex: 1; }
+    .bar button.liked { color: #4ade80; font-weight: 700; }
+    .bar button.saved { color: #facc15; font-weight: 700; }
+    .load-wrap { text-align: center; padding: 0 14px 20px; }
+
+    .profile-fab {
+      position: fixed;
+      left: 16px;
+      bottom: 16px;
+      z-index: 40;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: #22c55e;
+      color: #052e16;
+      font-weight: 800;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.45);
+    }
+
+    .full-page {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: #0f172a;
+      overflow-y: auto;
+      padding: 16px;
+    }
+    .page-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #334155;
+    }
+    .panel {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 18px;
+      max-width: 520px;
+      margin: 0 auto 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: #22c55e;
+      color: #052e16;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      font-weight: 800;
+    }
+    .code-box {
+      background: #0f172a;
+      border: 1px dashed #22c55e;
+      border-radius: 10px;
+      padding: 10px;
+      text-align: center;
+      font-size: 14px;
+      color: #4ade80;
+    }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .modal-bg { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.78); z-index: 70; align-items: center; justify-content: center; padding: 16px; }
+    .modal { background: #1e293b; padding: 18px; border-radius: 14px; width: 100%; max-width: 440px; max-height: 85vh; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; border: 1px solid #334155; }
+    .comment-item { background: #0f172a; border: 1px solid #334155; border-radius: 10px; padding: 8px 10px; font-size: 13px; }
+    .comment-author { font-size: 11px; color: #22c55e; font-weight: 700; margin-bottom: 3px; }
+    label { font-size: 12px; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top">
+      <h1>NewsPitchGlobal</h1>
+      <input id="search" type="search" placeholder="Search news, team, video..." oninput="resetRender()" />
+    </div>
+    <div class="controls">
+      <button class="cat active" onclick="setCat('all', this)">All</button>
+      <button class="cat" onclick="setCat('live', this)">Live</button>
+      <button class="cat" onclick="setCat('news', this)">News</button>
+      <button class="cat" onclick="setCat('sports', this)">Sports</button>
+      <button class="cat" onclick="setCat('video', this)">Videos</button>
+      <button class="cat" onclick="setCat('community', this)">Community</button>
+      <button class="cat" onclick="setCat('tech', this)">Tech</button>
+      <button class="cat" onclick="setCat('saved', this)">Saved</button>
+    </div>
+  </header>
+
+  <section class="live-strip" id="liveStrip"></section>
+  <main class="grid" id="feed"></main>
+  <div class="load-wrap">
+    <button id="loadMoreBtn" onclick="loadMore()" style="display:none;">Load More</button>
+  </div>
+
+  <button class="profile-fab" onclick="openProfilePage()">
+    <span>👤</span>
+    <span id="fabText">Profile</span>
+  </button>
+
+  <div class="full-page" id="profilePage">
+    <div class="page-head">
+      <h2 style="margin:0;">Profile</h2>
+      <button onclick="closeProfilePage()">← Back to App</button>
+    </div>
+
+    <div class="panel" id="registerPanel">
+      <h3 style="margin:0;">Create Account / Register</h3>
+      <div>
+        <label>Full Name</label>
+        <input id="regName" placeholder="Maqaa guutuu" />
+      </div>
+      <div>
+        <label>Username</label>
+        <input id="regUsername" placeholder="@username" />
+      </div>
+      <div>
+        <label>Country</label>
+        <select id="regCountry">
+          <option value="">Select Country</option>
+          <option>Ethiopia</option><option>Kenya</option><option>Nigeria</option>
+          <option>South Africa</option><option>Egypt</option><option>United States</option>
+          <option>United Kingdom</option><option>Canada</option><option>Germany</option>
+          <option>France</option><option>Spain</option><option>Italy</option>
+          <option>Brazil</option><option>India</option><option>Saudi Arabia</option>
+          <option>UAE</option><option>Qatar</option><option>Other</option>
+        </select>
+      </div>
+      <div>
+        <label>Email</label>
+        <input id="regEmail" type="email" placeholder="you@example.com" />
+      </div>
+      <div>
+        <label>Password</label>
+        <input id="regPass" type="password" placeholder="••••••••" />
+      </div>
+      <button class="primary" onclick="sendVerificationCode()">Send Verification Code</button>
+
+      <div id="verifyStep" style="display:none; flex-direction:column; gap:10px;">
+        <div class="code-box" id="codeHint"></div>
+        <input id="regCode" inputmode="numeric" maxlength="6" placeholder="Enter 6-digit verification code" />
+        <button class="primary" onclick="verifyAndFinish()">Verify & Enter App</button>
+      </div>
+    </div>
+
+    <div class="panel" id="accountPanel" style="display:none;">
+      <div style="display:flex; align-items:center; gap:14px;">
+        <div class="avatar" id="profAvatar">U</div>
+        <div>
+          <div style="font-size:18px; font-weight:800;" id="profName"></div>
+          <div style="font-size:13px; color:#22c55e;" id="profUser"></div>
+          <div style="font-size:12px; color:#94a3b8;" id="profMeta"></div>
+        </div>
+      </div>
+
+      <hr style="border:none; border-top:1px solid #334155; width:100%;" />
+
+      <h3 style="margin:0;">+ Post Something New</h3>
+      <input id="postTitle" placeholder="Mataduree / Title..." />
+      <select id="postCat">
+        <option value="community">Community</option>
+        <option value="news">News</option>
+        <option value="sports">Sports</option>
+        <option value="video">Video</option>
+        <option value="tech">Tech</option>
+      </select>
+      <input id="postVideo" placeholder="YouTube or .mp4 URL (optional)" />
+      <input id="postImage" placeholder="Image URL (optional)" />
+      <textarea id="postBody" rows="3" placeholder="Ibsa gabaabaa..."></textarea>
+      <button class="primary" onclick="publishPost()">Publish Post</button>
+
+      <hr style="border:none; border-top:1px solid #334155; width:100%;" />
+
+      <button class="danger" onclick="logoutUser()">Logout</button>
+    </div>
+  </div>
+
+  <div class="modal-bg" id="commentModal">
+    <div class="modal">
+      <h3 style="margin:0;">Comments</h3>
+      <div id="commentList" style="display:flex;flex-direction:column;gap:8px;"></div>
+      <textarea id="commentInput" rows="2" placeholder="Yaada kee barreessi..."></textarea>
+      <div class="row" style="justify-content:flex-end;">
+        <button onclick="closeModal('commentModal')">Close</button>
+        <button class="primary" onclick="submitComment()">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PAGE_SIZE = 36;
+    let rssItems = [];
+    let liveMatches = [];
+    let currentCat = "all";
+    let visibleCount = PAGE_SIZE;
+    let activeCommentId = null;
+    let pendingUser = null;
+    let pendingCode = "";
+
+    const readJSON = (k, def) => {
+      try { return JSON.parse(localStorage.getItem(k) || JSON.stringify(def)); } catch { return def; }
+    };
+    const writeJSON = (k, v) => localStorage.setItem(k, JSON.stringify(v));
+
+    const getUser = () => readJSON("npg_user", null);
+    const getPosts = () => readJSON("npg_posts", []);
+    const getLikes = () => readJSON("npg_likes", {});
+    const getSaved = () => readJSON("npg_saved", []);
+    const getComments = () => readJSON("npg_comments", {});
+
+    function itemId(item) {
+      return item.id || btoa(unescape(encodeURIComponent(`${item.source}|${item.title}|${item.url || ""}`))).slice(0, 24);
+    }
+
+    function timeAgo(ts) {
+      if (!ts) return "";
+      const s = Math.max(1, Math.floor(Date.now() / 1000 - ts));
+      if (s < 60) return `${s}s`;
+      if (s < 3600) return `${Math.floor(s / 60)}m`;
+      if (s < 86400) return `${Math.floor(s / 3600)}h`;
+      return `${Math.floor(s / 86400)}d`;
+    }
+
+    function openProfilePage() {
+      renderProfileState();
+      document.getElementById("profilePage").style.display = "block";
+    }
+    function closeProfilePage() {
+      document.getElementById("profilePage").style.display = "none";
+    }
+    function openModal(id) { document.getElementById(id).style.display = "flex"; }
+    function closeModal(id) { document.getElementById(id).style.display = "none"; }
+
+    function renderProfileState() {
+      const u = getUser();
+      document.getElementById("fabText").textContent = u ? u.username : "Profile";
+      document.getElementById("registerPanel").style.display = u ? "none" : "flex";
+      document.getElementById("accountPanel").style.display = u ? "flex" : "none";
+      if (u) {
+        document.getElementById("profAvatar").textContent = (u.name || "U")[0].toUpperCase();
+        document.getElementById("profName").textContent = u.name;
+        document.getElementById("profUser").textContent = u.username;
+        document.getElementById("profMeta").textContent = `${u.country} • ${u.email}`;
+      }
+    }
+
+    function sendVerificationCode() {
+      const name = document.getElementById("regName").value.trim();
+      let username = document.getElementById("regUsername").value.trim();
+      const country = document.getElementById("regCountry").value;
+      const email = document.getElementById("regEmail").value.trim();
+      const pass = document.getElementById("regPass").value.trim();
+      if (!name || !username || !country || !email || !pass) {
+        return alert("Maaloo ulaagaalee hunda guuti.");
+      }
+      if (!username.startsWith("@")) username = "@" + username;
+      pendingUser = { name, username, country, email, verified: true };
+      pendingCode = String(Math.floor(100000 + Math.random() * 900000));
+      document.getElementById("codeHint").textContent = `Verification Code: ${pendingCode}`;
+      document.getElementById("verifyStep").style.display = "flex";
+    }
+
+    function verifyAndFinish() {
+      const entered = document.getElementById("regCode").value.trim();
+      if (entered !== pendingCode) return alert("Verification code sirrii miti.");
+      writeJSON("npg_user", pendingUser);
+      pendingUser = null;
+      pendingCode = "";
+      document.getElementById("verifyStep").style.display = "none";
+      ["regName","regUsername","regEmail","regPass","regCode"].forEach(id => document.getElementById(id).value = "");
+      document.getElementById("regCountry").value = "";
+      renderProfileState();
+      renderFeed();
+      closeProfilePage();
+    }
+
+    function logoutUser() {
+      localStorage.removeItem("npg_user");
+      renderProfileState();
+      renderFeed();
+      closeProfilePage();
+    }
+
+    function toEmbed(url) {
+      if (!url) return "";
+      if (url.includes("youtube.com/embed/")) return url;
+      if (url.includes("youtube.com/watch?v=")) return `https://www.youtube.com/embed/${url.split("v=")[1].split("&")[0]}`;
+      if (url.includes("youtu.be/")) return `https://www.youtube.com/embed/${url.split("youtu.be/")[1].split("?")[0]}`;
+      return url;
+    }
+
+    function publishPost() {
+      const u = getUser();
+      const title = document.getElementById("postTitle").value.trim();
+      if (!u || !title) return alert("Mataduree barreessi.");
+      const rawVid = document.getElementById("postVideo").value.trim();
+      const post = {
+        id: "p_" + Date.now(),
+        authorEmail: u.email,
+        category: document.getElementById("postCat").value,
+        source: `${u.name} (${u.country})`,
+        title,
+        body: document.getElementById("postBody").value.trim(),
+        image: document.getElementById("postImage").value.trim(),
+        video: toEmbed(rawVid),
+        url: rawVid || "#",
+        ts: Date.now() / 1000
+      };
+      const posts = getPosts();
+      posts.unshift(post);
+      writeJSON("npg_posts", posts);
+      ["postTitle","postVideo","postImage","postBody"].forEach(id => document.getElementById(id).value = "");
+      currentCat = "all";
+      document.querySelectorAll(".cat").forEach((b, i) => b.classList.toggle("active", i === 0));
+      resetRender();
+      closeProfilePage();
+    }
+
+    function toggleLike(id) {
+      const likes = getLikes();
+      const entry = likes[id] || { count: 0, me: false };
+      entry.me = !entry.me;
+      entry.count = Math.max(0, entry.count + (entry.me ? 1 : -1));
+      likes[id] = entry;
+      writeJSON("npg_likes", likes);
+      renderFeed();
+    }
+
+    function toggleSave(id) {
+      let saved = getSaved();
+      saved = saved.includes(id) ? saved.filter(x => x !== id) : [...saved, id];
+      writeJSON("npg_saved", saved);
+      renderFeed();
+    }
+
+    function openComments(id) {
+      activeCommentId = id;
+      renderComments();
+      openModal("commentModal");
+    }
+
+    function renderComments() {
+      const list = getComments()[activeCommentId] || [];
+      document.getElementById("commentList").innerHTML = list.map(c => `
+        <div class="comment-item">
+          <div class="comment-author">${c.author} • ${timeAgo(c.ts)}</div>
+          <div>${c.text}</div>
+        </div>
+      `).join("") || "<div class='sub'>Yaada jalqabaa barreessi.</div>";
+    }
+
+    function submitComment() {
+      const u = getUser();
+      if (!u) { closeModal("commentModal"); return openProfilePage(); }
+      const text = document.getElementById("commentInput").value.trim();
+      if (!text || !activeCommentId) return;
+      const all = getComments();
+      all[activeCommentId] = all[activeCommentId] || [];
+      all[activeCommentId].push({ author: u.name, text, ts: Date.now() / 1000 });
+      writeJSON("npg_comments", all);
+      document.getElementById("commentInput").value = "";
+      renderComments();
+      renderFeed();
+    }
+
+    async function shareItem(title, url) {
+      const shareUrl = url && url !== "#" ? url : location.href;
+      if (navigator.share) {
+        try { await navigator.share({ title, url: shareUrl }); return; } catch {}
+      }
+      if (navigator.clipboard) await navigator.clipboard.writeText(shareUrl);
+      alert("Link copy ta'eera!");
+    }
+
+    function deletePost(id) {
+      writeJSON("npg_posts", getPosts().filter(p => p.id !== id));
+      renderFeed();
+    }
+
+    function setCat(cat, btn) {
+      currentCat = cat;
+      document.querySelectorAll(".cat").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      resetRender();
+    }
+    function resetRender() { visibleCount = PAGE_SIZE; renderFeed(); }
+    function loadMore() { visibleCount += PAGE_SIZE; renderFeed(); }
+
+    function mediaHTML(item) {
+      if (item.video) {
+        if (item.video.includes("youtube.com/embed")) {
+          return `<iframe src="${item.video}" allowfullscreen loading="lazy"></iframe>`;
+        }
+        return `<video src="${item.video}" controls preload="none"></video>`;
+      }
+      if (item.image) return `<img src="${item.image}" alt="" loading="lazy">`;
+      return "";
+    }
+
+    function renderLiveStrip() {
+      const el = document.getElementById("liveStrip");
+      el.innerHTML = liveMatches.slice(0, 15).map(m => `
+        <a class="live-card" href="${m.url}" target="_blank" rel="noopener">
+          <div class="meta live">LIVE • ${m.sport} • ${m.source}</div>
+          <div style="font-size:13px;font-weight:600;margin-top:4px;">${m.title}</div>
+        </a>
+      `).join("");
+    }
+
+    function normalizeCat(cat) {
+      if (cat === "world" || cat === "africa") return "news";
+      return cat;
+    }
+
+    function renderFeed() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      const user = getUser();
+      const likes = getLikes();
+      const saved = getSaved();
+      const comments = getComments();
+
+      const liveAsItems = liveMatches.map(m => ({
+        category: "live",
+        source: m.source,
+        title: m.title,
+        url: m.url,
+        image: m.image,
+        ts: m.ts
+      }));
+
+      const all = currentCat === "live"
+        ? liveAsItems
+        : [...getPosts(), ...rssItems].sort((a, b) => (b.ts || 0) - (a.ts || 0));
+
+      const filtered = all.filter(item => {
+        const id = itemId(item);
+        const cat = normalizeCat(item.category);
+        const catOk = currentCat === "all" || currentCat === "live"
+          ? true
+          : currentCat === "saved"
+            ? saved.includes(id)
+            : cat === currentCat;
+        const txtOk = !q || `${item.title} ${item.source} ${cat} ${item.body || ""}`.toLowerCase().includes(q);
+        return catOk && txtOk;
+      });
+
+      const slice = filtered.slice(0, visibleCount);
+      document.getElementById("feed").innerHTML = slice.map(item => {
+        const id = itemId(item);
+        const lk = likes[id] || { count: 0, me: false };
+        const cmCount = (comments[id] || []).length;
+        const isSaved = saved.includes(id);
+        const canDelete = user && item.authorEmail && item.authorEmail === user.email;
+        const displayCat = normalizeCat(item.category);
+
+        return `
+          <article class="card">
+            ${mediaHTML(item)}
+            <div class="info">
+              <div class="meta-row">
+                <span class="meta ${displayCat === 'live' ? 'live' : ''}">${displayCat} • ${item.source}</span>
+                <span class="time">${timeAgo(item.ts)}</span>
+              </div>
+              <a class="title" href="${item.url || '#'}" target="${item.url && item.url !== '#' ? '_blank' : '_self'}" rel="noopener">${item.title}</a>
+              ${item.body ? `<div class="sub">${item.body}</div>` : ""}
+            </div>
+            <div class="bar">
+              <button class="${lk.me ? 'liked' : ''}" onclick="toggleLike('${id}')">👍 ${lk.count}</button>
+              <button onclick="openComments('${id}')">💬 ${cmCount}</button>
+              <button onclick="shareItem(${JSON.stringify(item.title)}, ${JSON.stringify(item.url || '')})">↗ Share</button>
+              <button class="${isSaved ? 'saved' : ''}" onclick="toggleSave('${id}')">${isSaved ? '★ Saved' : '☆ Save'}</button>
+              ${canDelete ? `<button onclick="deletePost('${item.id}')">🗑</button>` : ""}
+            </div>
+          </article>
+        `;
+      }).join("") || "<p style='padding:14px;color:#94a3b8;'>No stories yet.</p>";
+
+      document.getElementById("loadMoreBtn").style.display = filtered.length > visibleCount ? "inline-block" : "none";
+    }
+
+    async function syncAll() {
+      const bust = "?t=" + Date.now();
+      try {
+        const [liveRes, feedRes] = await Promise.all([
+          fetch("live.json" + bust).then(r => r.ok ? r.json() : null).catch(() => null),
+          fetch("feed.json" + bust).then(r => r.ok ? r.json() : null).catch(() => null),
+        ]);
+        if (liveRes?.matches) { liveMatches = liveRes.matches; renderLiveStrip(); }
+        if (feedRes?.items) rssItems = feedRes.items;
+        renderFeed();
+      } catch {}
+    }
+
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+    renderProfileState();
+    syncAll();
+    setInterval(syncAll, 20000);
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) syncAll(); });
+  </script>
+</body>
+</html>
