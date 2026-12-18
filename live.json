@@ -1,7 +1,448 @@
 {
   "app": "NewsPitchGlobal",
-  "updated_at": "2026-12-18T13:23:08.511330+00:00",
+  "updated_at": "2026-12-18T18:13:33.738461+00:00",
   "matches": [
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "England's £2m-man Baker backs up 'remarkable' IPL price tag",
+      "url": "https://www.skysports.com/cricket/news/12040/13625393/england-bowler-sonny-baker-backs-up-absolutely-remarkable-2m-ipl-price-tag-with-strong-display-vs-south-africa",
+      "published": "Fri, 18 Dec 2026 17:45:00 GMT",
+      "ts": 1797615900.0,
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-sonny-baker-england_7436477.jpg?20261218122355"
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Pochettino: Transfers not 'the only way' to save Man United",
+      "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
+      "published": "Fri, 18 Dec 2026 12:44:55 EST",
+      "ts": 1797615895.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "After seeing NFL in Spain, LaLiga wants beer ban lifted at venues",
+      "url": "https://www.espn.com/soccer/story/_/id/50817093/beer-barcelona-real-madrid-laliga",
+      "published": "Fri, 18 Dec 2026 12:44:55 EST",
+      "ts": 1797615895.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Third wave of Women's World Cup ticket sales to start; final sells out",
+      "url": "https://www.espn.com/soccer/story/_/id/50819231/third-wave-ticket-sales-women-world-cup-starts-dec-21",
+      "published": "Fri, 18 Dec 2026 12:44:55 EST",
+      "ts": 1797615895.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Tevez: 'Special' Messi told me 'I'll be there' for farewell",
+      "url": "https://www.espn.com/soccer/story/_/id/50817002/carlos-tevez-lionel-messi-farewell",
+      "published": "Fri, 18 Dec 2026 12:44:55 EST",
+      "ts": 1797615895.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Flick: Barcelona hopeful Lamine Yamal can make January return from injury",
+      "url": "https://www.espn.com/soccer/story/_/id/50817947/barcelona-hopeful-lamine-yamal-january-return-hansi-flick",
+      "published": "Fri, 18 Dec 2026 12:44:55 EST",
+      "ts": 1797615895.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Chalamet vs. Colwill: Dune star talks Gomez pic, love for 'villains' Chelsea",
+      "url": "https://www.espn.com/soccer/story/_/id/50818148/timothee-chalamet-levi-colwill-chelsea",
+      "published": "Fri, 18 Dec 2026 12:44:55 EST",
+      "ts": 1797615895.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Endrick asks for January exit from Madrid: 'I want to leave, to get minutes'",
+      "url": "https://www.espn.com/soccer/story/_/id/50812794/endrick-real-madrid-january-transfer",
+      "published": "Fri, 18 Dec 2026 12:44:55 EST",
+      "ts": 1797615895.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Hull City under investigation by Independent Football Regulator",
+      "url": "https://www.skysports.com/football/news/12040/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach",
+      "published": "Fri, 18 Dec 2026 17:27:00 GMT",
+      "ts": 1797614820.0,
+      "image": "https://e2.365dm.com/26/02/1920x1080/skysports-hull-chelsea_7164540.jpg?20260213222414"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 17:19:03 GMT",
+      "ts": 1797614343.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg"
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Capitals' Jenner week-to-week with finger fracture",
+      "url": "https://www.espn.com/nhl/story/_/id/50819258/capitals-boone-jenner-week-week-finger-fracture",
+      "published": "Fri, 18 Dec 2026 12:16:57 EST",
+      "ts": 1797614217.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Bowness watches Jackets' OT win from press box due to ongoing health issue",
+      "url": "https://www.espn.com/nhl/story/_/id/50815800/ongoing-health-issue-keeps-blue-jackets-rick-bowness-away",
+      "published": "Fri, 18 Dec 2026 12:16:57 EST",
+      "ts": 1797614217.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Ovechkin asked to be left off All-Star ballot: Wouldn't be 'fair' to take spot",
+      "url": "https://www.espn.com/nhl/story/_/id/50809771/sources-alex-ovechkin-asked-left-nhl-all-star-ballot",
+      "published": "Fri, 18 Dec 2026 12:16:57 EST",
+      "ts": 1797614217.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Leafs associate coach Alfredsson takes leave of absence for personal reasons",
+      "url": "https://www.espn.com/nhl/story/_/id/50813652/maple-leafs-daniel-alfredsson-takes-leave-personal-reasons",
+      "published": "Fri, 18 Dec 2026 12:16:57 EST",
+      "ts": 1797614217.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Celebrini, Stenberg make NHL history with matching 11-game point streaks",
+      "url": "https://www.espn.com/nhl/story/_/id/50806851/sharks-macklin-celebrini-ivar-stenberg-set-nhl-points-streak-mark",
+      "published": "Fri, 18 Dec 2026 12:16:57 EST",
+      "ts": 1797614217.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Mancini back to Rangers as part of Canucks trade",
+      "url": "https://www.espn.com/nhl/story/_/id/50803060/rangers-add-victor-mancini-trade-vincent-iorio-canucks",
+      "published": "Fri, 18 Dec 2026 12:16:57 EST",
+      "ts": 1797614217.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue",
+      "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+      "published": "Fri, 18 Dec 2026 12:16:11 EST",
+      "ts": 1797614171.0,
+      "image": ""
+    },
+    {
+      "sport": "rugby",
+      "source": "GNews Rugby Live",
+      "title": "Newcastle Red Bulls v Bath Rugby LIVE: Play-by-play Gallagher PREM updates from Kingston Park - Somerset Live",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNazdBYmtpSFNRajQ0alJMVzNsWGdVY1BOY3pzNk5vVlVab2pBZE9lMTdyR0d5bGlhZEpXUTZVTHZhNTB1RUVjemREcGZxeXhfUWhLRlpkWXNhcUVCbVFkRDBHUHdOMTRnNjNOeC1CMEVPZEhxV0pTQTNJajB1Z2I3VGlwQUlTLVhBUzJ6OXZhT2ZYUQ?oc=5",
+      "published": "Fri, 18 Dec 2026 17:08:04 GMT",
+      "ts": 1797613684.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Ipswich boss O'Neil feels supported despite uncertainty over future",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 17:02:26 GMT",
+      "ts": 1797613346.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fae0/live/32d78ed0-fb02-11f1-a65e-c357c97eeb8b.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Why Arsenal spent £850k to make Cushing head coach",
+      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 17:00:07 GMT",
+      "ts": 1797613207.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Arsenal Women appoint Cushing",
+      "url": "https://www.skysports.com/football/news/12040/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
+      "published": "Fri, 18 Dec 2026 17:00:00 GMT",
+      "ts": 1797613200.0,
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-nick-cushing-arsenak_7434783.jpg?20261216164555"
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Jaguars QB Lawrence remains in concussion protocol, won't play vs. Texans",
+      "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
+      "published": "Fri, 18 Dec 2026 11:58:01 EST",
+      "ts": 1797613081.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Bucs rule Irving out, say RB's 'safety and well-being' are top priority",
+      "url": "https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being",
+      "published": "Fri, 18 Dec 2026 11:58:01 EST",
+      "ts": 1797613081.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Aiyuk likely won't make Commanders debut this week, GM says",
+      "url": "https://www.espn.com/nfl/story/_/id/50818514/brandon-aiyuk-likely-make-commanders-debut-week",
+      "published": "Fri, 18 Dec 2026 11:58:01 EST",
+      "ts": 1797613081.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Steelers' Metcalf explains root of MNF sideline frustration: 'I hate losing'",
+      "url": "https://www.espn.com/nfl/story/_/id/50811905/steelers-dk-metcalf-explains-root-mnf-sideline-frustration",
+      "published": "Fri, 18 Dec 2026 11:58:01 EST",
+      "ts": 1797613081.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Mississippi State CB Jones, projected 1st-rounder, to enter NFL draft",
+      "url": "https://www.espn.com/college-football/story/_/id/50818765/mississippi-state-cb-kelley-jones-enter-nfl-draft",
+      "published": "Fri, 18 Dec 2026 11:58:01 EST",
+      "ts": 1797613081.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Dak says he'll scoreboard-watch as Cowboys need to win out, get help",
+      "url": "https://www.espn.com/nfl/story/_/id/50812451/dak-prescott-check-scoreboard-cowboys-need-help",
+      "published": "Fri, 18 Dec 2026 11:58:01 EST",
+      "ts": 1797613081.0,
+      "image": ""
+    },
+    {
+      "sport": "cricket",
+      "source": "GNews Cricket Live",
+      "title": "DCP 112 vs ADKR 167/6 (Haider Ali 7(8) ) | Dubai Capitals vs Abu Dhabi Knight Riders, 3rd Match, International League T20 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada - Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjBHN05NbFdjOEN4UEtoTFFWcUxLdmU4MUxqZXA0bUwwdlVQS003YUI4b0ltUExrdGcwbmdXemd1YlBmRGVtdkZTdUh2VDdKODNCT2VkSzZRTTNkeUZyRVpjSHFBYXZmVUhmVnFEYmY4ZmtUa3M5cU5pb2NGSDZSbVVtMXpCNl9kU21uRVZaTm92akJlWEpnUk0wRnVZWGw4ejNFRWV3?oc=5",
+      "published": "Fri, 18 Dec 2026 16:41:03 GMT",
+      "ts": 1797612063.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Football regulator opens investigation into Hull City",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 16:40:25 GMT",
+      "ts": 1797612025.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f1b/live/e6f797f0-fafa-11f1-80c4-a99833a66197.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Dev’s Digest: Five British Indians pen joint letter in bid to play for India",
+      "url": "https://www.skysports.com/football/news/12040/13623874/devs-digest-dilan-markanday-mal-benning-rohan-luthra-arjan-raikhy-kam-kandola-write-to-aiff-in-bid-to-play-for-india",
+      "published": "Fri, 18 Dec 2026 16:35:00 GMT",
+      "ts": 1797611700.0,
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-football-south-asians-in-football_7434355.jpg?20261216092029"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 16:30:08 GMT",
+      "ts": 1797611408.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d06/live/d41f0310-fb00-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Sources: Martínez near deal to replace Pochettino as USMNT coach",
+      "url": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
+      "published": "Fri, 18 Dec 2026 11:29:43 EST",
+      "ts": 1797611383.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Coates, 20, knocks out two-time world champion Wright",
+      "url": "https://www.skysports.com/darts/news/12040/13625283/world-darts-championship-henry-coates-20-knocks-out-two-time-world-champion-peter-wright-with-sensational-display",
+      "published": "Fri, 18 Dec 2026 16:25:00 GMT",
+      "ts": 1797611100.0,
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-henry-coates-darts_7436691.jpg?20261218161145"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Highlights: England in control after South Africa bowled out for 150",
+      "url": "https://www.skysports.com/watch/video/13625366/south-africa-vs-england-first-test-day-two-highlights",
+      "published": "Fri, 18 Dec 2026 15:53:00 GMT",
+      "ts": 1797609180.0,
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-sa-england_7436664.jpg?20261218155555"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "England build huge lead after pace attack rips through South Africa",
+      "url": "https://www.skysports.com/cricket/news/12040/13625317/england-build-massive-lead-over-south-africa-as-pace-attack-fires-on-day-two-of-first-test-in-johannesburg",
+      "published": "Fri, 18 Dec 2026 15:51:00 GMT",
+      "ts": 1797609060.0,
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-sonny-baker-temba_7436468.jpg?20261218120428"
+    },
+    {
+      "sport": "cricket",
+      "source": "GNews Cricket Live",
+      "title": "South Africa vs England, first Test, day two: Cricket score, commentary, video and analysis from Johannesburg - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOb2ZBbzlQeHM0Ymh0OHhHdlRzbnRmdW5TWF9ZNGI3WWtMMGt1U3FpSTdBYXRSM0hucWRIX0lmeUVZNV90bnpoeGp5bV9ENGJTaTVaMDFLMy1IbzU3aVdFZTh3UThEUE9Pd0FWR0xXRC1GbC1FVXktS3ZOZUpCVjR5bUdWV1lFeXU0N3F2Tkx1TWZtZVc3YlQ2ZDFnRVpnQWppdE5DWUhCemxHODl0OGlxWmxzdGRrVXUzUno4ZVBzTVZKaWxJU0xhSnZ0RGhyWnhWdVJDeV94VjBGbV9mZ2NEZ0QxcFJSOWNkR1h1NmZLVXREbzhUaV9KQ1RINXJQT3hOZGRmeG1oWHFzdw?oc=5",
+      "published": "Fri, 18 Dec 2026 14:58:45 GMT",
+      "ts": 1797605925.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Pancakes, a broken helmet and the art of being a physical WR",
+      "url": "https://www.espn.com/nfl/story/_/id/50792452/amon-ra-st-brown-blocking-wide-receivers-cooper-kupp",
+      "published": "Fri, 18 Dec 2026 09:52:06 EST",
+      "ts": 1797605526.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Everton latest: Hackney faces late fitness test before Forest trip",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "published": "Fri, 18 Dec 2026 14:25:00 GMT",
+      "ts": 1797603900.0,
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
+    },
+    {
+      "sport": "cricket",
+      "source": "GNews Cricket Live",
+      "title": "PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary - Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTdlZS1jMGJqelhHLUVrTk84U2tMclJHU1hjRVM3aUJhQk4wY3otektPemJfRFNxbGx0MTNUbURTZXdEUkpGbmM0cFhtVWctRnVnUmZTeVVGNWNXM3Exd0NLa2dWT0VyQ0YwMm9fV3JUUEhreVV6OEw3aEc5aTQ5WGZGNThzSVFXVkI2WHFpSXA3Z3RLYjAxajF0bUVKampCVlFz?oc=5",
+      "published": "Fri, 18 Dec 2026 14:09:48 GMT",
+      "ts": 1797602988.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers win",
+      "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+      "published": "Fri, 18 Dec 2026 08:29:39 EST",
+      "ts": 1797600579.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Sources: NBA floats plan for teams to protect full rosters in expansion draft",
+      "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
+      "published": "Fri, 18 Dec 2026 08:29:39 EST",
+      "ts": 1797600579.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Nuggets' Adelman feels sting of Gordon trade: 'Going to miss coaching him'",
+      "url": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
+      "published": "Fri, 18 Dec 2026 08:29:39 EST",
+      "ts": 1797600579.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "NBA to hold annual preseason game in Doha amid Europe league ambitions",
+      "url": "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions",
+      "published": "Fri, 18 Dec 2026 08:29:39 EST",
+      "ts": 1797600579.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Raptors lose Kawhi for at least 2 months after knee procedure",
+      "url": "https://www.espn.com/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure",
+      "published": "Fri, 18 Dec 2026 08:29:39 EST",
+      "ts": 1797600579.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Celtics re-sign president of basketball ops Stevens to multiyear extension",
+      "url": "https://www.espn.com/nba/story/_/id/50809331/celtics-re-sign-brad-stevens-multiyear-extension",
+      "published": "Fri, 18 Dec 2026 08:29:39 EST",
+      "ts": 1797600579.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "NBA trade intel: Execs on Nuggets-Clippers deal, Cavs' options",
+      "url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+      "published": "Fri, 18 Dec 2026 08:29:36 EST",
+      "ts": 1797600576.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Trade deadline: Next steps for Denver, LA and every team",
+      "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+      "published": "Fri, 18 Dec 2026 08:29:36 EST",
+      "ts": 1797600576.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Five logical trades that we'd love to see: Karlsson, Michkov, O'Reilly on the move",
+      "url": "https://www.espn.com/nhl/story/_/id/50813295/nhl-2026-27-trades-top-players-prospects-karlsson-michkov-oreilly-binnington",
+      "published": "Fri, 18 Dec 2026 08:24:22 EST",
+      "ts": 1797600262.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Power Rankings: A lucky or unlucky player for all 32 teams",
+      "url": "https://www.espn.com/nhl/story/_/id/50810555/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections",
+      "published": "Fri, 18 Dec 2026 08:24:22 EST",
+      "ts": 1797600262.0,
+      "image": ""
+    },
     {
       "sport": "football",
       "source": "BBC Football",
@@ -12,58 +453,22 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/618a/live/4913c740-fadf-11f1-9a3b-5d1eca5dc5f4.jpg"
     },
     {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "Arsenal, Chelsea and Man City discover WCL knockout opponents",
-      "url": "https://www.skysports.com/football/news/12040/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
-      "published": "Fri, 18 Dec 2026 12:35:00 GMT",
-      "ts": 1797597300.0,
-      "image": "https://e2.365dm.com/26/09/1920x1080/skysports-uefa-womens-champions_7340660.jpg?20260904101312"
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "AL East: Judge an MVP? Blue Jays bounce back?",
+      "url": "https://www.espn.com/mlb/story/_/id/50782972/al-east-state-yankees-blue-jays-red-sox-orioles-rays",
+      "published": "Fri, 18 Dec 2026 07:37:00 EST",
+      "ts": 1797597420.0,
+      "image": ""
     },
     {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "'The Man Utd of the NFL?' How Dallas prepared Durde for Super Bowl success",
-      "url": "https://www.skysports.com/nfl/news/12040/13625211/the-manchester-united-of-the-nfl-aden-durde-tells-gareth-southgate-how-dallas-cowboys-prepared-him-for-super-bowl-success-with-seattle-seahawks",
-      "published": "Fri, 18 Dec 2026 12:30:00 GMT",
-      "ts": 1797597000.0,
-      "image": "https://e0.365dm.com/26/02/1920x1080/skysports-aden-durde-seahawks_7159941.jpg?20260322144630"
-    },
-    {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "Players will be happy to join Man City - Maresca",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 12:29:26 GMT",
-      "ts": 1797596966.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a71/live/f0e8e2f0-facd-11f1-8681-e74b0f3b9c42.jpg"
-    },
-    {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "Spurs latest: 'Club has right to match future Lankshear offers'",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "published": "Fri, 18 Dec 2026 12:20:00 GMT",
-      "ts": 1797596400.0,
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
-    },
-    {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "Palace latest: 'Impossible' to let Mateta leave, says Merson",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "published": "Fri, 18 Dec 2026 12:00:00 GMT",
-      "ts": 1797595200.0,
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg?20261117090402"
-    },
-    {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "World Darts Championship LIVE! Dolan in action with Wright vs Coates to come",
-      "url": "https://www.skysports.com/darts/live-blog/12040/13623767/world-darts-championship-peter-wright-henry-coates-fallon-sherrock-michael-van-gerwen-all-in-first-round-action-at-alexandra-palace",
-      "published": "Fri, 18 Dec 2026 12:00:00 GMT",
-      "ts": 1797595200.0,
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-brendan-dolan-ryuta-arihara_7436508.jpg?20261218131551"
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "State of the AL Central: Is Cleveland still the class of a close division?",
+      "url": "https://www.espn.com/mlb/story/_/id/50809736/al-central-guardians-tigers-royals-twins-white-sox",
+      "published": "Fri, 18 Dec 2026 07:36:59 EST",
+      "ts": 1797597419.0,
+      "image": ""
     },
     {
       "sport": "football",
@@ -75,33 +480,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9850/live/16ee5720-fad6-11f1-9a3b-5d1eca5dc5f4.jpg"
     },
     {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "Poch: Man Utd still more attractive than 90 per cent of clubs",
-      "url": "https://www.skysports.com/football/news/12040/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
-      "published": "Fri, 18 Dec 2026 11:30:00 GMT",
-      "ts": 1797593400.0,
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-mauricio-pochettino_7428168.jpg?20261208194741"
-    },
-    {
-      "sport": "cricket",
-      "source": "GNews Cricket Live",
-      "title": "South Africa vs England, first Test, Johannesburg, day two - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOb2ZBbzlQeHM0Ymh0OHhHdlRzbnRmdW5TWF9ZNGI3WWtMMGt1U3FpSTdBYXRSM0hucWRIX0lmeUVZNV90bnpoeGp5bV9ENGJTaTVaMDFLMy1IbzU3aVdFZTh3UThEUE9Pd0FWR0xXRC1GbC1FVXktS3ZOZUpCVjR5bUdWV1lFeXU0N3F2Tkx1TWZtZVc3YlQ2ZDFnRVpnQWppdE5DWUhCemxHODl0OGlxWmxzdGRrVXUzUno4ZVBzTVZKaWxJU0xhSnZ0RGhyWnhWdVJDeV94VjBGbV9mZ2NEZ0QxcFJSOWNkR1h1NmZLVXREbzhUaV9KQ1RINXJQT3hOZGRmeG1oWHFzdw?oc=5",
-      "published": "Fri, 18 Dec 2026 11:11:31 GMT",
-      "ts": 1797592291.0,
-      "image": ""
-    },
-    {
-      "sport": "cricket",
-      "source": "GNews Cricket Live",
-      "title": "PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary - Cricbuzz",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTdlZS1jMGJqelhHLUVrTk84U2tMclJHU1hjRVM3aUJhQk4wY3otektPemJfRFNxbGx0MTNUbURTZXdEUkpGbmM0cFhtVWctRnVnUmZTeVVGNWNXM3Exd0NLa2dWT0VyQ0YwMm9fV3JUUEhreVV6OEw3aEc5aTQ5WGZGNThzSVFXVkI2WHFpSXA3Z3RLYjAxajF0bUVKampCVlFz?oc=5",
-      "published": "Fri, 18 Dec 2026 11:08:23 GMT",
-      "ts": 1797592103.0,
-      "image": ""
-    },
-    {
       "sport": "rugby",
       "source": "GNews Rugby Live",
       "title": "Rugby today: 3 exciting Friday games, TV and teams - Dave.Sport",
@@ -111,13 +489,13 @@
       "image": ""
     },
     {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 10:22:59 GMT",
-      "ts": 1797589379.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50d1/live/0ac589f0-fac7-11f1-ae35-e9a3296410f4.jpg"
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Ferrari rocked by second senior departure in a week as Togninalli leaves",
+      "url": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur",
+      "published": "Fri, 18 Dec 2026 05:45:51 EST",
+      "ts": 1797590751.0,
+      "image": ""
     },
     {
       "sport": "football",
@@ -129,22 +507,58 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg"
     },
     {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 08:13:49 GMT",
-      "ts": 1797581629.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dcc/live/9f284dc0-fa37-11f1-857b-116d6e26972c.jpg"
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "Sources: MLB, union stick to details as lockout talks end for 2026",
+      "url": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement",
+      "published": "Fri, 18 Dec 2026 01:36:43 EST",
+      "ts": 1797575803.0,
+      "image": ""
     },
     {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "Brazil striker Endrick wants to leave Real Madrid",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 08:02:40 GMT",
-      "ts": 1797580960.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb9c/live/a3eb7350-fab4-11f1-911a-e113cdce18ed.jpg"
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "Japanese sensation Oda, 18, to pitch in NPB ahead of potential MLB move",
+      "url": "https://www.espn.com/mlb/story/_/id/50816115/mlb-hopeful-shoki-oda-pitch-npb-yomiuri-giants",
+      "published": "Fri, 18 Dec 2026 01:36:43 EST",
+      "ts": 1797575803.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "Skenes denies long-term deal with Pirates is 'off the board'",
+      "url": "https://www.espn.com/mlb/story/_/id/50801161/paul-skenes-says-extension-pirates-not-board",
+      "published": "Fri, 18 Dec 2026 01:36:43 EST",
+      "ts": 1797575803.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "Dodgers owner told two of his companies no longer under investigation",
+      "url": "https://www.espn.com/mlb/story/_/id/50801424/dodgers-owner-told-two-companies-no-longer-being-investigated",
+      "published": "Fri, 18 Dec 2026 01:36:43 EST",
+      "ts": 1797575803.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "Report: Reliever Hernandez signs with Yokohama of NPB",
+      "url": "https://www.espn.com/mlb/story/_/id/50763849/report-reliever-carlos-hernandez-signs-yokohama-npb",
+      "published": "Fri, 18 Dec 2026 01:36:43 EST",
+      "ts": 1797575803.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "U.S. representatives question Manfred, urge league to 'bargain in good faith'",
+      "url": "https://www.espn.com/mlb/story/_/id/50746182/us-representatives-query-manfred-mlb-lockout",
+      "published": "Fri, 18 Dec 2026 01:36:43 EST",
+      "ts": 1797575803.0,
+      "image": ""
     },
     {
       "sport": "cricket",
@@ -156,39 +570,57 @@
       "image": ""
     },
     {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 17:35:39 GMT",
-      "ts": 1797528939.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78ae/live/1f0aba90-f976-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "'That is just incredible!' - The 10 best Scottish Premiership goals in 2026",
-      "url": "https://www.skysports.com/watch/video/13624857/spfl-the-10-best-goals-in-2026",
-      "published": "Thu, 17 Dec 2026 12:23:00 GMT",
-      "ts": 1797510180.0,
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-football-spfl_7435476.jpg?20261217123150"
-    },
-    {
-      "sport": "rugby",
-      "source": "GNews Rugby Live",
-      "title": "LIVE: Sri Lanka v Hong Kong China | Match 3 | Asia Rugby Emirates Men's U19 Championship 2026 - Asia Rugby",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOVowNDMzUHRxYnkwMHd0RmUzSzFLWGxxN0FSLUJKVzVCQVJWSUlFN1BvRFRmbWtHZjRPN095UEhhLVBCbDV2SGxuRzJ6ZkEyXzc2RklzT1A2OUtfdy1saEQ3UGVQbUM2VUJKUG8wNy13R2liRnEtTUNvdlFkY2ozVkhObzM4RUFnemlMOUtFM216REt1TUlwMHpVTUxKS3JoalpSTkRmQmtXSndQem5YT196Vkg4M0E?oc=5",
-      "published": "Wed, 16 Dec 2026 12:54:33 GMT",
-      "ts": 1797425673.0,
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Ex-agent of motocross stars Jett, Hunter Lawrence found guilty of wire fraud",
+      "url": "https://www.espn.com/racing/story/_/id/50812360/jett-hunter-lawrence-agent-lucas-mirtl-trial-verdict",
+      "published": "Thu, 17 Dec 2026 19:09:46 EST",
+      "ts": 1797552586.0,
       "image": ""
     },
     {
-      "sport": "golf",
-      "source": "GNews Golf Live",
-      "title": "Genesis Scottish Open - Leaderboard - DP World Tour",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmd3bjFVM25fblBGZDBNWllWUldwX1BDMXUtVGZNdHhGWDBETEs5eXlqOU1MUnV4ejBsZldiT1QzUEpNMTJaZkJSOGZqY3NHTmpRWHpveFJ2M0ZzUnhWcVFfNjFPZmo0aG5jRmFXWFdoYzVLb3BTNEFIaXBIR3RTUXRXaHUxcHZOLVBqUXFIc3piQUpURFRWdjNB?oc=5",
-      "published": "Tue, 15 Dec 2026 17:09:20 GMT",
-      "ts": 1797354560.0,
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Connor Zilisch's rookie Cup campaign took him from prodigy to preaching patience",
+      "url": "https://www.espn.com/racing/nascar/story/_/id/50782797/connor-zilisch-nascar-rookie",
+      "published": "Thu, 17 Dec 2026 10:07:39 EST",
+      "ts": 1797520059.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Ferrari CEO won't comment on Horner links but says 'big name' not needed",
+      "url": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna",
+      "published": "Wed, 16 Dec 2026 12:08:28 EST",
+      "ts": 1797440908.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Long-time Verstappen engineer to start as McLaren chief racing officer in July",
+      "url": "https://www.espn.com/f1/story/_/id/50790393/max-verstappen-gianpiero-lambiase-red-bull-mclaren",
+      "published": "Tue, 15 Dec 2026 20:57:12 EST",
+      "ts": 1797386232.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Trial begins for motocross stars' agent charged with wire fraud",
+      "url": "https://www.espn.com/racing/story/_/id/50784642/trial-begins-motocross-stars-agent-wire-fraud",
+      "published": "Tue, 15 Dec 2026 16:59:07 EST",
+      "ts": 1797371947.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Brundle: Hamilton and Leclerc will be 'pretty shocked' by Vasseur exit",
+      "url": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari",
+      "published": "Tue, 15 Dec 2026 14:13:36 EST",
+      "ts": 1797362016.0,
       "image": ""
     },
     {
@@ -198,6 +630,24 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU0w4VkZrZmladEZGYmZBcFBvZnFiU2dyRjhPSm5zNFVSTk0xTlp0QUNfLVhPZ3RxanhmMDZaVlFuREtvUFF5eUQ5d0pmdjlxY3ZmRDVhMTZWdlRHeWtHbWRTanFYSklxWG8zU2NXbzd1RGI3Ymh6bEVJelVzOExCYkNvLTl1NElCUUVLaEhxd0VKZXhjUWtPZ0xLOTJhQ2p1QndJT01uT2tBY1FwSWZmQ1pmMWZiRW9OVFpHVw?oc=5",
       "published": "Tue, 15 Dec 2026 15:07:36 GMT",
       "ts": 1797347256.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Hamilton pays tribute to Vasseur: F1 career wouldn't look the same without him",
+      "url": "https://www.espn.com/f1/story/_/id/50789233/lewis-hamilton-fred-vasseur-ferrari-exit",
+      "published": "Tue, 15 Dec 2026 09:59:24 EST",
+      "ts": 1797346764.0,
+      "image": ""
+    },
+    {
+      "sport": "golf",
+      "source": "GNews Golf Live",
+      "title": "BMW Australian PGA Championship - Leaderboard - DP World Tour",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMzRsYVJJYkpwakhocVRpZlVQdTg3LXhYNTdCUEJseEJJb09YeWp1UmFJWVVjV2lWQWJfNnFmdlZRejBHS0QzRmU4aF9pMlI5N3BOcGdhVGlvMVhGc05jOC10cVpxdk80NHhGeHA2TmpLSm12d3A1dkRqR1lLTy1VSkNQSVl3YTU3UThCTW14ekJDakgtMVRWSnROR21feHNTSTUyMERIcw?oc=5",
+      "published": "Tue, 15 Dec 2026 14:13:17 GMT",
+      "ts": 1797343997.0,
       "image": ""
     },
     {
@@ -216,15 +666,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkM5S19lYkdFamtoV3dZZ2ljM0JTbVRVYUFyMThzeXZ1RkItNTlsU1hvaHhHV01xb3lkWUxtQnhOaFh2NHcycWdLMk9nLXcyZ0FOclVITkc5T1BwT2J6a29yeXdtUlVXZjExcWEtY0FabUd2clQxNENQZkNSZkxOVzJXakhYZ3VGQkN5QUxCRFNYNWlRYUtxR1JiWmFaTjEz?oc=5",
       "published": "Tue, 15 Dec 2026 10:37:54 GMT",
       "ts": 1797331074.0,
-      "image": ""
-    },
-    {
-      "sport": "golf",
-      "source": "GNews Golf Live",
-      "title": "ZOZO CHAMPIONSHIP 2021 Leaderboard — Live Scores & Results | PGA Tour - golfpost.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkM4eGJ4Qk5UNF95bXRTN3VpOG1aeUItQWdzZkJObHZabFVObGdaSXN1Uk8xaXhtX3hKRl9ORW42OXpHUmRyek1TcmdfYV9kSHROUlRFcnl1M1UxcURhWXhkTlEwbXRnUHpCVXJzX012Ri11MERPRmdxNmJ0LWFWU29obGhBcGZYR3E4VXVTOVZHSE9rbkYybw?oc=5",
-      "published": "Tue, 15 Dec 2026 06:09:10 GMT",
-      "ts": 1797314950.0,
       "image": ""
     },
     {
@@ -257,6 +698,24 @@
     {
       "sport": "golf",
       "source": "GNews Golf Live",
+      "title": "PGA Tour Q-School presented by Korn Ferry 2026 Golf Leaderboard - PGA Tour",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ3FRUFJhUVNhcURVMEI5ZDRFb2JKaXE5b0UxWW81YXpoNmF4MXl2dzgxYU4zcVZyRHFVTGtzQVY1ejZ0M0FMZVRmbURERm9vdzZRWWZ6S2JGR0RMY2hJZHFkZlBsSXJHSFplblJpa0VkYnlmWEU5TTVpRWs3QUoxOElwbi1kY3FBR3A5SGRXTlRiVWtpVHFWVnZHeXJ5S0VrREVsZlNn?oc=5",
+      "published": "Tue, 08 Dec 2026 00:43:17 GMT",
+      "ts": 1796690597.0,
+      "image": ""
+    },
+    {
+      "sport": "athletics",
+      "source": "GNews Athletics Olympics",
+      "title": "How fast can Agnes Ngetich run in her marathon debut at the Valencia Marathon? Start times and how to watch live - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTRaQWxERkltaFBfR1piRGRwbVhuOUEyNlBjZ3h5anZXLWdxQ3Ftc2IyVjlVSlFTYjJ5ekN5RThTS1Q4cTJDT0RMc2JYVEIySFpVdDNuUEtxQzE5aXZyQmN5czdKcmxzWERNbG9JTUdyNW00VzVlaVBiamJzMGdyM0tMSHdzSzY5bDRWazZB?oc=5",
+      "published": "Sun, 06 Dec 2026 08:00:00 GMT",
+      "ts": 1796544000.0,
+      "image": ""
+    },
+    {
+      "sport": "golf",
+      "source": "GNews Golf Live",
       "title": "PGA Tour Leaderboard - NBC Sports",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3ek9KLXBseUlDdG5JdTB4Q05XcWtBM0FPNFg4QU5oZEFGcWZtRkpkRllDQnVlVGlscFNSbVZwd0FJVmFreEFUWnFqRDMyblo5SGI1RDIzcVVPSGlKeHpYeGpkcl9oMFUtMGtqWg?oc=5",
       "published": "Sun, 06 Dec 2026 08:00:00 GMT",
@@ -273,15 +732,6 @@
       "image": ""
     },
     {
-      "sport": "golf",
-      "source": "GNews Golf Live",
-      "title": "2026 Hero World Challenge leaderboard: Scottie Scheffler grabs lead; Tiger Woods' putting struggles continue - CBS Sports",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY1YwUGpzZlhGNGl1bnZvMFdGQlhZckhIN0dtRXQ3VW5kVGR3M0Q3SXlpSWpIR3pLSnYxR1NWNzFBTG0zOW5WRThiN2lJUHZhVVl3cUpUNThlSVNlQmdxVUVma2s3bDhOYy1GUGVDSFlVdks3YXZPamNkRnhYZXdkYU43YVRBeGZBM2M5emk4QWZtbWxMU2hPUW5yNGNSMFVMT01RaXM2MXplRmphRW92ZzFB?oc=5",
-      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "ts": 1796371200.0,
-      "image": ""
-    },
-    {
       "sport": "rugby",
       "source": "GNews Rugby Live",
       "title": "How to watch PREM Rugby 2026-27: Official broadcasters & streaming guide - www.rugbyworld.com",
@@ -289,15 +739,6 @@
       "published": "Fri, 04 Dec 2026 08:00:00 GMT",
       "ts": 1796371200.0,
       "image": ""
-    },
-    {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "Play Super 6 this weekend to win £250,000!",
-      "url": "https://www.skysports.com/football/live-blog/12040/13401137/huge-jackpots-to-win-with-super-6-how-to-play-tips-analysis-and-latest-winner-stories",
-      "published": "Tue, 01 Dec 2026 13:00:00 GMT",
-      "ts": 1796130000.0,
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-super-6-neville_7436469.jpg?20261218120716"
     },
     {
       "sport": "rugby",
@@ -338,7 +779,7 @@
     {
       "sport": "rugby",
       "source": "GNews Rugby Live",
-      "title": "Here's To watch South Africa vs Ireland Rugby Live Free latest updates November 21, 2026 - Charleston Sun-Sentinel",
+      "title": "Here's To watch South Africa vs Ireland Rugby Live Free latest updates November 21, 2026 - tallahatchienews.ms",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDazJSeFpoUnV4VG11WkJyN2U0SGFwNWJVMVptQWJ2OUI0VU55ZVkxTm1PUTV3NGIwSTB2Q3RqTlhlbERiVGV0c2h6TG5CN1JaRUdRTlhn?oc=5",
       "published": "Sun, 22 Nov 2026 08:00:00 GMT",
       "ts": 1795334400.0,
@@ -354,6 +795,15 @@
       "image": ""
     },
     {
+      "sport": "athletics",
+      "source": "GNews Athletics Olympics",
+      "title": "Dakar 2026 Youth Olympic Games: How to watch day nine live – full schedule and medal events for Monday 9 November - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTWNHUDBYRWpmSXZnX0hiWTVGTkFQZXYxckJtdkVQdGlER0xqWndYUENZSzl1U1FzdWtQellWQUZRNWhPb095RGdOUjUzNTIwSjhYZ3NLelY1MnkwMzdnOTQzRFlOaHcyYzdSWUtUQTlWTE9ISV91QnRMTnRoaHMwTzNEWEhTeExjSTRWd21uVkFoUXhBdXM4V2xDRzNKbzRDX1NiNzNZSQ?oc=5",
+      "published": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "ts": 1794211200.0,
+      "image": ""
+    },
+    {
       "sport": "mma-boxing",
       "source": "GNews UFC Boxing Live",
       "title": "Zuffa Boxing 12 Results & Scorecards - UFC.com",
@@ -363,12 +813,21 @@
       "image": ""
     },
     {
-      "sport": "cricket",
-      "source": "GNews Cricket Live",
-      "title": "Asian Games 2026 cricket scores, match results, points table, standings and medal winners list - Olympics",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmxYVnZVUUgyU0RobXlMMnlKT2VIVFRYVFY0X3ZuN3lGTUVpdVY1VWNyVDdScHBUUlNsYVp2MWY1U1U1cFBZMk91M3lxSEpxZ0hLd3RocTN3eTVyVWd0UzV0NWdGWW01THJFR25RYTIxX080OXBzOWdKTEtwdHVRUE5iQjlRcC1LQWFwTjZXQWhjc0p2NjNHUlB3?oc=5",
-      "published": "Sat, 03 Oct 2026 07:00:00 GMT",
-      "ts": 1791010800.0,
+      "sport": "golf",
+      "source": "GNews Golf Live",
+      "title": "Butterfield Bermuda Championship 2026 Golf Leaderboard - PGA Tour",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdmpCaW5RRURSVFVIa2VUc2xKcENzX29RNlVmcnFGX0lwZm9HVjBTZzQ3WlFva0Vvd2FxWW1UQzZ2djBXS25sMzJqck4wa29nTGRkOXd5QnpsM2N0ZGFRa0tOeURTcnJ0OWVlU3ZwN0Vma0ZsbTdpdTZHeHltN1l2bXJPUThOcl9fbGFLcWJmWDd6TmUwd1dNc3pR?oc=5",
+      "published": "Wed, 14 Oct 2026 02:42:23 GMT",
+      "ts": 1791945743.0,
+      "image": ""
+    },
+    {
+      "sport": "athletics",
+      "source": "GNews Athletics Olympics",
+      "title": "20th Asian Games Aichi-Nagoya 2026: All athletics results and medallists live - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczVTTGRaclFzN3BOalZVaE5Ca2RDWW5Xb0JaQkpMUUNadXJ2OUV0VjlnUXNUQl9pNXVsZ0dUVXUxMTNRWHdCNjFmclFpZHcxLVU4WVNKSzF4ekVuZHJSN2t3UlVRZWxqcFBTVFhkVFhmZnY5N0REenlHNnF0Z25GbkcteG5STG9ENDUzRGN4bC1qY0pHTl95UWR0YkdVaVE5X19rVEZfZmZuX0pPdXRsOENn?oc=5",
+      "published": "Tue, 29 Sep 2026 07:00:00 GMT",
+      "ts": 1790665200.0,
       "image": ""
     },
     {
@@ -399,12 +858,30 @@
       "image": ""
     },
     {
+      "sport": "athletics",
+      "source": "GNews Athletics Olympics",
+      "title": "World Athletics Ultimate Championship 2026 featuring Julien Alfred, Letsile Tebogo, Sha'Carri Richardson, Jakob Ingebrigtsen and more: Stars in action and how to watch live - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYUp3QlpHMTV5Q3hJd3N4U2g0eldSVG84UlM0emdDT29yQ0NXWmtmY0s1cHFEdG9JUElXRFVZcW82cFJsM3NwbmQxRl83cE9pNno3cm1kWWFHRjhPd3VfdmE4TWYwckloZEtRNWpxaElPWS1mVXZGMHF1YXBRdnhMd3RXTXZyY3dScXRaRkItU2IzTWVZd0htTkRUejY5bVAt?oc=5",
+      "published": "Mon, 07 Sep 2026 07:00:00 GMT",
+      "ts": 1788764400.0,
+      "image": ""
+    },
+    {
       "sport": "tennis",
       "source": "GNews Tennis Live",
       "title": "All you need to know about the US Open Tennis - live on Sky Sports - including dates, schedule, winners and TV times - Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWjNVNjk1Y0N4RUk5Z3l4YWlwZEVOUUhkMjUzbVRNNkZTR2U2TWRQbmxDU2xnZFJnekNMUXRReTVIeW9vbDVKTzdVZXJsdkhtQmRqRGk1b1I1MlBHeXRsVW5CWnlkTnlqZHllNFlUYW0tQzNZWm9ES2xQeGJYUURsSk5qUjFMaWNZVFBHcFhsbWVJZG5PTGtGb3h5NnFWODdxSG9zQ0lQanFQdk1QZEQ2YWZxVUpoSk1jYnhHUFlPQ2FvNWFGS3JaaUk2SGJMQmIzcmRKOGN2b2dIMXhESVRFMldZdFNyY0N3NXk4d2Nn?oc=5",
       "published": "Mon, 31 Aug 2026 07:00:00 GMT",
       "ts": 1788159600.0,
+      "image": ""
+    },
+    {
+      "sport": "athletics",
+      "source": "GNews Athletics Olympics",
+      "title": "Athletics: How to watch Shericka Jackson live at the Lausanne Diamond League 2026 - full schedule - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDd1VlRsTXNRM05mN3FzQUpHTmpQLTVyWENUbXM1eF9kY3pqdXdGY0s4dzA3TUY0NXJ2Vm9nblJPeFViTUI3cjlrc3hDLTI3bkdUMUJhSVFVamE4aEJhTHdCRUkyQ3lKU2xWcngzQ1Voa1FReUZINFFVdFJoZk5EYjlqNXRlWmJ0QzItNE1YSm1oV3VZaUctdERlYzdsNUhPSm9pcFNwUVk?oc=5",
+      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "ts": 1787122800.0,
       "image": ""
     },
     {
@@ -435,6 +912,24 @@
       "image": ""
     },
     {
+      "sport": "athletics",
+      "source": "GNews Athletics Olympics",
+      "title": "World Athletics U20 Championships 2026: Know schedule and where to watch live streaming in India - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelpwQm1MX1puNVdCWWdJNmxMaG9VM19LQWwwckxwdjgzWTdIbTd1UHBxV1hJREtYSmNCR3RzbXZtMF91dHFHakpmbDRsbmp6UXp3NUlkcnVLWC1XaFQ1TFJmVmJtcUw2RmF3RzQ1N0RsRHk3SUNDNUg2Q2d3VzhmbXVudEZEbHFIVDR4MTRIbm01UVRxZ1VQaW90SmZvOVQ2MFpucC0tTE9Ia1du?oc=5",
+      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
+      "ts": 1785826800.0,
+      "image": ""
+    },
+    {
+      "sport": "athletics",
+      "source": "GNews Athletics Olympics",
+      "title": "World Athletics U20 Championships 2026: Quincy Wilson, Tate Taylor, Shanoya Douglas lead stars in action, how to watch live - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVHpTbEllVVpXc1NQUWsyUHRndUNzUVJUTDJVeXhpNXJCd3RjNmdzdldPZlF4Q05YUmY2bFJzYkY1UGV2NnliX2dPODVpOXpjME5WY2xnZkRGSGVYbE1MSFA5SXg4VEVnenk2TXRiOHR2U3RQeUdTdDByNmY3SHJYWVMzNi1ZNTNnRUNJeExEYzY1V0JMdFdWNDdXNFVDQVdzZVJZQ3RGQnQ?oc=5",
+      "published": "Mon, 03 Aug 2026 07:00:00 GMT",
+      "ts": 1785740400.0,
+      "image": ""
+    },
+    {
       "sport": "tennis",
       "source": "GNews Tennis Live",
       "title": "What were the Washington tennis results? - ATP Tour",
@@ -450,6 +945,15 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qdG9OWDZJUlk4c0NKSGhZOVN2THdBeWZyd1QzclR0QTl6X1ZacWxaSUlPcVFOSHdiMGJHdGNxdzA2VTJuT21reHBGRFA2bnZsLTNWOWRaM2VFOXlqYWJ0cEtYZUhNQkZVczR2YlVobUE?oc=5",
       "published": "Wed, 08 Jul 2026 10:08:13 GMT",
       "ts": 1783505293.0,
+      "image": ""
+    },
+    {
+      "sport": "athletics",
+      "source": "GNews Athletics Olympics",
+      "title": "Athletics: Sha'Carri Richardson and Melissa Jefferson-Wooden lead stars in action at the 2026 Prefontaine Classic – stars to follow, full schedule and how to watch live - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYTZmc1RnQ1dSYzNUMjMxVzhxbERfN09tbXJhajlXTTlINHJtbTFWUzB2UV80SGxlWWZHNW5pczBnNmZJUjVnai1yZEZWTkg4MWNVVE1MOVJ2ZXpSX293Z0ZmSFVzQlB3SUZuSEVVbURPTW5lbVpYWXVJeERrbXFwUHFtWjhtNjVsTFdZT2JidmFxcTlGUkJlemJHUm9OWEdVcDRCbGJnNV8yY21ObmYzZThPWEc2UExmQi1XQ01IZE9jSnFlcHZIXy1hQzltcVJBNnV5UA?oc=5",
+      "published": "Wed, 01 Jul 2026 07:00:00 GMT",
+      "ts": 1782889200.0,
       "image": ""
     },
     {
