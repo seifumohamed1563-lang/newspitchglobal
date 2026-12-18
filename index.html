@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071329">
+<title>NewsPitchGlobal</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#050c1b;color:#fff;font-family:Arial,sans-serif;padding-bottom:85px}
+header{background:#071329;padding:16px;position:sticky;top:0;z-index:10;border-bottom:1px solid #263858}
+.top{display:flex;align-items:center;gap:12px}
+.logo{font-size:23px;font-weight:900;flex:1}
+.logo span{color:#168cff}
+.live{background:red;padding:9px 13px;border-radius:20px;font-weight:bold}
+.icon{background:#172743;color:white;border:1px solid #334968;border-radius:12px;padding:12px;font-size:20px}
+.search{display:flex;gap:8px;margin-top:15px}
+.search input{flex:1;min-width:0;background:#172744;color:white;border:1px solid #354a70;border-radius:13px;padding:15px;font-size:15px}
+button{cursor:pointer}
+.search button,.blue{background:#087cff;color:white;border:0;border-radius:12px;padding:13px 17px;font-weight:bold}
+.ticker{background:#340b1a;color:#fff;padding:13px;margin-top:12px;white-space:nowrap;overflow:hidden;border-block:1px solid #a91c42;font-size:13px}
+main{max-width:1100px;margin:auto;padding:15px}
+.categories{display:flex;gap:9px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
+.categories button{flex-shrink:0;background:#14233c;color:white;border:1px solid #314766;border-radius:14px;padding:12px 15px;font-weight:bold;font-size:13px}
+.categories button.active{background:#087cff;border-color:#087cff}
+.hero{height:220px;border-radius:17px;overflow:hidden;position:relative;background:linear-gradient(90deg,#06122d,#0758a5);margin:8px 0 17px}
+.hero img{width:100%;height:100%;object-fit:cover;opacity:.6}
+.heroText{position:absolute;inset:0;padding:20px;background:linear-gradient(90deg,#07132bee,transparent)}
+.heroText small{background:#e91936;padding:6px 10px;border-radius:8px;font-weight:bold}
+.heroText h1{font-size:25px;max-width:350px;margin:15px 0}
+.heroText p{font-size:13px;max-width:280px}
+.heroText button{margin-top:12px;background:#087cff;color:white;border:0;padding:11px 17px;border-radius:20px;font-weight:bold}
+.filters{display:flex;gap:9px;align-items:center;margin:13px 0;flex-wrap:wrap}
+.filters select{background:#172744;color:white;padding:12px;border-radius:12px;border:1px solid #344a6c;flex:1;min-width:100px}
+.heading{display:flex;justify-content:space-between;align-items:center;margin:17px 0 12px}
+.heading h2{font-size:19px}
+.heading span{font-size:11px;color:#65aaff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.card{background:#111e34;border:1px solid #263b5d;border-radius:14px;overflow:hidden;min-width:0}
+.thumb{height:125px;position:relative;background:#1a2c49}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#ec153e;border-radius:50%;width:40px;height:40px;display:grid;place-items:center}
+.cardbody{padding:11px}
+.source{font-size:10px;color:#91a8cc}
+.card h3{font-size:14px;line-height:1.4;margin:8px 0}
+.desc{font-size:11px;color:#b4c0d5;line-height:1.5}
+.actions{display:flex;gap:5px;flex-wrap:wrap;margin-top:10px}
+.actions button{font-size:10px;padding:8px;border-radius:9px;border:1px solid #354968;background:#1b2b47;color:white}
+.actions .read{background:#ec1744;border-color:#ec1744}
+.actions .liked{border-color:#00bd93;color:#00dfaa}
+.empty{text-align:center;padding:40px;color:#a6b5cd}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#071329;border-top:1px solid #34425a;display:flex;justify-content:space-around;padding:10px 0;z-index:20}
+.bottom button{background:none;border:0;color:#a8b7d0;font-size:12px}
+.bottom button span{display:block;font-size:21px;margin-bottom:4px}
+.bottom button.active{color:#168cff}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{height:210px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.thumb{height:180px}.logo{font-size:20px}.heroText h1{font-size:22px}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="top">
+  <button class="icon" onclick="alert('NewsPitchGlobal Menu')">☰</button>
+  <div class="logo">NewsPitch<span>Global</span></div>
+  <span class="live">● LIVE</span>
+  <button class="icon" onclick="alert('Notifications')">🔔</button>
+  <button class="icon" onclick="loadNews()">↻</button>
+ </div>
+ <div class="search">
+  <input id="search" placeholder="Search news, sports, videos, channels...">
+  <button onclick="loadNews()">Search</button>
+ </div>
+</header>
+
+<div class="ticker">🔴 BREAKING NEWS &nbsp; | &nbsp; Welcome to NewsPitchGlobal — Your World, Your News</div>
+
+<main>
+
+<div class="categories" id="categories">
+ <button class="active" onclick="selectCategory('All',this)">🌍 All</button>
+ <button onclick="selectCategory('World News',this)">🌐 World</button>
+ <button onclick="selectCategory('Politics',this)">🏛️ Politics</button>
+ <button onclick="selectCategory('Technology',this)">💻 Technology</button>
+ <button onclick="selectCategory('Business',this)">📈 Business</button>
+ <button onclick="selectCategory('Sports',this)">⚽ Sports</button>
+ <button onclick="selectCategory('Science',this)">⚛️ Science</button>
+ <button onclick="selectCategory('Health',this)">❤️ Health</button>
+ <button onclick="selectCategory('Entertainment',this)">🎬 Entertainment</button>
+ <button onclick="selectCategory('Education',this)">🎓 Education</button>
+</div>
+
+<section class="hero">
+ <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1000" alt="World news">
+ <div class="heroText">
+  <small>BREAKING NEWS</small>
+  <h1>Global News From Every Corner of the World</h1>
+  <p>Stay informed with the latest international stories.</p>
+  <button onclick="selectCategory('World News',document.querySelectorAll('.categories button')[1])">Explore News →</button>
+ </div>
+</section>
+
+<div class="filters">
+ <select id="country" onchange="loadNews()">
+  <option value="">🌍 All Countries</option>
+  <option>Ethiopia</option><option>Kenya</option><option>Nigeria</option>
+  <option>South Africa</option><option>United States</option>
+  <option>United Kingdom</option><option>India</option>
+  <option>China</option><option>Germany</option><option>France</option>
+  <option>Somalia</option><option>Egypt</option><option>Japan</option>
+  <option>Brazil</option><option>Canada</option>
+ </select>
+ <select id="language">
+  <option value="en">English</option>
+  <option value="fr">French</option>
+  <option value="de">German</option>
+  <option value="es">Spanish</option>
+  <option value="ar">Arabic</option>
+  <option value="sw">Swahili</option>
+ </select>
+ <button class="blue" onclick="loadNews()">↻ Refresh</button>
+</div>
+
+<div class="heading">
+ <h2 id="heading">⚡ Latest Global News</h2>
+ <span id="status">LIVE UPDATES</span>
+</div>
+
+<div class="grid" id="news">
+ <div class="empty">Loading news...</div>
+</div>
+
+<div style="text-align:center;padding:20px">
+ <button class="blue" onclick="loadNews(true)">LOAD MORE NEWS ↓</button>
+</div>
+
+</main>
+
+<nav class="bottom">
+ <button class="active" onclick="bottomTab('Home',this)"><span>🏠</span>Home</button>
+ <button onclick="bottomTab('Videos',this)"><span>🎬</span>Videos</button>
+ <button onclick="bottomTab('Live',this)"><span>📡</span>Live</button>
+ <button onclick="bottomTab('Favorites',this)"><span>⭐</span>Favorites</button>
+ <button onclick="bottomTab('Profile',this)"><span>👤</span>Profile</button>
+</nav>
+
+<script>
+const categories=[
+"World News","Politics","Technology","Business","Sports",
+"Science","Health","Entertainment","Education"
+];
+
+const countries=[
+"Ethiopia","Kenya","Nigeria","South Africa","United States",
+"United Kingdom","India","China","Germany","France","Somalia",
+"Egypt","Japan","Brazil","Canada","Australia","Italy","Spain",
+"Russia","Turkey","Pakistan","Ghana","Uganda","Tanzania",
+"Rwanda","Morocco","Algeria","Sudan","Senegal","Cameroon",
+"Zimbabwe","Zambia","Sweden","Norway","Netherlands","Mexico",
+"Argentina","Indonesia","Malaysia","Singapore","Thailand",
+"Vietnam","Philippines","New Zealand","Switzerland","Poland",
+"Portugal","Ireland","Belgium","Saudi Arabia","Qatar",
+"United Arab Emirates","Bangladesh","South Korea","Ukraine",
+"Greece","Finland","Denmark","Austria","Israel"
+];
+
+// 60 countries x 9 categories = 540 country/category feed combinations.
+const NEWS_DIRECTORY=countries.flatMap(country=>
+ categories.map(category=>({country,category}))
+);
+
+let current="All";
+let stories=[];
+let saved=JSON.parse(localStorage.getItem("npg_saved")||"[]");
+let liked=JSON.parse(localStorage.getItem("npg_liked")||"[]");
+let offset=0;
+let loading=false;
+
+function esc(s=""){
+ return String(s).replace(/[&<>"']/g,c=>({
+ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+ })[c]);
+}
+
+function plain(s=""){
+ return new DOMParser().parseFromString(s,"text/html").body.textContent||"";
+}
+
+function rssURL(q){
+ return "https://news.google.com/rss/search?q="+
+ encodeURIComponent(q)+"&hl=en&gl=US&ceid=US:en";
+}
+
+async function getNews(q){
+ try{
+  let endpoint="https://api.rss2json.com/v1/api.json?rss_url="+
+   encodeURIComponent(rssURL(q));
+  let response=await fetch(endpoint);
+  let data=await response.json();
+  if(data.status!=="ok")return [];
+  return (data.items||[]).map(item=>({
+   title:plain(item.title),
+   description:plain(item.description).slice(0,180),
+   link:item.link,
+   date:item.pubDate,
+   source:data.feed?.title||"Global News",
+   image:item.thumbnail||item.enclosure?.link||""
+  }));
+ }catch(e){return []}
+}
+
+function selectCategory(category,button){
+ current=category;
+ document.querySelectorAll(".categories button")
+ .forEach(b=>b.classList.remove("active"));
+ button.classList.add("active");
+ loadNews();
+}
+
+async function loadNews(more=false){
+ if(loading)return;
+ loading=true;
+ let box=document.getElementById("news");
+ let search=document.getElementById("search").value.trim();
+ let country=document.getElementById("country").value;
+
+ if(!more){stories=[];offset=0;box.innerHTML='<div class="empty">Loading global news...</div>'}
+
+ let queries=[];
+ if(search)queries=[search];
+ else if(current==="All")queries=[
+ "Latest world news","Breaking news today","International news",
+ "Global technology news","Latest sports news","Global business news"
+ ];
+ else queries=[
+ current,
+ current+" latest news",
+ current+" international news",
+ current+" "+(country||"Africa")
+ ];
+
+ document.getElementById("heading").textContent=current==="All"?
+ "⚡ Latest Global News":current;
+
+ let results=await Promise.all(queries.slice(offset,offset+6).map(getNews));
+ let known=new Set(stories.map(x=>x.link));
+
+ results.flat().forEach(item=>{
+  if(item.link&&!known.has(item.link)){
+   known.add(item.link);stories.push(item);
+  }
+ });
+
+ offset+=6;
+ loading=false;
+ document.getElementById("status").textContent=stories.length+" stories";
+ render();
+}
+
+function render(){
+ let box=document.getElementById("news");
+ if(!stories.length){
+  box.innerHTML='<div class="empty">No news found. Try another search.</div>';
+  return;
+ }
+ box.innerHTML=stories.map((s,i)=>`
+ <article class="card">
+  <div class="thumb">
+   <img src="${esc(s.image||'https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=600')}" loading="lazy" alt="News photo">
+   <div class="play">▶</div>
+  </div>
+  <div class="cardbody">
+   <div class="source">🌐 ${esc(s.source)} · ${esc(s.date||"Latest")}</div>
+   <h3>${esc(s.title)}</h3>
+   <p class="desc">${esc(s.description)}</p>
+   <div class="actions">
+    <button class="read" onclick="readStory(${i})">Read</button>
+    <button class="${liked.includes(s.link)?'liked':''}" onclick="likeStory(${i})">👍 Like</button>
+    <button onclick="shareStory(${i})">↗ Share</button>
+    <button onclick="saveStory(${i})">${saved.includes(s.link)?'★ Saved':'☆ Save'}</button>
+   </div>
+  </div>
+ </article>`).join("");
+}
+
+function readStory(i){
+ window.open(stories[i].link,"_blank","noopener");
+}
+
+function likeStory(i){
+ let link=stories[i].link;
+ liked=liked.includes(link)?liked.filter(x=>x!==link):[...liked,link];
+ localStorage.setItem("npg_liked",JSON.stringify(liked));
+ render();
+}
+
+function saveStory(i){
+ let link=stories[i].link;
+ saved=saved.includes(link)?saved.filter(x=>x!==link):[...saved,link];
+ localStorage.setItem("npg_saved",JSON.stringify(saved));
+ render();
+}
+
+function shareStory(i){
+ let s=stories[i];
+ if(navigator.share)navigator.share({title:s.title,url:s.link});
+ else if(navigator.clipboard)navigator.clipboard.writeText(s.link).then(()=>alert("Link copied"));
+}
+
+function bottomTab(tab,button){
+ document.querySelectorAll(".bottom button").forEach(b=>b.classList.remove("active"));
+ button.classList.add("active");
+ if(tab==="Home"){current="All";loadNews();return}
+ if(tab==="Favorites"){
+  let list=stories.filter(s=>saved.includes(s.link));
+  document.getElementById("heading").textContent="⭐ Favorites";
+  document.getElementById("news").innerHTML=list.length?
+   list.map(s=>`<article class="card"><div class="cardbody"><h3>${esc(s.title)}</h3><a style="color:#54aaff" href="${esc(s.link)}" target="_blank">Read story →</a></div></article>`).join(""):'<div class="empty">No saved stories yet.</div>';
+  return;
+ }
+ document.getElementById("heading").textContent=tab;
+ document.getElementById("news").innerHTML=
+ '<div class="empty">'+tab+' service requires a connected backend.</div>';
+}
+
+document.getElementById("search").addEventListener("keydown",e=>{
+ if(e.key==="Enter")loadNews();
+});
+
+loadNews();
+setInterval(()=>{if(!document.hidden&&!loading)loadNews()},300000);
+</script>
+</body>
+</html>
