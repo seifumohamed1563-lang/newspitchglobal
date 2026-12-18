@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NewsPitchGlobal</title>
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --surface: #14181f;
+      --surface-2: #1c222c;
+      --text: #f3f5f8;
+      --muted: #9aa4b2;
+      --accent: #e11d48;
+      --border: #272e3a;
+      --ok: #10b981;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      padding-bottom: 84px;
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      display: flex; align-items: center; gap: 8px;
+      padding: 10px 12px;
+      background: rgba(11,13,16,0.96);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(8px);
+    }
+    .icon-btn {
+      position: relative;
+      background: var(--surface-2); color: var(--text);
+      border: 1px solid var(--border); border-radius: 10px;
+      width: 38px; height: 38px; font-size: 16px; cursor: pointer;
+    }
+    .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; margin-right: auto; }
+    .live-pill {
+      background: var(--accent); color: #fff; font-size: 11px; font-weight: 800;
+      padding: 3px 7px; border-radius: 6px; letter-spacing: .5px;
+    }
+    .badge {
+      position: absolute; top: -5px; right: -5px;
+      background: var(--accent); color: #fff; font-size: 10px; font-weight: 800;
+      min-width: 18px; height: 18px; border-radius: 999px;
+      display: grid; place-items: center; padding: 0 4px;
+    }
+
+    /* Scrolling ticker bar for incoming notifications */
+    .ticker-wrap {
+      overflow: hidden; background: #170d12; border-bottom: 1px solid #3b1624;
+      padding: 7px 0; white-space: nowrap;
+    }
+    .ticker-track {
+      display: inline-block; padding-left: 100%;
+      animation: tickerMove 20s linear infinite;
+      font-size: 12.5px; color: #fda4af; font-weight: 600;
+    }
+    .ticker-track:hover { animation-play-state: paused; }
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    .search-wrap { padding: 10px 12px 4px; }
+    .search-wrap input {
+      width: 100%; padding: 10px 12px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+    }
+    .chips {
+      display: flex; gap: 8px; overflow-x: auto; padding: 8px 12px;
+      scrollbar-width: none;
+    }
+    .chips::-webkit-scrollbar { display: none; }
+    .chip {
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      white-space: nowrap; cursor: pointer;
+    }
+    .chip.active { background: #fff; color: #0b0d10; border-color: #fff; }
+    .subchips { padding-top: 0; }
+    .subchips .chip { font-size: 12px; padding: 5px 12px; background: var(--surface-2); }
+    .subchips .chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+    .alert-stack {
+      position: fixed; top: 96px; left: 12px; right: 12px; z-index: 65;
+      display: flex; flex-direction: column; gap: 8px; pointer-events: none;
+    }
+    .alert-toast {
+      pointer-events: auto;
+      background: #181e29; border: 1px solid var(--accent); color: var(--text);
+      border-radius: 12px; padding: 10px 12px; box-shadow: 0 10px 25px rgba(0,0,0,.45);
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    }
+
+    .feed { padding: 8px 12px; display: flex; flex-direction: column; gap: 12px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; overflow: hidden;
+    }
+    .card.new-highlight { border-color: var(--ok); }
+    .thumb-wrap { position: relative; aspect-ratio: 16/9; background: #0f1318; }
+    .thumb-wrap img, .thumb-wrap iframe, .thumb-wrap video {
+      width: 100%; height: 100%; object-fit: cover; border: 0; display: block;
+    }
+    .tag {
+      position: absolute; bottom: 8px; right: 8px;
+      background: rgba(0,0,0,.78); color: #fff; font-size: 11px; font-weight: 700;
+      padding: 3px 8px; border-radius: 6px;
+    }
+    .card-body { padding: 12px; }
+    .meta { color: var(--muted); font-size: 12px; margin-bottom: 6px; }
+    .title { font-size: 16px; font-weight: 700; margin: 0 0 6px; line-height: 1.35; }
+    .summary { color: var(--muted); font-size: 13px; margin: 0 0 10px; }
+    .actions { display: flex; gap: 6px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+      padding: 7px 11px; border-radius: 10px; font-size: 12.5px; font-weight: 600; cursor: pointer;
+    }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn.active { border-color: var(--ok); color: #6ee7b7; }
+
+    .match-card {
+      background: linear-gradient(145deg, #171c26, #11151c);
+      border: 1px solid #2d3748; border-radius: 14px; padding: 14px;
+    }
+    .match-top { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+    .match-teams { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 16px; font-weight: 800; }
+    .score-box { background: #0b0d10; padding: 6px 12px; border-radius: 10px; border: 1px solid var(--border); }
+
+    .bottom-nav {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      background: rgba(11,13,16,0.97); border-top: 1px solid var(--border);
+      padding: 6px 0;
+    }
+    .nav-item {
+      background: none; border: 0; color: var(--muted);
+      display: flex; flex-direction: column; align-items: center; gap: 3px;
+      font-size: 12px; cursor: pointer; padding: 4px;
+    }
+    .nav-item.active { color: #fff; font-weight: 700; }
+
+    .drawer-backdrop, .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(0,0,0,.68); z-index: 80; display: none;
+    }
+    .drawer-backdrop.open, .modal-backdrop.open { display: block; }
+    .drawer {
+      width: 320px; max-width: 90vw; height: 100%; overflow: auto;
+      background: var(--surface); border-right: 1px solid var(--border); padding: 16px;
+    }
+    .modal {
+      position: fixed; inset: 14px; margin: auto; max-width: 760px; max-height: 88vh;
+      overflow: auto; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 16px; z-index: 90; display: none;
+    }
+    .modal.open { display: block; }
+    .field { width: 100%; padding: 9px 10px; margin: 5px 0 10px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface-2); color: #fff; }
+    .notif-item { padding: 10px; border-bottom: 1px solid var(--border); font-size: 13px; }
+    .otp-banner { background: #064e3b; border: 1px solid #10b981; color: #d1fae5; padding: 8px 10px; border-radius: 10px; font-size: 12px; margin-bottom: 10px; display: none; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn" id="menuBtn" aria-label="Menu">☰</button>
+    <div class="brand">
+      <span class="live-pill">LIVE</span>
+      <span>NewsPitchGlobal</span>
+    </div>
+    <button class="icon-btn" id="postBtn" aria-label="Create Post">＋</button>
+    <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+    <button class="icon-btn" id="notifBtn" aria-label="Notifications">
+      🔔<span class="badge" id="notifBadge" style="display:none">0</span>
+    </button>
+    <button class="icon-btn" id="refreshBtn" aria-label="Refresh">↻</button>
+  </header>
+
+  <div class="ticker-wrap">
+    <div class="ticker-track" id="tickerTrack">Waiting for live updates...</div>
+  </div>
+
+  <div class="search-wrap">
+    <input id="searchInput" type="search" placeholder="Search news, sports, videos, channels..." />
+  </div>
+
+  <nav class="chips" id="mainChips">
+    <button class="chip active" data-tab="all">All</button>
+    <button class="chip" data-tab="news">News</button>
+    <button class="chip" data-tab="sports">Sports</button>
+    <button class="chip" data-tab="videos">Videos</button>
+    <button class="chip" data-tab="live">Live</button>
+    <button class="chip" data-tab="saved">Saved</button>
+  </nav>
+
+  <nav class="chips subchips" id="sportChips" style="display:none">
+    <button class="chip active" data-sport="all">All Sports</button>
+    <button class="chip" data-sport="football">Football</button>
+    <button class="chip" data-sport="basketball">Basketball</button>
+    <button class="chip" data-sport="tennis">Tennis</button>
+    <button class="chip" data-sport="cricket">Cricket</button>
+    <button class="chip" data-sport="other">Other</button>
+  </nav>
+
+  <div class="alert-stack" id="alertStack"></div>
+
+  <main class="feed" id="feedContainer"></main>
+
+  <nav class="bottom-nav">
+    <button class="nav-item active" data-nav="all">🏠<span>Home</span></button>
+    <button class="nav-item" data-nav="videos">🎬<span>Videos</span></button>
+    <button class="nav-item" data-nav="live">📡<span>Live</span></button>
+    <button class="nav-item" data-nav="profile">👤<span>Profile</span></button>
+  </nav>
+
+  <!-- YouTube-style Channel & Registration Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop">
+    <aside class="drawer" onclick="event.stopPropagation()">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h3 style="margin:0">Channel & Account</h3>
+        <button class="btn" id="closeDrawerBtn">✕</button>
+      </div>
+      <div id="accountSummary" style="font-size:12px;color:#6ee7b7;margin:8px 0 12px">Not verified yet</div>
+
+      <div class="otp-banner" id="otpBanner"></div>
+
+      <label style="font-size:12px;color:var(--muted)">Full Name</label>
+      <input class="field" id="regName" placeholder="e.g. Seifu Mohamed" />
+
+      <label style="font-size:12px;color:var(--muted)">Channel Handle (@name)</label>
+      <input class="field" id="regHandle" placeholder="@newspitch" />
+
+      <label style="font-size:12px;color:var(--muted)">Email or Phone</label>
+      <input class="field" id="regContact" placeholder="name@example.com or +251..." />
+
+      <label style="font-size:12px;color:var(--muted)">Country (Search & Select)</label>
+      <input class="field" id="countrySearch" list="countryList" placeholder="Type country to search..." />
+      <datalist id="countryList"></datalist>
+
+      <label style="font-size:12px;color:var(--muted)">Bio</label>
+      <textarea class="field" id="regBio" rows="2" placeholder="Channel description..."></textarea>
+
+      <button class="btn" id="sendOtpBtn" style="width:100%;margin-bottom:8px">Send 6-Digit Verification Code</button>
+
+      <label style="font-size:12px;color:var(--muted)">6-Digit Verification Code</label>
+      <input class="field" id="otpInput" maxlength="6" inputmode="numeric" placeholder="123456" />
+      <button class="btn primary" id="verifyRegBtn" style="width:100%;margin-bottom:12px">Verify & Register</button>
+
+      <label style="font-size:12px;color:var(--muted)">Language</label>
+      <select class="field" id="langSelect">
+        <option value="en">English</option>
+        <option value="om">Afaan Oromoo</option>
+      </select>
+
+      <label style="font-size:12px;color:var(--muted)">Auto-Sync Interval</label>
+      <select class="field" id="syncInterval">
+        <option value="15">15s (Fast)</option>
+        <option value="30">30s</option>
+        <option value="60">60s</option>
+      </select>
+      <button class="btn" id="enableAlertsBtn" style="width:100%">Enable Sound & Push Alerts</button>
+    </aside>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal" id="modalBox">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+      <strong id="modalTitle">Reader</strong>
+      <button class="btn" id="closeModalBtn">✕</button>
+    </div>
+    <div id="modalBody"></div>
+  </div>
+
+  <script>
+    const RAW_BASE = "https://raw.githubusercontent.com/seifumohamed1563-lang/newspitchglobal/main";
+    const NPG_API_FEED_URL = "https://seifumohamed9014.workers.dev/api/feed";
+    let npgSyncBusy = false;
+
+    const $ = (id) => document.getElementById(id);
+
+    const COUNTRIES = [
+      "Ethiopia","Kenya","Uganda","Tanzania","Nigeria","South Africa","Egypt","Ghana","Morocco",
+      "United States","United Kingdom","Canada","Germany","France","Spain","Italy","Brazil","Argentina",
+      "India","Pakistan","Australia","Japan","South Korea","Saudi Arabia","United Arab Emirates","Turkey"
+    ];
+
+    const state = {
+      tab: "all",
+      sport: "all",
+      query: "",
+      items: [],
+      userPosts: JSON.parse(localStorage.getItem("npg_user_posts") || "[]"),
+      liveMatches: [],
+      saved: JSON.parse(localStorage.getItem("npg_saved") || "[]"),
+      subs: JSON.parse(localStorage.getItem("npg_subs") || "[]"),
+      likes: JSON.parse(localStorage.getItem("npg_likes") || "[]"),
+      comments: JSON.parse(localStorage.getItem("npg_comments") || "{}"),
+      seenFingerprints: JSON.parse(localStorage.getItem("npg_seen_fp") || "[]"),
+      notifications: JSON.parse(localStorage.getItem("npg_notifs") || "[]"),
+      streamedKeys: [],
+      soundEnabled: true,
+      audioCtx: null,
+      pendingOtp: null,
+      account: JSON.parse(localStorage.getItem("npg_account") || '{"name":"","handle":"","contact":"","country":"","bio":"","verified":false,"lang":"en","sync":15}'),
+      timer: null
+    };
+
+    const SPORT_KEYWORDS = {
+      football: ["football", "soccer", "fifa", "uefa", "premier league", "la liga", "serie a", "bundesliga", "goal", "kubbaa miilaa"],
+      basketball: ["nba", "basketball", "wnba", "euroleague", "dunk"],
+      tennis: ["tennis", "atp", "wta", "wimbledon", "us open", "roland garros"],
+      cricket: ["cricket", "icc", "ipl", "test match", "odi"]
+    };
+
+    function fingerprint(item) {
+      const raw = `${item.id || ""}|${item.url || ""}|${(item.title || "").trim().toLowerCase()}|${(item.source || "").trim().toLowerCase()}`;
+      let h = 2166136261;
+      for (let i = 0; i < raw.length; i++) {
+        h ^= raw.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return `fp_${(h >>> 0).toString(16)}`;
+    }
+
+    function detectSport(item) {
+      const text = `${item.title || ""} ${item.category || ""} ${item.sport || ""} ${item.source || ""}`.toLowerCase();
+      if (item.sport && SPORT_KEYWORDS[item.sport.toLowerCase()]) return item.sport.toLowerCase();
+      for (const [key, words] of Object.entries(SPORT_KEYWORDS)) {
+        if (words.some(w => text.includes(w))) return key;
+      }
+      return "other";
+    }
+
+    function isSportsItem(item) {
+      const cat = `${item.category || ""} ${item.type || ""} ${item.source || ""}`.toLowerCase();
+      return cat.includes("sport") || cat.includes("nba") || cat.includes("fifa") || cat.includes("football") || cat.includes("soccer") || Boolean(item.sport);
+    }
+
+    function getEmbedUrl(url = "") {
+      const yt = url.match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{6,})/);
+      if (yt) return `https://www.youtube.com/embed/${yt[1]}?autoplay=1`;
+      return null;
+    }
+
+    function isVideoItem(it) {
+      return Boolean(it.videoUrl || it.youtubeId || getEmbedUrl(it.url || "") || (it.type || "").toLowerCase() === "video");
+    }
+
+    function unlockAudio() {
+      try {
+        if (!state.audioCtx) {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (Ctx) state.audioCtx = new Ctx();
+        }
+        if (state.audioCtx && state.audioCtx.state === "suspended") state.audioCtx.resume();
+      } catch (_) {}
+    }
+
+    function playChime() {
+      if (!state.soundEnabled) return;
+      try {
+        unlockAudio();
+        if (!state.audioCtx) return;
+        const osc = state.audioCtx.createOscillator();
+        const gain = state.audioCtx.createGain();
+        osc.type = "triangle";
+        osc.frequency.setValueAtTime(780, state.audioCtx.currentTime);
+        gain.gain.setValueAtTime(0.08, state.audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, state.audioCtx.currentTime + 0.24);
+        osc.connect(gain); gain.connect(state.audioCtx.destination);
+        osc.start(); osc.stop(state.audioCtx.currentTime + 0.25);
+      } catch (_) {}
+    }
+
+    function updateTicker() {
+      const list = state.notifications.slice(0, 12);
+      $("tickerTrack").textContent = list.length
+        ? list.map(n => `🔔 ${n.source}: ${n.title} (${n.time})`).join("   •   ")
+        : "NewsPitchGlobal Live Feed · Waiting for new updates...";
+    }
+
+    function enqueueToast(item) {
+      const el = document.createElement("div");
+      el.className = "alert-toast";
+      el.innerHTML = `
+        <div>
+          <div style="font-size:11px;color:#fda4af;font-weight:800">NEW ALERT</div>
+          <div style="font-size:13px;font-weight:600">${escapeHtml(item.title || "Update")}</div>
+        </div>
+        <button class="btn primary">Open</button>
+      `;
+      el.querySelector("button").onclick = () => { el.remove(); openReader(item); };
+      $("alertStack").appendChild(el);
+      setTimeout(() => el.remove(), 5000);
+    }
+
+    function streamNewNotificationsSequentially(newItems) {
+      if (!newItems.length) return;
+      const nowStr = new Date().toLocaleTimeString();
+      const entries = newItems.map(it => ({
+        fp: fingerprint(it),
+        title: it.title || "New update",
+        source: it.source || "Feed",
+        time: nowStr,
+        item: it
+      }));
+      state.notifications = [...entries, ...state.notifications].slice(0, 80);
+      localStorage.setItem("npg_notifs", JSON.stringify(state.notifications));
+      renderNotificationsBadge();
+      updateTicker();
+
+      entries.slice(0, 6).forEach((entry, idx) => {
+        setTimeout(() => {
+          playChime();
+          enqueueToast(entry.item);
+          if (!state.streamedKeys.includes(entry.fp)) {
+            state.streamedKeys.unshift(entry.fp);
+            state.streamedKeys = state.streamedKeys.slice(0, 40);
+          }
+          renderFeed();
+          if (idx === 0 && "Notification" in window && Notification.permission === "granted") {
+            new Notification(entry.source, { body: entry.title });
+          }
+        }, idx * 1500);
+      });
+    }
+
+    function renderNotificationsBadge() {
+      const c = state.notifications.length;
+      const b = $("notifBadge");
+      b.style.display = c ? "grid" : "none";
+      b.textContent = c > 9 ? "9+" : String(c);
+    }
+
+    function openNotificationsModal() {
+      $("modalTitle").textContent = `Notifications (${state.notifications.length})`;
+      const rows = state.notifications.map((n, i) => `
+        <div class="notif-item" data-i="${i}" style="cursor:pointer">
+          <strong>${escapeHtml(n.source)}</strong> · <span style="color:var(--muted)">${escapeHtml(n.time)}</span>
+          <div>${escapeHtml(n.title)}</div>
+        </div>
+      `).join("") || `<div class="notif-item">No notifications yet.</div>`;
+      $("modalBody").innerHTML = `
+        <div style="text-align:right;margin-bottom:8px"><button class="btn" id="clearNotifsBtn">Clear</button></div>
+        ${rows}
+      `;
+      $("clearNotifsBtn").onclick = () => {
+        state.notifications = [];
+        localStorage.setItem("npg_notifs", "[]");
+        renderNotificationsBadge();
+        updateTicker();
+        openNotificationsModal();
+      };
+      $("modalBody").querySelectorAll(".notif-item[data-i]").forEach(el => {
+        el.onclick = () => { const e = state.notifications[Number(el.dataset.i)]; if (e?.item) openReader(e.item); };
+      });
+      openModal();
+    }
+
+    function renderMatchCard(m) {
+      const home = m.home || m.teamA || "Home";
+      const away = m.away || m.teamB || "Away";
+      const score = m.score || `${m.homeScore ?? 0} - ${m.awayScore ?? 0}`;
+      const clock = m.clock || m.minute || m.status || "LIVE";
+      const embed = m.embedUrl || getEmbedUrl(m.streamUrl || m.url || "");
+      return `
+        <div class="match-card">
+          <div class="match-top">
+            <span>⚽ ${(m.sport || "FOOTBALL").toUpperCase()} · ${escapeHtml(m.league || "")}</span>
+            <span style="color:#fda4af;font-weight:700">${escapeHtml(clock)}</span>
+          </div>
+          <div class="match-teams">
+            <span>${escapeHtml(home)}</span>
+            <span class="score-box">${escapeHtml(score)}</span>
+            <span>${escapeHtml(away)}</span>
+          </div>
+          ${embed ? `<div class="thumb-wrap" style="margin-top:10px;border-radius:10px;overflow:hidden"><iframe src="${escapeHtml(embed)}" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>` : ""}
+        </div>
+      `;
+    }
+
+    function allFeedItems() {
+      const combined = [...state.userPosts, ...state.items];
+      const map = new Map();
+      combined.forEach(it => {
+        const fp = fingerprint(it);
+        if (!map.has(fp)) map.set(fp, it);
+      });
+      return Array.from(map.values());
+    }
+
+    function renderFeed() {
+      $("sportChips").style.display = (state.tab === "sports" || state.tab === "live") ? "flex" : "none";
+      const q = state.query.trim().toLowerCase();
+      let html = "";
+
+      if (state.tab === "live" || state.tab === "sports") {
+        const matches = state.liveMatches.filter(m => state.sport === "all" || (m.sport || "football").toLowerCase() === state.sport);
+        if (matches.length) html += matches.map(renderMatchCard).join("");
+      }
+
+      const list = allFeedItems().filter(it => {
+        const fp = fingerprint(it);
+        const video = isVideoItem(it);
+        const sports = isSportsItem(it);
+
+        if (state.tab === "news" && sports) return false;
+        if (state.tab === "sports") {
+          if (!sports) return false;
+          if (state.sport !== "all" && detectSport(it) !== state.sport) return false;
+        }
+        if (state.tab === "videos" && !video) return false;
+        if (state.tab === "saved" && !state.saved.includes(fp)) return false;
+
+        if (q) {
+          const hay = `${it.title || ""} ${it.summary || ""} ${it.source || ""}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (state.tab !== "videos") {
+        list.sort((a, b) => {
+          const ia = state.streamedKeys.indexOf(fingerprint(a));
+          const ib = state.streamedKeys.indexOf(fingerprint(b));
+          if (ia !== -1 && ib !== -1) return ia - ib;
+          if (ia !== -1) return -1;
+          if (ib !== -1) return 1;
+          return 0;
+        });
+      }
+
+      html += list.map(it => {
+        const fp = fingerprint(it);
+        const video = isVideoItem(it);
+        const sports = isSportsItem(it);
+        const img = it.image || it.thumbnail || "";
+        const source = it.source || "Feed";
+        const liked = state.likes.includes(fp);
+        const subbed = state.subs.includes(source);
+        const saved = state.saved.includes(fp);
+        const cCount = (state.comments[fp] || []).length;
+        const fresh = state.streamedKeys.includes(fp);
+        const badgeTag = video ? "VIDEO" : (sports ? "SPORTS" : "NEWS");
+
+        return `
+          <article class="card ${fresh ? "new-highlight" : ""}">
+            ${img ? `<div class="thumb-wrap"><img src="${escapeHtml(img)}" alt="" loading="lazy" onerror="this.parentElement.style.display='none'" /><span class="tag">${badgeTag}</span></div>` : ""}
+            <div class="card-body">
+              <div class="meta">${escapeHtml(source)} · ${escapeHtml(it.published || it.date || "")}</div>
+              <h3 class="title">${escapeHtml(it.title || "Untitled")}</h3>
+              <p class="summary">${escapeHtml(it.summary || "Open in-app reader for details.")}</p>
+              <div class="actions">
+                <button class="btn primary" data-act="read" data-fp="${fp}">${video ? "Watch" : "Read"}</button>
+                <button class="btn ${liked ? "active" : ""}" data-act="like" data-fp="${fp}">👍 ${liked ? "Liked" : "Like"}</button>
+                <button class="btn" data-act="comment" data-fp="${fp}">💬 ${cCount}</button>
+                <button class="btn ${subbed ? "active" : ""}" data-act="sub" data-src="${escapeHtml(source)}">${subbed ? "Subscribed" : "Subscribe"}</button>
+                <button class="btn ${saved ? "active" : ""}" data-act="save" data-fp="${fp}">${saved ? "Saved" : "Save"}</button>
+                <button class="btn" data-act="share" data-fp="${fp}">↗ Share</button>
+                <button class="btn" data-act="download" data-fp="${fp}">⬇ Download</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      $("feedContainer").innerHTML = html || `<div class="card"><div class="card-body">No items found.</div></div>`;
+
+      $("feedContainer").querySelectorAll("button[data-act]").forEach(btn => {
+        btn.onclick = () => {
+          const act = btn.dataset.act;
+          if (act === "sub") {
+            const src = btn.dataset.src;
+            if (state.subs.includes(src)) state.subs = state.subs.filter(x => x !== src);
+            else state.subs.unshift(src);
+            localStorage.setItem("npg_subs", JSON.stringify(state.subs));
+            renderFeed();
+            return;
+          }
+          const fp = btn.dataset.fp;
+          const item = allFeedItems().find(x => fingerprint(x) === fp);
+          if (!item) return;
+          if (act === "read") openReader(item);
+          if (act === "like") toggleArr("likes", fp);
+          if (act === "save") toggleArr("saved", fp);
+          if (act === "comment") openCommentsModal(item);
+          if (act === "share") shareItem(item);
+          if (act === "download") downloadItem(item);
+        };
+      });
+    }
+
+    function toggleArr(prop, fp) {
+      if (state[prop].includes(fp)) state[prop] = state[prop].filter(x => x !== fp);
+      else state[prop].unshift(fp);
+      localStorage.setItem(`npg_${prop}`, JSON.stringify(state[prop]));
+      renderFeed();
+    }
+
+    function openCommentsModal(item) {
+      const fp = fingerprint(item);
+      const list = state.comments[fp] || [];
+      $("modalTitle").textContent = `Comments · ${item.title || ""}`;
+      $("modalBody").innerHTML = `
+        <div style="display:flex;gap:8px;margin-bottom:10px">
+          <input class="field" id="commentInput" style="margin:0" placeholder="Write a comment..." />
+          <button class="btn primary" id="sendCommentBtn">Post</button>
+        </div>
+        ${list.map(c => `<div class="notif-item"><strong>${escapeHtml(c.author)}</strong> · <span style="color:var(--muted)">${escapeHtml(c.time)}</span><div>${escapeHtml(c.text)}</div></div>`).join("") || `<div class="notif-item">No comments yet.</div>`}
+      `;
+      $("sendCommentBtn").onclick = () => {
+        const txt = $("commentInput").value.trim();
+        if (!txt) return;
+        const author = state.account.verified ? `${state.account.name} (${state.account.handle})` : "Guest";
+        state.comments[fp] = [{ author, text: txt, time: new Date().toLocaleTimeString() }, ...(state.comments[fp] || [])];
+        localStorage.setItem("npg_comments", JSON.stringify(state.comments));
+        openCommentsModal(item);
+        renderFeed();
+      };
+      openModal();
+    }
+
+    async function shareItem(item) {
+      const text = `${item.title || "NewsPitchGlobal"} - ${item.url || location.href}`;
+      if (navigator.share) {
+        try { await navigator.share({ title: item.title, text, url: item.url || location.href }); return; } catch (_) {}
+      }
+      navigator.clipboard?.writeText(text);
+      enqueueToast({ title: "Copied link to clipboard" });
+    }
+
+    function downloadItem(item) {
+      const blob = new Blob([JSON.stringify(item, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `${fingerprint(item)}.json`;
+      a.click();
+    }
+
+    function openPostModal() {
+      if (!state.account.verified) {
+        $("drawerBackdrop").classList.add("open");
+        enqueueToast({ title: "Verify your account with the 6-digit code first." });
+        return;
+      }
+      $("modalTitle").textContent = "Publish Post";
+      $("modalBody").innerHTML = `
+        <label style="font-size:12px;color:var(--muted)">Title</label>
+        <input class="field" id="postTitle" placeholder="Headline or video title" />
+        <label style="font-size:12px;color:var(--muted)">Category</label>
+        <select class="field" id="postCat">
+          <option value="news">News</option>
+          <option value="sports">Sports</option>
+          <option value="video">Video</option>
+        </select>
+        <label style="font-size:12px;color:var(--muted)">Image or YouTube URL (optional)</label>
+        <input class="field" id="postMedia" placeholder="https://..." />
+        <label style="font-size:12px;color:var(--muted)">Summary</label>
+        <textarea class="field" id="postSummary" rows="3" placeholder="Write your update..."></textarea>
+        <button class="btn primary" id="publishPostBtn" style="width:100%">Publish</button>
+      `;
+      $("publishPostBtn").onclick = () => {
+        const title = $("postTitle").value.trim();
+        if (!title) return;
+        const cat = $("postCat").value;
+        const media = $("postMedia").value.trim();
+        const isYt = media.includes("youtu");
+        const post = {
+          id: `user-${Date.now()}`,
+          title,
+          category: cat,
+          type: cat === "video" ? "video" : "article",
+          source: `${state.account.name} (${state.account.handle || "@user"})`,
+          published: new Date().toISOString(),
+          summary: $("postSummary").value.trim() || "Published from NewsPitchGlobal.",
+          image: isYt ? "" : media,
+          url: isYt ? media : "",
+          videoUrl: isYt ? media : ""
+        };
+        state.userPosts.unshift(post);
+        localStorage.setItem("npg_user_posts", JSON.stringify(state.userPosts));
+        closeModal();
+        renderFeed();
+      };
+      openModal();
+    }
+
+    function openReader(item) {
+      $("modalTitle").textContent = item.source || "Article";
+      const embed = item.embedUrl || getEmbedUrl(item.videoUrl || item.url || "");
+      $("modalBody").innerHTML = `
+        <h2 style="margin-top:0">${escapeHtml(item.title || "")}</h2>
+        <div class="meta">${escapeHtml(item.published || "")}</div>
+        ${embed ? `<div class="thumb-wrap" style="margin:10px 0"><iframe src="${escapeHtml(embed)}" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>` : ""}
+        <p>${escapeHtml(item.content || item.summary || "No full text in feed.")}</p>
+      `;
+      openModal();
+    }
+
+    function openModal() { $("modalBackdrop").classList.add("open"); $("modalBox").classList.add("open"); }
+    function closeModal() { $("modalBackdrop").classList.remove("open"); $("modalBox").classList.remove("open"); }
+
+    async function syncAll(isInitial = false) {
+      const t = Date.now();
+      try {
+        const [feedRes, liveRes] = await Promise.all([
+          fetch(`${RAW_BASE}/feed.json?t=${t}`),
+          fetch(`${RAW_BASE}/live.json?t=${t}`).catch(() => null)
+        ]);
+        if (feedRes.ok) {
+          const data = await feedRes.json();
+          const list = Array.isArray(data) ? data : (data.items || []);
+          const uniqueMap = new Map();
+          list.forEach(it => { const fp = fingerprint(it); if (!uniqueMap.has(fp)) uniqueMap.set(fp, it); });
+          const cleanList = Array.from(uniqueMap.values());
+
+          const newOnes = [];
+          cleanList.forEach(it => {
+            const fp = fingerprint(it);
+            if (!state.seenFingerprints.includes(fp)) {
+              state.seenFingerprints.unshift(fp);
+              if (!isInitial) newOnes.push(it);
+            }
+          });
+          state.seenFingerprints = state.seenFingerprints.slice(0, 1500);
+          localStorage.setItem("npg_seen_fp", JSON.stringify(state.seenFingerprints));
+          state.items = cleanList;
+          if (newOnes.length) streamNewNotificationsSequentially(newOnes);
+        }
+        if (liveRes && liveRes.ok) {
+          const liveData = await liveRes.json();
+          state.liveMatches = Array.isArray(liveData) ? liveData : (liveData.matches || []);
+        }
+      } catch (e) {
+        console.warn("Sync error:", e);
+      }
+      renderFeed();
+    }
+
+    async function syncFromNpgApi5s() {
+      if (npgSyncBusy) return;
+      npgSyncBusy = true;
+      try {
+        const res = await fetch(`${NPG_API_FEED_URL}?_t=${Date.now()}`, {
+          cache: "no-store",
+          headers: { Accept: "application/json" }
+        });
+        if (!res.ok) return;
+        const data = await res.json();
+        const items = Array.isArray(data?.items) ? data.items : [];
+        if (items.length > 0) {
+          state.items = items;
+          renderFeed();
+          updateTicker();
+        }
+      } catch (_) {
+        // Keep existing cards on transient network errors
+      } finally {
+        npgSyncBusy = false;
+      }
+    }
+
+    function escapeHtml(s = "") {
+      return String(s).replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
+    }
+
+    // Account & OTP
+    function renderAccountSummary() {
+      $("accountSummary").textContent = state.account.verified
+        ? `✓ Verified: ${state.account.name} (${state.account.handle || "@member"}) · ${state.account.country || ""}`
+        : "Not verified yet — complete registration & 6-digit code";
+    }
+
+    $("sendOtpBtn").onclick = () => {
+      const code = String(Math.floor(100000 + Math.random() * 900000));
+      state.pendingOtp = code;
+      const b = $("otpBanner");
+      b.style.display = "block";
+      b.textContent = `Verification Code (6-digit): ${code}`;
+      playChime();
+    };
+
+    $("verifyRegBtn").onclick = () => {
+      const entered = $("otpInput").value.trim();
+      if (!state.pendingOtp || entered !== state.pendingOtp) {
+        enqueueToast({ title: "Invalid 6-digit verification code" });
+        return;
+      }
+      state.account = {
+        ...state.account,
+        name: $("regName").value.trim() || "Creator",
+        handle: $("regHandle").value.trim() || "@creator",
+        contact: $("regContact").value.trim(),
+        country: $("countrySearch").value.trim(),
+        bio: $("regBio").value.trim(),
+        lang: $("langSelect").value,
+        sync: Number($("syncInterval").value) || 15,
+        verified: true
+      };
+      localStorage.setItem("npg_account", JSON.stringify(state.account));
+      renderAccountSummary();
+      restartSyncTimer();
+      enqueueToast({ title: "Channel verified! You can post now." });
+    };
+
+    function restartSyncTimer() {
+      clearInterval(state.timer);
+      const sec = Number(state.account.sync) || 15;
+      state.timer = setInterval(() => syncAll(false), sec * 1000);
+
+      clearInterval(window.__npg5sTimer);
+      window.__npg5sTimer = setInterval(syncFromNpgApi5s, 5000);
+    }
+
+    // Populate country datalist
+    $("countryList").innerHTML = COUNTRIES.map(c => `<option value="${escapeHtml(c)}"></option>`).join("");
+
+    // Wire UI
+    $("mainChips").querySelectorAll(".chip").forEach(btn => {
+      btn.onclick = () => {
+        $("mainChips").querySelectorAll(".chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.tab = btn.dataset.tab;
+        renderFeed();
+      };
+    });
+    $("sportChips").querySelectorAll(".chip").forEach(btn => {
+      btn.onclick = () => {
+        $("sportChips").querySelectorAll(".chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.sport = btn.dataset.sport;
+        renderFeed();
+      };
+    });
+    document.querySelectorAll(".bottom-nav .nav-item").forEach(btn => {
+      btn.onclick = () => {
+        unlockAudio();
+        const nav = btn.dataset.nav;
+        document.querySelectorAll(".bottom-nav .nav-item").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        if (nav === "profile") {
+          $("drawerBackdrop").classList.add("open");
+        } else {
+          state.tab = nav;
+          $("mainChips").querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c.dataset.tab === nav));
+          renderFeed();
+        }
+      };
+    });
+    $("menuBtn").onclick = () => $("drawerBackdrop").classList.add("open");
+    $("closeDrawerBtn").onclick = () => $("drawerBackdrop").classList.remove("open");
+    $("drawerBackdrop").onclick = () => $("drawerBackdrop").classList.remove("open");
+    $("modalBackdrop").onclick = closeModal;
+    $("closeModalBtn").onclick = closeModal;
+    $("postBtn").onclick = openPostModal;
+    $("notifBtn").onclick = openNotificationsModal;
+    $("refreshBtn").onclick = () => syncAll(false);
+    $("soundBtn").onclick = () => {
+      state.soundEnabled = !state.soundEnabled;
+      $("soundBtn").textContent = state.soundEnabled ? "🔊" : "🔇";
+      unlockAudio();
+    };
+    $("searchInput").oninput = (e) => { state.query = e.target.value; renderFeed(); };
+    $("enableAlertsBtn").onclick = async () => {
+      unlockAudio();
+      if ("Notification" in window) await Notification.requestPermission();
+      playChime();
+    };
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") syncAll(false);
+    });
+
+    // Init
+    $("regName").value = state.account.name || "";
+    $("regHandle").value = state.account.handle || "";
+    $("regContact").value = state.account.contact || "";
+    $("countrySearch").value = state.account.country || "";
+    $("regBio").value = state.account.bio || "";
+    $("langSelect").value = state.account.lang || "en";
+    $("syncInterval").value = String(state.account.sync || 15);
+    renderAccountSummary();
+    renderNotificationsBadge();
+    updateTicker();
+    syncAll(true);
+    restartSyncTimer();
+    syncFromNpgApi5s();
+  </script>
+</body>
+</html>
