@@ -1,0 +1,510 @@
+{
+  "app": "NewsPitchGlobal",
+  "updated_at": "2026-12-18T13:23:08.511330+00:00",
+  "matches": [
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Arsenal to face PSG in Champions League play-off",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 12:57:18 GMT",
+      "ts": 1797598638.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/618a/live/4913c740-fadf-11f1-9a3b-5d1eca5dc5f4.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Arsenal, Chelsea and Man City discover WCL knockout opponents",
+      "url": "https://www.skysports.com/football/news/12040/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
+      "published": "Fri, 18 Dec 2026 12:35:00 GMT",
+      "ts": 1797597300.0,
+      "image": "https://e2.365dm.com/26/09/1920x1080/skysports-uefa-womens-champions_7340660.jpg?20260904101312"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "'The Man Utd of the NFL?' How Dallas prepared Durde for Super Bowl success",
+      "url": "https://www.skysports.com/nfl/news/12040/13625211/the-manchester-united-of-the-nfl-aden-durde-tells-gareth-southgate-how-dallas-cowboys-prepared-him-for-super-bowl-success-with-seattle-seahawks",
+      "published": "Fri, 18 Dec 2026 12:30:00 GMT",
+      "ts": 1797597000.0,
+      "image": "https://e0.365dm.com/26/02/1920x1080/skysports-aden-durde-seahawks_7159941.jpg?20260322144630"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Players will be happy to join Man City - Maresca",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 12:29:26 GMT",
+      "ts": 1797596966.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a71/live/f0e8e2f0-facd-11f1-8681-e74b0f3b9c42.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Spurs latest: 'Club has right to match future Lankshear offers'",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published": "Fri, 18 Dec 2026 12:20:00 GMT",
+      "ts": 1797596400.0,
+      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Palace latest: 'Impossible' to let Mateta leave, says Merson",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "published": "Fri, 18 Dec 2026 12:00:00 GMT",
+      "ts": 1797595200.0,
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg?20261117090402"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "World Darts Championship LIVE! Dolan in action with Wright vs Coates to come",
+      "url": "https://www.skysports.com/darts/live-blog/12040/13623767/world-darts-championship-peter-wright-henry-coates-fallon-sherrock-michael-van-gerwen-all-in-first-round-action-at-alexandra-palace",
+      "published": "Fri, 18 Dec 2026 12:00:00 GMT",
+      "ts": 1797595200.0,
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-brendan-dolan-ryuta-arihara_7436508.jpg?20261218131551"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Man Utd boss Pochettino happy with Rashford talks",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 11:52:33 GMT",
+      "ts": 1797594753.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9850/live/16ee5720-fad6-11f1-9a3b-5d1eca5dc5f4.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Poch: Man Utd still more attractive than 90 per cent of clubs",
+      "url": "https://www.skysports.com/football/news/12040/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
+      "published": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "ts": 1797593400.0,
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-mauricio-pochettino_7428168.jpg?20261208194741"
+    },
+    {
+      "sport": "cricket",
+      "source": "GNews Cricket Live",
+      "title": "South Africa vs England, first Test, Johannesburg, day two - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOb2ZBbzlQeHM0Ymh0OHhHdlRzbnRmdW5TWF9ZNGI3WWtMMGt1U3FpSTdBYXRSM0hucWRIX0lmeUVZNV90bnpoeGp5bV9ENGJTaTVaMDFLMy1IbzU3aVdFZTh3UThEUE9Pd0FWR0xXRC1GbC1FVXktS3ZOZUpCVjR5bUdWV1lFeXU0N3F2Tkx1TWZtZVc3YlQ2ZDFnRVpnQWppdE5DWUhCemxHODl0OGlxWmxzdGRrVXUzUno4ZVBzTVZKaWxJU0xhSnZ0RGhyWnhWdVJDeV94VjBGbV9mZ2NEZ0QxcFJSOWNkR1h1NmZLVXREbzhUaV9KQ1RINXJQT3hOZGRmeG1oWHFzdw?oc=5",
+      "published": "Fri, 18 Dec 2026 11:11:31 GMT",
+      "ts": 1797592291.0,
+      "image": ""
+    },
+    {
+      "sport": "cricket",
+      "source": "GNews Cricket Live",
+      "title": "PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary - Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTdlZS1jMGJqelhHLUVrTk84U2tMclJHU1hjRVM3aUJhQk4wY3otektPemJfRFNxbGx0MTNUbURTZXdEUkpGbmM0cFhtVWctRnVnUmZTeVVGNWNXM3Exd0NLa2dWT0VyQ0YwMm9fV3JUUEhreVV6OEw3aEc5aTQ5WGZGNThzSVFXVkI2WHFpSXA3Z3RLYjAxajF0bUVKampCVlFz?oc=5",
+      "published": "Fri, 18 Dec 2026 11:08:23 GMT",
+      "ts": 1797592103.0,
+      "image": ""
+    },
+    {
+      "sport": "rugby",
+      "source": "GNews Rugby Live",
+      "title": "Rugby today: 3 exciting Friday games, TV and teams - Dave.Sport",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hTi1UMHZLUHZuSkFsSGRyOWhZa0FqSjVQNXFVSXRvbVdnREhuRzVfNHcyaFpDdlliMkJ4MlRlRm9yRUxFOTl3c20wNTl0SnRwOVJHaUV1TWFDWmUyWll3aFlxOVY5QQ?oc=5",
+      "published": "Fri, 18 Dec 2026 10:53:44 GMT",
+      "ts": 1797591224.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 10:22:59 GMT",
+      "ts": 1797589379.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50d1/live/0ac589f0-fac7-11f1-ae35-e9a3296410f4.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 09:15:33 GMT",
+      "ts": 1797585333.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 08:13:49 GMT",
+      "ts": 1797581629.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dcc/live/9f284dc0-fa37-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Brazil striker Endrick wants to leave Real Madrid",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 08:02:40 GMT",
+      "ts": 1797580960.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb9c/live/a3eb7350-fab4-11f1-911a-e113cdce18ed.jpg"
+    },
+    {
+      "sport": "cricket",
+      "source": "GNews Cricket Live",
+      "title": "Australia vs New Zealand LIVE: Second Test, day two, Adelaide - cricket score & radio commentary - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qa0pIQ3NWOUU4VGtSUUY4VUN3M3RQdVo5cHZnVnBYRWFVR0M4amM4eEYzRzI1MTl1U0YtZnozNWE3Q2NibjRxc0NHUVpuc2JoV3ZaZGpmczRycGZZZlZ4VlA0VzY?oc=5",
+      "published": "Fri, 18 Dec 2026 06:30:39 GMT",
+      "ts": 1797575439.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 17:35:39 GMT",
+      "ts": 1797528939.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78ae/live/1f0aba90-f976-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "'That is just incredible!' - The 10 best Scottish Premiership goals in 2026",
+      "url": "https://www.skysports.com/watch/video/13624857/spfl-the-10-best-goals-in-2026",
+      "published": "Thu, 17 Dec 2026 12:23:00 GMT",
+      "ts": 1797510180.0,
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-football-spfl_7435476.jpg?20261217123150"
+    },
+    {
+      "sport": "rugby",
+      "source": "GNews Rugby Live",
+      "title": "LIVE: Sri Lanka v Hong Kong China | Match 3 | Asia Rugby Emirates Men's U19 Championship 2026 - Asia Rugby",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOVowNDMzUHRxYnkwMHd0RmUzSzFLWGxxN0FSLUJKVzVCQVJWSUlFN1BvRFRmbWtHZjRPN095UEhhLVBCbDV2SGxuRzJ6ZkEyXzc2RklzT1A2OUtfdy1saEQ3UGVQbUM2VUJKUG8wNy13R2liRnEtTUNvdlFkY2ozVkhObzM4RUFnemlMOUtFM216REt1TUlwMHpVTUxKS3JoalpSTkRmQmtXSndQem5YT196Vkg4M0E?oc=5",
+      "published": "Wed, 16 Dec 2026 12:54:33 GMT",
+      "ts": 1797425673.0,
+      "image": ""
+    },
+    {
+      "sport": "golf",
+      "source": "GNews Golf Live",
+      "title": "Genesis Scottish Open - Leaderboard - DP World Tour",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmd3bjFVM25fblBGZDBNWllWUldwX1BDMXUtVGZNdHhGWDBETEs5eXlqOU1MUnV4ejBsZldiT1QzUEpNMTJaZkJSOGZqY3NHTmpRWHpveFJ2M0ZzUnhWcVFfNjFPZmo0aG5jRmFXWFdoYzVLb3BTNEFIaXBIR3RTUXRXaHUxcHZOLVBqUXFIc3piQUpURFRWdjNB?oc=5",
+      "published": "Tue, 15 Dec 2026 17:09:20 GMT",
+      "ts": 1797354560.0,
+      "image": ""
+    },
+    {
+      "sport": "golf",
+      "source": "GNews Golf Live",
+      "title": "Nedbank Golf Challenge in honour of Gary Player - Leaderboard - DP World Tour",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU0w4VkZrZmladEZGYmZBcFBvZnFiU2dyRjhPSm5zNFVSTk0xTlp0QUNfLVhPZ3RxanhmMDZaVlFuREtvUFF5eUQ5d0pmdjlxY3ZmRDVhMTZWdlRHeWtHbWRTanFYSklxWG8zU2NXbzd1RGI3Ymh6bEVJelVzOExCYkNvLTl1NElCUUVLaEhxd0VKZXhjUWtPZ0xLOTJhQ2p1QndJT01uT2tBY1FwSWZmQ1pmMWZiRW9OVFpHVw?oc=5",
+      "published": "Tue, 15 Dec 2026 15:07:36 GMT",
+      "ts": 1797347256.0,
+      "image": ""
+    },
+    {
+      "sport": "golf",
+      "source": "GNews Golf Live",
+      "title": "AfrAsia Bank Mauritius Open - Leaderboard - DP World Tour",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVdFa3lCZmVIVjlKbUNES0x5bEdNQlp6ZVJwRDFjNUEtUjVIdWtONURzWUliSWV5cm8wWWhIMG9OVDVta2pBUEJXbzFCdE5xV2l4ek96VExHRVp1T2oweExzeVBsT3FNRi1SMkVZbkV3cklzbjNZdFczd2xhVmNCLWRCcjJrOFFCeDI1SzdMazhNd3VtRFdreUdMZHJmZkRBZUE?oc=5",
+      "published": "Tue, 15 Dec 2026 13:56:40 GMT",
+      "ts": 1797343000.0,
+      "image": ""
+    },
+    {
+      "sport": "golf",
+      "source": "GNews Golf Live",
+      "title": "DP World Tour Championship - Leaderboard - DP World Tour",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkM5S19lYkdFamtoV3dZZ2ljM0JTbVRVYUFyMThzeXZ1RkItNTlsU1hvaHhHV01xb3lkWUxtQnhOaFh2NHcycWdLMk9nLXcyZ0FOclVITkc5T1BwT2J6a29yeXdtUlVXZjExcWEtY0FabUd2clQxNENQZkNSZkxOVzJXakhYZ3VGQkN5QUxCRFNYNWlRYUtxR1JiWmFaTjEz?oc=5",
+      "published": "Tue, 15 Dec 2026 10:37:54 GMT",
+      "ts": 1797331074.0,
+      "image": ""
+    },
+    {
+      "sport": "golf",
+      "source": "GNews Golf Live",
+      "title": "ZOZO CHAMPIONSHIP 2021 Leaderboard — Live Scores & Results | PGA Tour - golfpost.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkM4eGJ4Qk5UNF95bXRTN3VpOG1aeUItQWdzZkJObHZabFVObGdaSXN1Uk8xaXhtX3hKRl9ORW42OXpHUmRyek1TcmdfYV9kSHROUlRFcnl1M1UxcURhWXhkTlEwbXRnUHpCVXJzX012Ri11MERPRmdxNmJ0LWFWU29obGhBcGZYR3E4VXVTOVZHSE9rbkYybw?oc=5",
+      "published": "Tue, 15 Dec 2026 06:09:10 GMT",
+      "ts": 1797314950.0,
+      "image": ""
+    },
+    {
+      "sport": "rugby",
+      "source": "GNews Rugby Live",
+      "title": "Rugby today on TV: Sunday 13 December Champions Cup times - Dave.Sport",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tVC1xTDk3VEJiVjBEajBndmVBQmphc1BBQ3BGMFZ4X2tWWHJ6V2ZWcUxMRVZfRnhheEtEb21qbldaMUxpR1ZOUE1RNmVkRF9qcXVZckN5Nnd0c1JHekJPQk9DaGw1ZGdkc1pFMm9n?oc=5",
+      "published": "Sun, 13 Dec 2026 09:46:00 GMT",
+      "ts": 1797155160.0,
+      "image": ""
+    },
+    {
+      "sport": "mma-boxing",
+      "source": "GNews UFC Boxing Live",
+      "title": "Final Results & Scorecards | Fury vs Joshua - UFC.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BWDV3NExKclIyY2JqQVdxQTBZbF9hd010TUY0dkY2NWM3bFZUcjBBZkoyRlp5X1RERENneHVnM1lBdVNmRzdhWG04cmxtTHRJeDlDQjZEYmVIQ1kxRFBieXZQLWVTZl9lUFBTUmgzdVo?oc=5",
+      "published": "Sat, 12 Dec 2026 04:19:27 GMT",
+      "ts": 1797049167.0,
+      "image": ""
+    },
+    {
+      "sport": "mma-boxing",
+      "source": "GNews UFC Boxing Live",
+      "title": "How To Watch Fury vs Joshua - UFC.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBanlMNFNncHZtMmZlUDEzckdYUE10eFlGeHNOeTFvUE1DWmRzbjF6T3Q2UUF4TTVrR2hTSGQxTVpqeEp6ODNHSEtfdl9BUUFFUGpNamRKT2wwTGpYT1czTHFn?oc=5",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "ts": 1796976000.0,
+      "image": ""
+    },
+    {
+      "sport": "golf",
+      "source": "GNews Golf Live",
+      "title": "PGA Tour Leaderboard - NBC Sports",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3ek9KLXBseUlDdG5JdTB4Q05XcWtBM0FPNFg4QU5oZEFGcWZtRkpkRllDQnVlVGlscFNSbVZwd0FJVmFreEFUWnFqRDMyblo5SGI1RDIzcVVPSGlKeHpYeGpkcl9oMFUtMGtqWg?oc=5",
+      "published": "Sun, 06 Dec 2026 08:00:00 GMT",
+      "ts": 1796544000.0,
+      "image": ""
+    },
+    {
+      "sport": "mma-boxing",
+      "source": "GNews UFC Boxing Live",
+      "title": "Zuffa Boxing 14 Results + Scorecards - UFC.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUo2b3dpMWpIUHFmdVdoQ1d6bS1DcjF3TkJucWVDZ09Jd0txY2g1TUViTXdKdDNNeTFhVEtacmVJWjh5U3NGZUxfd1hFWktvZzRfT3o2Q0VvcjdpaXNobV9jWjFtTWlIRUJuMGFxR2VPZVhWT0EtSUo4RXowbV9LMGZFTnYtTGxm?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "ts": 1796371200.0,
+      "image": ""
+    },
+    {
+      "sport": "golf",
+      "source": "GNews Golf Live",
+      "title": "2026 Hero World Challenge leaderboard: Scottie Scheffler grabs lead; Tiger Woods' putting struggles continue - CBS Sports",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY1YwUGpzZlhGNGl1bnZvMFdGQlhZckhIN0dtRXQ3VW5kVGR3M0Q3SXlpSWpIR3pLSnYxR1NWNzFBTG0zOW5WRThiN2lJUHZhVVl3cUpUNThlSVNlQmdxVUVma2s3bDhOYy1GUGVDSFlVdks3YXZPamNkRnhYZXdkYU43YVRBeGZBM2M5emk4QWZtbWxMU2hPUW5yNGNSMFVMT01RaXM2MXplRmphRW92ZzFB?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "ts": 1796371200.0,
+      "image": ""
+    },
+    {
+      "sport": "rugby",
+      "source": "GNews Rugby Live",
+      "title": "How to watch PREM Rugby 2026-27: Official broadcasters & streaming guide - www.rugbyworld.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TNlBIODRMOVdDRWgzYXdRdWV2WEJLeXVYYklQRXdNRzdyUmFPMmJ5anhLYzQ2aVpzd1BJczlDMmVaT2d3aE5YNm1Va1dwY2RSSzFXSWw2S1pnYkpKM0M0OTNuSENyQXNDM2FDWmlLdDdXY1k?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "ts": 1796371200.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Play Super 6 this weekend to win £250,000!",
+      "url": "https://www.skysports.com/football/live-blog/12040/13401137/huge-jackpots-to-win-with-super-6-how-to-play-tips-analysis-and-latest-winner-stories",
+      "published": "Tue, 01 Dec 2026 13:00:00 GMT",
+      "ts": 1796130000.0,
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-super-6-neville_7436469.jpg?20261218120716"
+    },
+    {
+      "sport": "rugby",
+      "source": "GNews Rugby Live",
+      "title": "How to watch Nations Championship Finals Weekend 2026: FREE live streams - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSUlSNDZwR01PRlhxMDFCQllrVjJySnN5dUNza21vSnI5NHpFWW9OdWRBTUY4N2Z2YkdINUIyVmRZbThVQWt3SXE1R1pxalFfMURKbm1URXN6WVgtRkR2WEVQY0pXaU1vOG11NHJkQ2ptRGxidHpIbVdCc2t6RzB6dGhaOUVjeTBVZThaQXZtWGhrZU1nN3c?oc=5",
+      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "ts": 1795939200.0,
+      "image": ""
+    },
+    {
+      "sport": "cricket",
+      "source": "GNews Cricket Live",
+      "title": "Super 90 League 2026 schedule, live scores and results - Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qRGdBN3hIbWp2by1nY0lTbHppckFOOVRYalZHVGJJY1lIVWRtMGZzRTV5UnpXeGt6MmZmMlk3cUwzWlRnRWtUZnk2SmFkWGprUFdkdUZ5QTJVcV9hc1BWQXo5QUhnMVh1SmlJN2pVRE5TdHVtVS0zTDV4VUpGV1k?oc=5",
+      "published": "Sat, 28 Nov 2026 12:03:24 GMT",
+      "ts": 1795867404.0,
+      "image": ""
+    },
+    {
+      "sport": "tennis",
+      "source": "GNews Tennis Live",
+      "title": "Davis Cup 2026: Great Britain vs Spain - Results & updates - LTA",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOXg5LU83UFR1WUZWRk1lMEdMd1JEbWNvTzZjajcxRXdXY3F4ekFSMUlJQm5TcVpZTUNZTVY4bHc3aHVkZFpZUDZXeFdrdlh2N2xJR1lxX0VOTVhvek5zVGVDUlBBWmVMUWxCaU5nX0NoaUxoLUNSMkw4c0JGZlBBZ0dGTzFTZGlndFctdHZrSXc1LVNzeGJmRUZUaW10V1U?oc=5",
+      "published": "Sat, 28 Nov 2026 08:00:00 GMT",
+      "ts": 1795852800.0,
+      "image": ""
+    },
+    {
+      "sport": "rugby",
+      "source": "GNews Rugby Live",
+      "title": "How to watch Nations Championship 2026 rugby: Live streams, TV channels, start times, latest fixture schedule - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObFhjOS0xOHVUc0xLRUFUeTFpamJ6akJtTTFXQm5XbEg0aFZubUhvWDllTkZpbG40eXdZSlhhLXkzejZodE1lNmdfbDZmVkUzbEpZVGpSZU9XRktOeFFpa2pIWnV5elVBU1BwbThUcERuQW0xQ29GdWJpSlJWNUtKWFR1TVNpcGdyQkdsOGJjYw?oc=5",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "ts": 1795766400.0,
+      "image": ""
+    },
+    {
+      "sport": "rugby",
+      "source": "GNews Rugby Live",
+      "title": "Here's To watch South Africa vs Ireland Rugby Live Free latest updates November 21, 2026 - Charleston Sun-Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDazJSeFpoUnV4VG11WkJyN2U0SGFwNWJVMVptQWJ2OUI0VU55ZVkxTm1PUTV3NGIwSTB2Q3RqTlhlbERiVGV0c2h6TG5CN1JaRUdRTlhn?oc=5",
+      "published": "Sun, 22 Nov 2026 08:00:00 GMT",
+      "ts": 1795334400.0,
+      "image": ""
+    },
+    {
+      "sport": "golf",
+      "source": "GNews Golf Live",
+      "title": "PGA Jr. League Championship: Live Scores, Leaderboard & Daily Updates - PGA.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOFdmVHdYd2FDeGFFc3ZwZTlDNmhDMkdrYmhBOTZUZWlkaERhenlIYnBDX2FSNW1ZU3N0MWJZdjNCYTVXbTJxektKQVVVTUxGOTlKdHZPY1lBd0FaNFRvR1A5Z3hyU3RLbkVGLWpma25sYmNRVXBxSGY5cWtoXzMtRlBKRmcydFp0cHhSaUNkOUNZUU5WaHk2LWRR?oc=5",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "ts": 1794556800.0,
+      "image": ""
+    },
+    {
+      "sport": "mma-boxing",
+      "source": "GNews UFC Boxing Live",
+      "title": "Zuffa Boxing 12 Results & Scorecards - UFC.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSGlaU0U4bmhfYkNRWXB3UHI0ZVdRbm4wR1h1N1o0SmgwdGJoX28tUmdSdEVmX2tiZEdyQW9lU3dPelA2VlRzM1lXeVdfZl9GaDhTVHdtbmN6ZVRjN1pleEd6NVdLQzJWSkZ3YWh3WWdBRGhzUXRGelpjTEhtRVkyU3B6TEplTEhQRmc?oc=5",
+      "published": "Sat, 07 Nov 2026 08:00:00 GMT",
+      "ts": 1794038400.0,
+      "image": ""
+    },
+    {
+      "sport": "cricket",
+      "source": "GNews Cricket Live",
+      "title": "Asian Games 2026 cricket scores, match results, points table, standings and medal winners list - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmxYVnZVUUgyU0RobXlMMnlKT2VIVFRYVFY0X3ZuN3lGTUVpdVY1VWNyVDdScHBUUlNsYVp2MWY1U1U1cFBZMk91M3lxSEpxZ0hLd3RocTN3eTVyVWd0UzV0NWdGWW01THJFR25RYTIxX080OXBzOWdKTEtwdHVRUE5iQjlRcC1LQWFwTjZXQWhjc0p2NjNHUlB3?oc=5",
+      "published": "Sat, 03 Oct 2026 07:00:00 GMT",
+      "ts": 1791010800.0,
+      "image": ""
+    },
+    {
+      "sport": "mma-boxing",
+      "source": "GNews UFC Boxing Live",
+      "title": "Zuffa Boxing 11 Results + Scorecards - UFC.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03cWg4MmxEaG43ZUZvdFVEYnM1Ym05MVdyUTFjUTRnaHNYV1VtN1R5U1BtRi1XaklRUEEzdVZHTUhCd29rNlFSX0g5cjBhOWdjS2J6M1dtMFhtazV6?oc=5",
+      "published": "Sat, 26 Sep 2026 07:00:00 GMT",
+      "ts": 1790406000.0,
+      "image": ""
+    },
+    {
+      "sport": "mma-boxing",
+      "source": "GNews UFC Boxing Live",
+      "title": "Results + Scorecards | Garcia vs Benn - UFC.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WZ3hvOW1yT1FZQjFoSkRxblBBSm5sZ01tRHRzVWVFSVlBeTJ2aGtPSzB1UzR3eFhXNUFpQlV4R1Y4RkFRRTFqRXpTNTJyOF9ORFJUVW1JTC1IcWc?oc=5",
+      "published": "Sun, 13 Sep 2026 07:00:00 GMT",
+      "ts": 1789282800.0,
+      "image": ""
+    },
+    {
+      "sport": "rugby",
+      "source": "GNews Rugby Live",
+      "title": "NCR TV is the Home of College Rugby Content - National Collegiate Rugby",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FN25GRWJRNlJzc1lSRXl0SHJUUHhvX1pESHo1d0toZlVGU2w3TnJkdElTc21mSXNQN1RmaDVuZy1GTHRJYzlqZGd3X0o3Sm9IbHJ3MDV0MmNYVWRLMlJqTjNXRHl5QnlyOG8tOTFKb2RaOHJhZHFvVkFzbmI?oc=5",
+      "published": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "ts": 1788850800.0,
+      "image": ""
+    },
+    {
+      "sport": "tennis",
+      "source": "GNews Tennis Live",
+      "title": "All you need to know about the US Open Tennis - live on Sky Sports - including dates, schedule, winners and TV times - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWjNVNjk1Y0N4RUk5Z3l4YWlwZEVOUUhkMjUzbVRNNkZTR2U2TWRQbmxDU2xnZFJnekNMUXRReTVIeW9vbDVKTzdVZXJsdkhtQmRqRGk1b1I1MlBHeXRsVW5CWnlkTnlqZHllNFlUYW0tQzNZWm9ES2xQeGJYUURsSk5qUjFMaWNZVFBHcFhsbWVJZG5PTGtGb3h5NnFWODdxSG9zQ0lQanFQdk1QZEQ2YWZxVUpoSk1jYnhHUFlPQ2FvNWFGS3JaaUk2SGJMQmIzcmRKOGN2b2dIMXhESVRFMldZdFNyY0N3NXk4d2Nn?oc=5",
+      "published": "Mon, 31 Aug 2026 07:00:00 GMT",
+      "ts": 1788159600.0,
+      "image": ""
+    },
+    {
+      "sport": "mma-boxing",
+      "source": "GNews UFC Boxing Live",
+      "title": "Fight By Fight Preview | Zuffa Boxing 10 - UFC.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yc3hyZGFLOE00QTNuc3NFQ1hyaE9pOUpzbFdqSVJMM3JCbkhTTTJGUW9pUFNrZmVNTFhlc3NHNmJxWEt5WFhfdmNfX3dxV3hJeEFTME9nYUV0VkpwdWp3elZ6UERrTlB5NjY5aw?oc=5",
+      "published": "Sat, 08 Aug 2026 07:00:00 GMT",
+      "ts": 1786172400.0,
+      "image": ""
+    },
+    {
+      "sport": "mma-boxing",
+      "source": "GNews UFC Boxing Live",
+      "title": "Zuffa Boxing 10 Results + Scorecards - UFC.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YbzhieXFHeFhxdGU5NTJ2TDdxbTdrdGdpeWltaVAtRlNDMU1iX0RybGtpOWlWb2FrNURxS293ZU5RcEdKaTBKSWQ0cG1zS3BfUUJwZF9PLWJGS3B1?oc=5",
+      "published": "Sat, 08 Aug 2026 07:00:00 GMT",
+      "ts": 1786172400.0,
+      "image": ""
+    },
+    {
+      "sport": "cricket",
+      "source": "GNews Cricket Live",
+      "title": "European T20 Premier League 2026 Fixtures, Live Score, Schedule, Points Table & News - Cricinfo",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGYVEweGZuRENvV1o1azRaVmZwb0VSeHVVak16YTV3WFJ1Q0c4YUZ2WVc0RFFnbmtRNVhncjl3N0ROQ09zMHJkelNIbzg1U1JUc0E3NkE4RElxUkxoUDhnQ1R0S0ZwbzZIYi1QckJsb240eUJmY3lYRnRzN1c?oc=5",
+      "published": "Fri, 07 Aug 2026 11:34:34 GMT",
+      "ts": 1786102474.0,
+      "image": ""
+    },
+    {
+      "sport": "tennis",
+      "source": "GNews Tennis Live",
+      "title": "What were the Washington tennis results? - ATP Tour",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qLVEzUXFabEpqdUV0WEVwalVyXzZxQmd5cXZ5SWc4RjhQUUh2SHpiMHNrLUl5NGdxS19iaHB0WW53NzlKME95UHRybDBUbFhLWWl0dFM1eWZkTXdfZFMxc3E5c3RTUQ?oc=5",
+      "published": "Sun, 02 Aug 2026 07:00:00 GMT",
+      "ts": 1785654000.0,
+      "image": ""
+    },
+    {
+      "sport": "cricket",
+      "source": "GNews Cricket Live",
+      "title": "One-Day Cup (Australia) 2026/27 Fixtures, Live Score, Schedule, Points Table & News - Cricinfo",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qdG9OWDZJUlk4c0NKSGhZOVN2THdBeWZyd1QzclR0QTl6X1ZacWxaSUlPcVFOSHdiMGJHdGNxdzA2VTJuT21reHBGRFA2bnZsLTNWOWRaM2VFOXlqYWJ0cEtYZUhNQkZVczR2YlVobUE?oc=5",
+      "published": "Wed, 08 Jul 2026 10:08:13 GMT",
+      "ts": 1783505293.0,
+      "image": ""
+    },
+    {
+      "sport": "tennis",
+      "source": "GNews Tennis Live",
+      "title": "HSBC Championships 2026: Results & updates - LTA",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV21HV2dRUGZ5TVQ0SmlUSmpWNmVwaDJWYU1qTDA1NzQzS3otV0pLTmE5T0MtX05YMFYtWDRGQ1Y0RGZMenhYYUhITE04N1AwM1hrSHdieHdKWFViVmluSTNVZjBLSGtpS2gyZ2I1SDJOVy1HR1dSczN1eEg0YkdBTmxXWQ?oc=5",
+      "published": "Sun, 21 Jun 2026 07:00:00 GMT",
+      "ts": 1782025200.0,
+      "image": ""
+    },
+    {
+      "sport": "cricket",
+      "source": "GNews Cricket Live",
+      "title": "ECB Women's One-Day Cup 2026 Fixtures, Live Score, Schedule, Points Table & News - Cricinfo",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FR013RW1Kc2I5bUxKZFAzOGhaMlhlQVJmdmpNUU5vNnJ2b3l3RVlzRjBKeWxBclFUc0RoMTJRR2RiSXF5Um9jZ19wTUNkeUhLN0VmOGpiQmZBSmdaek1SQkIwSDZKRTkxdEtuNXoxOWlfdw?oc=5",
+      "published": "Tue, 16 Jun 2026 18:08:55 GMT",
+      "ts": 1781633335.0,
+      "image": ""
+    },
+    {
+      "sport": "tennis",
+      "source": "GNews Tennis Live",
+      "title": "Tennis: 2026 Indian Wells Open: All results, full set scores, and match winners - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0luSHFoRXFFejB0OEhmbU5renpieUlJdFUzd2l5VkFHX3UyQXpuZ2RqcXBTTTJtMk16dE9jeUFSTGtqbFFia1A0V1lSQVpMQ3lSSnhmY0lfV09pRFl0YkhUY2RBLWtTaGg5a0pvRVdWVHJ6S0ZpVkxLdDdXX2lfc2dZUHpnbGtrMzkzdHcycndUNmx2bkpPLV9mRnkxNVY1YWdGbTBSZ0xmSThV?oc=5",
+      "published": "Tue, 10 Mar 2026 07:00:00 GMT",
+      "ts": 1773126000.0,
+      "image": ""
+    },
+    {
+      "sport": "tennis",
+      "source": "GNews Tennis Live",
+      "title": "Mubadala DC Open 2026 Scores | Latest Scores & Live Updates - WTA Tennis",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iWFN1YXRRX0NmRERXSTBlOXpORGYtSl91WFFiSzRIUURJRVEyWnpTOTlmNzRSMWVHc0NEU1B3LTRjUUJuQ0dmd0M1anNma3lHU3FENkxHWGZMblZmbmRvM0ZQTVBJNk1SVk13Z3dWczFSNUJMOHZR?oc=5",
+      "published": "Thu, 09 Oct 2025 17:28:42 GMT",
+      "ts": 1760030922.0,
+      "image": ""
+    },
+    {
+      "sport": "tennis",
+      "source": "GNews Tennis Live",
+      "title": "China Open 2026 Scores | Latest Scores & Live Updates - WTA Tennis",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LOFQwdGNNdUQwb0dCTnJaYTNvc0JSRGFfT3Y4SkFLX3Rud0Raa2pIVWFfNUl2ZGJZY21pNFBwSW9GbF9rbWp6M3pzZVhVSV82QVE3dkFRc25lY1ZWemRrdHdxazExV3N0R3dYVV93TQ?oc=5",
+      "published": "Thu, 09 Oct 2025 17:11:14 GMT",
+      "ts": 1760029874.0,
+      "image": ""
+    },
+    {
+      "sport": "tennis",
+      "source": "GNews Tennis Live",
+      "title": "Internazionali BNL d'Italia 2026 Scores | Latest Scores & Live Updates - WTA Tennis",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pcnNsZ0hUTzRzTmROSF9NNHUwZ3BFZjdjR09RUVZPTWg3bHo3cXdHeExCZ1p6TDVRUjVsS1NJOVVrT24tOXVkTWdSbklVUXNGUlprT1BVU0JDcmVLNjJoQU1EWXByRldmYmc?oc=5",
+      "published": "Thu, 09 Oct 2025 14:25:59 GMT",
+      "ts": 1760019959.0,
+      "image": ""
+    }
+  ]
+}
