@@ -1,7 +1,61 @@
 {
   "app": "NewsPitchGlobal",
-  "updated_at": "2026-12-18T06:52:16.843348+00:00",
+  "updated_at": "2026-12-18T06:53:14.494802+00:00",
   "matches": [
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "Sources: MLB, union stick to details as lockout talks end for 2026",
+      "url": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement",
+      "published": "Fri, 18 Dec 2026 01:36:43 EST",
+      "ts": 1797575803.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "Japanese sensation Oda, 18, to pitch in NPB ahead of potential MLB move",
+      "url": "https://www.espn.com/mlb/story/_/id/50816115/mlb-hopeful-shoki-oda-pitch-npb-yomiuri-giants",
+      "published": "Fri, 18 Dec 2026 01:36:43 EST",
+      "ts": 1797575803.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "Skenes denies long-term deal with Pirates is 'off the board'",
+      "url": "https://www.espn.com/mlb/story/_/id/50801161/paul-skenes-says-extension-pirates-not-board",
+      "published": "Fri, 18 Dec 2026 01:36:43 EST",
+      "ts": 1797575803.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "Dodgers owner told two of his companies no longer under investigation",
+      "url": "https://www.espn.com/mlb/story/_/id/50801424/dodgers-owner-told-two-companies-no-longer-being-investigated",
+      "published": "Fri, 18 Dec 2026 01:36:43 EST",
+      "ts": 1797575803.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "Report: Reliever Hernandez signs with Yokohama of NPB",
+      "url": "https://www.espn.com/mlb/story/_/id/50763849/report-reliever-carlos-hernandez-signs-yokohama-npb",
+      "published": "Fri, 18 Dec 2026 01:36:43 EST",
+      "ts": 1797575803.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "U.S. representatives question Manfred, urge league to 'bargain in good faith'",
+      "url": "https://www.espn.com/mlb/story/_/id/50746182/us-representatives-query-manfred-mlb-lockout",
+      "published": "Fri, 18 Dec 2026 01:36:43 EST",
+      "ts": 1797575803.0,
+      "image": ""
+    },
     {
       "sport": "football",
       "source": "BBC Football",
@@ -10,6 +64,15 @@
       "published": "Fri, 18 Dec 2026 06:31:14 GMT",
       "ts": 1797575474.0,
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "49ers ride hot start to a win over Chargers, inch closer to NFC No. 1 seed",
+      "url": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf",
+      "published": "Fri, 18 Dec 2026 01:06:27 EST",
+      "ts": 1797573987.0,
+      "image": ""
     },
     {
       "sport": "football",
@@ -30,12 +93,210 @@
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-darts-gerwyn-price_7436198.jpg?20261217224756"
     },
     {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Nuggets' Adelman feels sting of Gordon trade: 'Going to miss coaching him'",
+      "url": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
+      "published": "Fri, 18 Dec 2026 00:56:29 EST",
+      "ts": 1797573389.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win",
+      "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+      "published": "Fri, 18 Dec 2026 00:56:28 EST",
+      "ts": 1797573388.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Sources: NBA floats plan for teams to protect full rosters in expansion draft",
+      "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
+      "published": "Fri, 18 Dec 2026 00:56:28 EST",
+      "ts": 1797573388.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "NBA to hold annual preseason game in Doha amid Europe league ambitions",
+      "url": "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions",
+      "published": "Fri, 18 Dec 2026 00:56:28 EST",
+      "ts": 1797573388.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Raptors lose Kawhi for at least 2 months after knee procedure",
+      "url": "https://www.espn.com/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure",
+      "published": "Fri, 18 Dec 2026 00:56:28 EST",
+      "ts": 1797573388.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Celtics re-sign president of basketball ops Stevens to multiyear extension",
+      "url": "https://www.espn.com/nba/story/_/id/50809331/celtics-re-sign-brad-stevens-multiyear-extension",
+      "published": "Fri, 18 Dec 2026 00:56:28 EST",
+      "ts": 1797573388.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Nuggets' Jokic, Blazers' Morant fined $25K each for late-game scuffle",
+      "url": "https://www.espn.com/nba/story/_/id/50809853/nuggets-nikol-jokic-blazers-ja-morant-fined-25k-each",
+      "published": "Fri, 18 Dec 2026 00:56:28 EST",
+      "ts": 1797573388.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "🏆 NHL Awards Watch: Cole Hutson-mania has arrived",
+      "url": "https://www.espn.com/nhl/story/_/id/50780742/2026-27-nhl-awards-watch-ranking-ballots-hart-norris-calder-vezina-selke",
+      "published": "Fri, 18 Dec 2026 00:25:41 EST",
+      "ts": 1797571541.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Bowness watches Jackets' OT win from press box due to ongoing health issue",
+      "url": "https://www.espn.com/nhl/story/_/id/50815800/ongoing-health-issue-keeps-blue-jackets-rick-bowness-away",
+      "published": "Fri, 18 Dec 2026 00:25:40 EST",
+      "ts": 1797571540.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Ovechkin asked to be left off All-Star ballot: Wouldn't be 'fair' to take spot",
+      "url": "https://www.espn.com/nhl/story/_/id/50809771/sources-alex-ovechkin-asked-left-nhl-all-star-ballot",
+      "published": "Fri, 18 Dec 2026 00:25:40 EST",
+      "ts": 1797571540.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Leafs associate coach Alfredsson takes leave of absence for personal reasons",
+      "url": "https://www.espn.com/nhl/story/_/id/50813652/maple-leafs-daniel-alfredsson-takes-leave-personal-reasons",
+      "published": "Fri, 18 Dec 2026 00:25:40 EST",
+      "ts": 1797571540.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Celebrini, Stenberg make NHL history with matching 11-game point streaks",
+      "url": "https://www.espn.com/nhl/story/_/id/50806851/sharks-macklin-celebrini-ivar-stenberg-set-nhl-points-streak-mark",
+      "published": "Fri, 18 Dec 2026 00:25:40 EST",
+      "ts": 1797571540.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Mancini back to Rangers as part of Canucks trade",
+      "url": "https://www.espn.com/nhl/story/_/id/50803060/rangers-add-victor-mancini-trade-vincent-iorio-canucks",
+      "published": "Fri, 18 Dec 2026 00:25:40 EST",
+      "ts": 1797571540.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Avs' MacKinnon eyes return at Winter Classic, if not sooner",
+      "url": "https://www.espn.com/nhl/story/_/id/50792131/avalanc-nathan-mackinnon-eyes-return-winter-classic",
+      "published": "Fri, 18 Dec 2026 00:25:40 EST",
+      "ts": 1797571540.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Endrick asks for January exit from Madrid: 'I want to leave, to get minutes'",
+      "url": "https://www.espn.com/soccer/story/_/id/50812794/endrick-real-madrid-january-transfer",
+      "published": "Thu, 17 Dec 2026 20:16:52 EST",
+      "ts": 1797556612.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "USWNT's Swanson signs 'landmark' high impact player deal with Chicago",
+      "url": "https://www.espn.com/soccer/story/_/id/50811853/uswnt-mallory-swanson-new-deal-chicago-stars",
+      "published": "Thu, 17 Dec 2026 20:16:52 EST",
+      "ts": 1797556612.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
+      "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
+      "published": "Thu, 17 Dec 2026 20:16:52 EST",
+      "ts": 1797556612.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Mitrovic downplays Revolution's past finals heartbreak ahead of MLS Cup",
+      "url": "https://www.espn.com/soccer/story/_/id/50812977/mitrovic-downplays-new-england-revolution-finals-heartbreak-mls-cup",
+      "published": "Thu, 17 Dec 2026 20:16:52 EST",
+      "ts": 1797556612.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Sorensen defends Whitecaps' turf, predicts 'electric' final with Revs",
+      "url": "https://www.espn.com/soccer/story/_/id/50812017/sorensen-defends-whitecaps-turf-field-predicts-electric-final-revs",
+      "published": "Thu, 17 Dec 2026 20:16:52 EST",
+      "ts": 1797556612.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Liverpool draw Palace, Man City to face Everton in Carabao Cup semis",
+      "url": "https://www.espn.com/soccer/story/_/id/50812205/carabao-cup-semifinal-draw-2026-2027-liverpool-man-city-everton",
+      "published": "Thu, 17 Dec 2026 20:16:52 EST",
+      "ts": 1797556612.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "RB Leipzig rule out January transfer for Arsenal-linked Nusa",
+      "url": "https://www.espn.com/soccer/story/_/id/50813013/rb-leipzig-arsenal-antonio-nusa-transfer",
+      "published": "Thu, 17 Dec 2026 20:16:52 EST",
+      "ts": 1797556612.0,
+      "image": ""
+    },
+    {
       "sport": "cricket",
       "source": "GNews Cricket Live",
       "title": "PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary - Cricbuzz",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTdlZS1jMGJqelhHLUVrTk84U2tMclJHU1hjRVM3aUJhQk4wY3otektPemJfRFNxbGx0MTNUbURTZXdEUkpGbmM0cFhtVWctRnVnUmZTeVVGNWNXM3Exd0NLa2dWT0VyQ0YwMm9fV3JUUEhreVV6OEw3aEc5aTQ5WGZGNThzSVFXVkI2WHFpSXA3Z3RLYjAxajF0bUVKampCVlFz?oc=5",
       "published": "Fri, 18 Dec 2026 00:38:27 GMT",
       "ts": 1797554307.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Ex-agent of motocross stars Jett, Hunter Lawrence found guilty of wire fraud",
+      "url": "https://www.espn.com/racing/story/_/id/50812360/jett-hunter-lawrence-agent-lucas-mirtl-trial-verdict",
+      "published": "Thu, 17 Dec 2026 19:09:46 EST",
+      "ts": 1797552586.0,
       "image": ""
     },
     {
@@ -55,6 +316,87 @@
       "published": "Thu, 17 Dec 2026 23:14:55 GMT",
       "ts": 1797549295.0,
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg"
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Inside the NBA's deal with Kawhi Leonard that iced out Steve Ballmer and the Clippers",
+      "url": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
+      "published": "Thu, 17 Dec 2026 18:06:41 EST",
+      "ts": 1797548801.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Bucs OC supporting Irving as RB says on IG, 'I'm not a football player anymore'",
+      "url": "https://www.espn.com/nfl/story/_/id/50811373/buccaneers-oc-zac-robinson-says-supporting-bucky-irving",
+      "published": "Thu, 17 Dec 2026 18:02:27 EST",
+      "ts": 1797548547.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Steelers' Metcalf explains root of MNF sideline frustration: 'I hate losing'",
+      "url": "https://www.espn.com/nfl/story/_/id/50811905/steelers-dk-metcalf-explains-root-mnf-sideline-frustration",
+      "published": "Thu, 17 Dec 2026 18:02:27 EST",
+      "ts": 1797548547.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Dak says he'll scoreboard-watch as Cowboys need to win out, get help",
+      "url": "https://www.espn.com/nfl/story/_/id/50812451/dak-prescott-check-scoreboard-cowboys-need-help",
+      "published": "Thu, 17 Dec 2026 18:02:27 EST",
+      "ts": 1797548547.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Lions RB Gibbs says ankle feels '90-95%,' trending toward return vs. Vikings",
+      "url": "https://www.espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings",
+      "published": "Thu, 17 Dec 2026 18:02:27 EST",
+      "ts": 1797548547.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Seahawks expect Charbonnet (knee) to play despite questionable tag; Lawrence out",
+      "url": "https://www.espn.com/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles",
+      "published": "Thu, 17 Dec 2026 18:02:27 EST",
+      "ts": 1797548547.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Mahomes expects to play Monday, says hamstring strain shouldn't limit him",
+      "url": "https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots",
+      "published": "Thu, 17 Dec 2026 18:02:27 EST",
+      "ts": 1797548547.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Bears RB Swift set to return from one-game absence, play vs. Bills",
+      "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
+      "published": "Thu, 17 Dec 2026 18:02:27 EST",
+      "ts": 1797548547.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?",
+      "url": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
+      "published": "Thu, 17 Dec 2026 18:01:00 EST",
+      "ts": 1797548460.0,
+      "image": ""
     },
     {
       "sport": "football",
@@ -138,6 +480,42 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea23/live/70483a10-fa2d-11f1-89f2-4ff09550d950.jpg"
     },
     {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Wysh List: Will the Minnesota Wild keep Quinn Hughes?",
+      "url": "https://www.espn.com/nhl/story/_/id/50803676/nhl-2026-27-quinn-hughes-minnesota-wild-trade-rumors-contract-future",
+      "published": "Thu, 17 Dec 2026 10:17:21 EST",
+      "ts": 1797520641.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Connor Zilisch's rookie Cup campaign took him from prodigy to preaching patience",
+      "url": "https://www.espn.com/racing/nascar/story/_/id/50782797/connor-zilisch-nascar-rookie",
+      "published": "Thu, 17 Dec 2026 10:07:39 EST",
+      "ts": 1797520059.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "NL West: Is Dodgers' dynasty over? Plus, big moves by Padres ... and Rockies?",
+      "url": "https://www.espn.com/mlb/story/_/id/50780270/nl-west-dodgers-padres-giants-diamondbacks-rockies",
+      "published": "Thu, 17 Dec 2026 07:17:20 EST",
+      "ts": 1797509840.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "State of the AL East: Is Judge still an MVP? Will Blue Jays bounce back?",
+      "url": "https://www.espn.com/mlb/story/_/id/50782972/al-east-state-yankees-blue-jays-red-sox-orioles-rays",
+      "published": "Thu, 17 Dec 2026 07:12:39 EST",
+      "ts": 1797509559.0,
+      "image": ""
+    },
+    {
       "sport": "rugby",
       "source": "GNews Rugby Live",
       "title": "What time and channel is Ulster v Ospreys on? TV and live stream info for the BKT United Rugby Championship match - The Irish News",
@@ -165,6 +543,15 @@
       "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121"
     },
     {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Ferrari CEO won't comment on Horner links but says 'big name' not needed",
+      "url": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna",
+      "published": "Wed, 16 Dec 2026 12:08:28 EST",
+      "ts": 1797440908.0,
+      "image": ""
+    },
+    {
       "sport": "rugby",
       "source": "GNews Rugby Live",
       "title": "LIVE: Sri Lanka v Hong Kong China | Match 3 | Asia Rugby Emirates Men's U19 Championship 2026 - Asia Rugby",
@@ -174,12 +561,48 @@
       "image": ""
     },
     {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Long-time Verstappen engineer to start as McLaren chief racing officer in July",
+      "url": "https://www.espn.com/f1/story/_/id/50790393/max-verstappen-gianpiero-lambiase-red-bull-mclaren",
+      "published": "Tue, 15 Dec 2026 20:57:12 EST",
+      "ts": 1797386232.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Trial begins for motocross stars' agent charged with wire fraud",
+      "url": "https://www.espn.com/racing/story/_/id/50784642/trial-begins-motocross-stars-agent-wire-fraud",
+      "published": "Tue, 15 Dec 2026 16:59:07 EST",
+      "ts": 1797371947.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Brundle: Hamilton and Leclerc will be 'pretty shocked' by Vasseur exit",
+      "url": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari",
+      "published": "Tue, 15 Dec 2026 14:13:36 EST",
+      "ts": 1797362016.0,
+      "image": ""
+    },
+    {
       "sport": "golf",
       "source": "GNews Golf Live",
       "title": "Nedbank Golf Challenge in honour of Gary Player - Leaderboard - DP World Tour",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU0w4VkZrZmladEZGYmZBcFBvZnFiU2dyRjhPSm5zNFVSTk0xTlp0QUNfLVhPZ3RxanhmMDZaVlFuREtvUFF5eUQ5d0pmdjlxY3ZmRDVhMTZWdlRHeWtHbWRTanFYSklxWG8zU2NXbzd1RGI3Ymh6bEVJelVzOExCYkNvLTl1NElCUUVLaEhxd0VKZXhjUWtPZ0xLOTJhQ2p1QndJT01uT2tBY1FwSWZmQ1pmMWZiRW9OVFpHVw?oc=5",
       "published": "Tue, 15 Dec 2026 15:07:36 GMT",
       "ts": 1797347256.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Hamilton pays tribute to Vasseur: F1 career wouldn't look the same without him",
+      "url": "https://www.espn.com/f1/story/_/id/50789233/lewis-hamilton-fred-vasseur-ferrari-exit",
+      "published": "Tue, 15 Dec 2026 09:59:24 EST",
+      "ts": 1797346764.0,
       "image": ""
     },
     {
@@ -207,6 +630,15 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkM4eGJ4Qk5UNF95bXRTN3VpOG1aeUItQWdzZkJObHZabFVObGdaSXN1Uk8xaXhtX3hKRl9ORW42OXpHUmRyek1TcmdfYV9kSHROUlRFcnl1M1UxcURhWXhkTlEwbXRnUHpCVXJzX012Ri11MERPRmdxNmJ0LWFWU29obGhBcGZYR3E4VXVTOVZHSE9rbkYybw?oc=5",
       "published": "Tue, 15 Dec 2026 06:09:10 GMT",
       "ts": 1797314950.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Ecclestone: 'Matter of time' before Hamilton, Leclerc 'got rid of' boss Vasseur",
+      "url": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
+      "published": "Mon, 14 Dec 2026 07:57:08 EST",
+      "ts": 1797253028.0,
       "image": ""
     },
     {
