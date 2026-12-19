@@ -1,87 +1,132 @@
 {
   "app": "NewsPitchGlobal",
-  "updated_at": "2026-12-19T15:57:19.700925+00:00",
+  "updated_at": "2026-12-19T19:28:36.941738+00:00",
   "matches": [
     {
       "sport": "football",
-      "source": "Sky Sports",
-      "title": "Root scores sublime century as England on top despite Ackerman fireworks",
-      "url": "https://www.skysports.com/cricket/news/12040/13625700/englands-joe-root-scores-superb-century-vs-south-africa-in-first-test-before-marques-ackerman-slams-86-ball-ton",
-      "published": "Sat, 19 Dec 2026 15:30:00 GMT",
-      "ts": 1797694200.0,
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joe-root-england_7437162.jpg?20261219121857"
+      "source": "BBC Football",
+      "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 19:06:55 GMT",
+      "ts": 1797707215.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09da/live/e67f8d70-fbd9-11f1-b5f9-8b264c658e18.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "The Rangers 'revelation' who trains in his local park",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 18:49:48 GMT",
+      "ts": 1797706188.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75bf/live/d6961e80-fbb9-11f1-8aa7-cd9aa2e3332e.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 18:46:10 GMT",
+      "ts": 1797705970.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db5a/live/1e122130-fbd0-11f1-9a8c-55ba8513df27.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 18:37:44 GMT",
+      "ts": 1797705464.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34f2/live/cafb1d20-fbd0-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "sport": "football",
       "source": "Sky Sports",
-      "title": "Silva's header gives Bournemouth lead vs Coventry LIVE!",
-      "url": "https://www.skysports.com/football/bournemouth-vs-coventry-city/live/559595",
-      "published": "Sat, 19 Dec 2026 14:48:00 GMT",
-      "ts": 1797691680.0,
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-antonio-silva-bournemouth_7437473.jpg?20261219155139"
-    },
-    {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "Wade Out springs a surprise in the Long Walk Hurdle!",
-      "url": "https://www.skysports.com/watch/video/13625675/wade-out-springs-a-surprise-in-the-long-walk-hurdle",
-      "published": "Sat, 19 Dec 2026 14:43:00 GMT",
-      "ts": 1797691380.0,
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-wade-out-ascot-olly-murphy_7437395.jpg?20261219145246"
-    },
-    {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
-      "url": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
-      "published": "Sat, 19 Dec 2026 14:20:00 GMT",
-      "ts": 1797690000.0,
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-harvey-barnes-newcastle-united_7437286.jpg?20261219134621"
-    },
-    {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "Dubois rematch in AJ's sights as team eyes undisputed title dream",
-      "url": "https://www.skysports.com/boxing/news/12040/13625615/anthony-joshua-has-rematch-with-daniel-dubois-in-his-sights-as-team-eyes-dream-undisputed-title-fight-to-end-career",
-      "published": "Sat, 19 Dec 2026 13:45:00 GMT",
-      "ts": 1797687900.0,
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-anthony-joshua-tyson-fury_7437242.jpg?20261219132556"
+      "title": "World Darts Championship: De Decker vs Kumar with Aspinall to come LIVE!",
+      "url": "https://www.skysports.com/darts/live-blog/12040/13623768/world-darts-championship-dave-chisnall-danny-noppert-and-nathan-aspinall-all-in-first-round-action-at-alexandra-palace",
+      "published": "Sat, 19 Dec 2026 18:30:00 GMT",
+      "ts": 1797705000.0,
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-world-darts-championship_7429811.jpg?20261210163233"
     },
     {
       "sport": "rugby",
       "source": "GNews Rugby Live",
-      "title": "LIVE NOW: Stormers v Lions - Rugby365",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGRsT3J4VHhEQzdncVNMcVdUWU9kdUk4bm1Zcy12ZDdNdmhIMGxkOEdOd3ppdXFXakItUjN3NUU1MmdaNVRjVVNvTVRpUExsdDBhbUQxczhTcnozZEU5LUxON1NQN3k3ZWVmM0w5cTBLd3dmcUVmZWxjR0tsLWVNTlVGRTZTM0FFc0IwMDRvbkY?oc=5",
-      "published": "Sat, 19 Dec 2026 13:08:35 GMT",
-      "ts": 1797685715.0,
+      "title": "Live: URC: Leinster v Glasgow updates - RTE.ie",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWG1LT204czFLd21BRkhMWjJMdUhHd2Y1a3hNa2RwblF6LWttWlg2Vkp2MDVNbkNBMHJ0QUpvT2FBYzQ1WndYd05TdUJMc05XTXRWLXVwYVNQcnRCQVRyVldnWEZ2MWx2LTVRZHJDNXI3cFBrdEZyWW5CR2FzOGNabmRWYzFzSlU?oc=5",
+      "published": "Sat, 19 Dec 2026 18:29:52 GMT",
+      "ts": 1797704992.0,
       "image": ""
     },
     {
       "sport": "football",
       "source": "Sky Sports",
-      "title": "Fulham down to ten at Leeds LIVE!",
-      "url": "https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
-      "published": "Sat, 19 Dec 2026 13:00:00 GMT",
-      "ts": 1797685200.0,
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-shea-charles-sean-longstaff_7437460.jpg?20261219153533"
+      "title": "'England's greatest batter and bloke' - Anderson backs Root to pass Tendulkar",
+      "url": "https://www.skysports.com/cricket/news/12040/13625864/england-captain-joe-root-will-pass-sachin-tendulkar-as-leading-all-time-test-run-scorer-says-sir-james-anderson",
+      "published": "Sat, 19 Dec 2026 18:00:00 GMT",
+      "ts": 1797703200.0,
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-root-england_7437731.jpg?20261219180615"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Jaissle's improving Newcastle are Premier League's best away team",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 17:35:14 GMT",
+      "ts": 1797701714.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg"
     },
     {
       "sport": "football",
       "source": "Sky Sports",
-      "title": "Root's magnificent hundred puts England in command",
-      "url": "https://www.skysports.com/watch/video/13625592/south-africa-vs-england-first-test-day-three-highlights",
-      "published": "Sat, 19 Dec 2026 12:45:00 GMT",
-      "ts": 1797684300.0,
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-england-sa_7437187.jpg?20261219124645"
+      "title": "Boro stay top after edging past Portsmouth",
+      "url": "https://www.skysports.com/football/middlesbrough-vs-portsmouth/report/560754",
+      "published": "Sat, 19 Dec 2026 17:15:00 GMT",
+      "ts": 1797700500.0,
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tommy-conway-middlesbrough_7437541.jpg?20261219162703"
     },
     {
-      "sport": "rugby",
-      "source": "GNews Rugby Live",
-      "title": "URC: Munster 10-0 Scarlets recap - RTE.ie",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkdKeEFDdWdJMkZDNmU5cVpCbTZiQVgzUTVJOUlZVzNjUkY3R1djSGRjd1ROX3hyMndOOXFjNmFReHZFSXp3WldJSDlPeXNOb3dxcDE5VUU0SGdDNldYU09INmFScGVVTjJqZkFVRnBwaXp3bXRHNWp2SWpTbzFtckJadzFLVkdkMGU1U1Nn?oc=5",
-      "published": "Sat, 19 Dec 2026 12:05:56 GMT",
-      "ts": 1797681956.0,
-      "image": ""
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Falkirk comeback earns draw at St Mirren",
+      "url": "https://www.skysports.com/football/st-mirren-vs-falkirk/report/558446",
+      "published": "Sat, 19 Dec 2026 17:00:00 GMT",
+      "ts": 1797699600.0,
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-ethan-laidlaw-falkirk_7437730.jpg?20261219180458"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Diabate's stoppage-time goal earns St Johnstone draw at Hibs",
+      "url": "https://www.skysports.com/football/hibernian-vs-st-johnstone/report/558443",
+      "published": "Sat, 19 Dec 2026 17:00:00 GMT",
+      "ts": 1797699600.0,
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-cheick-diabate-st-johnstone_7437754.jpg?20261219181436"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Haaland sees off Hull despite scare after Donnarumma error",
+      "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
+      "published": "Sat, 19 Dec 2026 17:00:00 GMT",
+      "ts": 1797699600.0,
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-erling-haaland-manchester-city_7437507.jpg?20261219161021"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Sakamoto's late header earns Coventry crucial point at Bournemouth",
+      "url": "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595",
+      "published": "Sat, 19 Dec 2026 17:00:00 GMT",
+      "ts": 1797699600.0,
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tatsuhiro-sakamoto_7437574.jpg?20261219165858"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Leeds late show sinks 10-man Fulham as VAR takes centre-stage",
+      "url": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
+      "published": "Sat, 19 Dec 2026 17:00:00 GMT",
+      "ts": 1797699600.0,
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-dominic-clavert-lewin_7437562.jpg?20261219164535"
     },
     {
       "sport": "golf",
@@ -100,15 +145,6 @@
       "published": "Sat, 19 Dec 2026 11:42:40 GMT",
       "ts": 1797680560.0,
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg"
-    },
-    {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "Portsmouth holding Boro after avoiding '100-per-cent' red LIVE!",
-      "url": "https://www.skysports.com/football/middlesbrough-vs-portsmouth/live/560754",
-      "published": "Sat, 19 Dec 2026 11:30:00 GMT",
-      "ts": 1797679800.0,
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-middlesbrough-portsmouth_7437435.jpg?20261219151854"
     },
     {
       "sport": "cricket",
@@ -156,42 +192,6 @@
       "image": ""
     },
     {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "The people in football with a mission to save lives",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 06:18:18 GMT",
-      "ts": 1797661098.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c321/live/735f3070-f8a0-11f1-bf9a-b5a2f62eb40e.png"
-    },
-    {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 21:46:09 GMT",
-      "ts": 1797630369.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b474/live/02d348d0-fb2c-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 20:53:24 GMT",
-      "ts": 1797627204.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a956/live/3b9f8320-fb24-11f1-b476-73bd23d0bc34.png"
-    },
-    {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 20:14:31 GMT",
-      "ts": 1797624871.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg"
-    },
-    {
       "sport": "rugby",
       "source": "GNews Rugby Live",
       "title": "Gloucester Rugby vs. Saracens Lineups As Tomos Williams Returns To Kingsholm - FloRugby",
@@ -201,13 +201,13 @@
       "image": ""
     },
     {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "'Irritated and angry' - Frank's notes reveal player welfare worries",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 16:35:49 GMT",
-      "ts": 1797611749.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56b5/live/9b11be90-fafc-11f1-83aa-1be806eb3ef7.jpg"
+      "sport": "rugby",
+      "source": "GNews Rugby Live",
+      "title": "Rugby today: 3 exciting Friday games, TV and teams - Dave.Sport",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hTi1UMHZLUHZuSkFsSGRyOWhZa0FqSjVQNXFVSXRvbVdnREhuRzVfNHcyaFpDdlliMkJ4MlRlRm9yRUxFOTl3c20wNTl0SnRwOVJHaUV1TWFDWmUyWll3aFlxOVY5QQ?oc=5",
+      "published": "Fri, 18 Dec 2026 10:53:44 GMT",
+      "ts": 1797591224.0,
+      "image": ""
     },
     {
       "sport": "rugby",
@@ -239,10 +239,10 @@
     {
       "sport": "golf",
       "source": "GNews Golf Live",
-      "title": "AfrAsia Bank Mauritius Open - Leaderboard - DP World Tour",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVdFa3lCZmVIVjlKbUNES0x5bEdNQlp6ZVJwRDFjNUEtUjVIdWtONURzWUliSWV5cm8wWWhIMG9OVDVta2pBUEJXbzFCdE5xV2l4ek96VExHRVp1T2oweExzeVBsT3FNRi1SMkVZbkV3cklzbjNZdFczd2xhVmNCLWRCcjJrOFFCeDI1SzdMazhNd3VtRFdreUdMZHJmZkRBZUE?oc=5",
-      "published": "Tue, 15 Dec 2026 13:56:40 GMT",
-      "ts": 1797343000.0,
+      "title": "DP World Tour Championship - Leaderboard - DP World Tour",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkM5S19lYkdFamtoV3dZZ2ljM0JTbVRVYUFyMThzeXZ1RkItNTlsU1hvaHhHV01xb3lkWUxtQnhOaFh2NHcycWdLMk9nLXcyZ0FOclVITkc5T1BwT2J6a29yeXdtUlVXZjExcWEtY0FabUd2clQxNENQZkNSZkxOVzJXakhYZ3VGQkN5QUxCRFNYNWlRYUtxR1JiWmFaTjEz?oc=5",
+      "published": "Tue, 15 Dec 2026 10:37:54 GMT",
+      "ts": 1797331074.0,
       "image": ""
     },
     {
@@ -324,6 +324,15 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDazJSeFpoUnV4VG11WkJyN2U0SGFwNWJVMVptQWJ2OUI0VU55ZVkxTm1PUTV3NGIwSTB2Q3RqTlhlbERiVGV0c2h6TG5CN1JaRUdRTlhn?oc=5",
       "published": "Sun, 22 Nov 2026 08:00:00 GMT",
       "ts": 1795334400.0,
+      "image": ""
+    },
+    {
+      "sport": "tennis",
+      "source": "GNews Tennis Live",
+      "title": "Copa Colsanitas Colsubsidio 2026 Scores | Latest Scores & Live Updates - WTA Tennis",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tZ21YbTZqRkRlUV9lMTgxWnMxZlRES0ZRR3dKOEwzSnZ5ZkxPS0VNRUJaV01sQUxXZTMyeHluZHlESTdvTGdvVWxqeUxlbVlTLVJIQkpTYzBsLTZpem5IUnpSbjlFN3F2eEtYSA?oc=5",
+      "published": "Thu, 19 Nov 2026 14:32:27 GMT",
+      "ts": 1795098747.0,
       "image": ""
     },
     {
@@ -540,15 +549,6 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0luSHFoRXFFejB0OEhmbU5renpieUlJdFUzd2l5VkFHX3UyQXpuZ2RqcXBTTTJtMk16dE9jeUFSTGtqbFFia1A0V1lSQVpMQ3lSSnhmY0lfV09pRFl0YkhUY2RBLWtTaGg5a0pvRVdWVHJ6S0ZpVkxLdDdXX2lfc2dZUHpnbGtrMzkzdHcycndUNmx2bkpPLV9mRnkxNVY1YWdGbTBSZ0xmSThV?oc=5",
       "published": "Tue, 10 Mar 2026 07:00:00 GMT",
       "ts": 1773126000.0,
-      "image": ""
-    },
-    {
-      "sport": "tennis",
-      "source": "GNews Tennis Live",
-      "title": "Qatar TotalEnergies Open 2026 2026 Scores | Latest Scores & Live Updates - WTA Tennis",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10c0dzZHJhY00xcDBKNnpqVXNTRUY3ZnVlbXFQakZoaG9QdXl3QzAxWmU3NUVxZm82ZzNaMVJ4YzFOWW5UMGFudWpqZlBwLUF0LTRWXzJGWFo2UDNiRlpQcTNkUF95TjJyRzdZ?oc=5",
-      "published": "Thu, 09 Oct 2025 18:29:54 GMT",
-      "ts": 1760034594.0,
       "image": ""
     },
     {
