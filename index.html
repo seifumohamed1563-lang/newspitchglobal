@@ -327,9 +327,54 @@ function bottomTab(tab,button){
 document.getElementById("search").addEventListener("keydown",e=>{
  if(e.key==="Enter")loadNews();
 });
+const NPG_SEEN_KEY = "npg_seen_links_v1";
+let npgSeen = new Set(JSON.parse(localStorage.getItem(NPG_SEEN_KEY) || "[]"));
+let npgFirstSync = true;
+
+async function syncFeedDelta() {
+  if (document.hidden || (typeof loading !== "undefined" && loading)) return;
+  try {
+    const res = await fetch("./feed.json?t=" + Date.now(), { cache: "no-store" });
+    if (!res.ok) return;
+    const data = await res.json();
+    const raw = Array.isArray(data.items) ? data.items : [];
+
+    const normalized = raw
+      .map(it => ({
+        ...it,
+        link: it.link || it.url || "",
+        tsNum: Number(it.ts || 0)
+      }))
+      .sort((a, b) => b.tsNum - a.tsNum);
+
+    if (npgFirstSync) {
+      npgFirstSync = false;
+      normalized.slice(0, 400).forEach(x => x.link && npgSeen.add(x.link));
+      localStorage.setItem(NPG_SEEN_KEY, JSON.stringify([...npgSeen].slice(-3000)));
+      return;
+    }
+
+    const fresh = normalized.filter(x => x.link && !npgSeen.has(x.link));
+    if (!fresh.length) return;
+
+    fresh.forEach(x => npgSeen.add(x.link));
+    localStorage.setItem(NPG_SEEN_KEY, JSON.stringify([...npgSeen].slice(-3000)));
+
+    if (typeof known !== "undefined") {
+      fresh.forEach(x => known.add(x.link));
+    }
+    stories = [...fresh, ...stories].slice(0, 500);
+    if (document.getElementById("status")) {
+      document.getElementById("status").textContent = stories.length + " stories";
+    }
+    render();
+  } catch (_) {}
+}
 
 loadNews();
-setInterval(()=>{if(!document.hidden&&!loading)loadNews()},300000);
+setInterval(syncFeedDelta, 15000);
+
+
 </script>
 </body>
 </html>
