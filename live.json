@@ -1,24 +1,96 @@
 {
   "app": "NewsPitchGlobal",
-  "updated_at": "2026-12-19T19:28:36.941738+00:00",
+  "updated_at": "2026-12-19T22:26:41.268074+00:00",
   "matches": [
     {
       "sport": "football",
       "source": "BBC Football",
-      "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 19:06:55 GMT",
-      "ts": 1797707215.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09da/live/e67f8d70-fbd9-11f1-b5f9-8b264c658e18.jpg"
+      "title": "Match of the Day",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 23:37:55 GMT",
+      "ts": 1797723475.0,
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptyp8n.jpg"
     },
     {
       "sport": "football",
       "source": "BBC Football",
-      "title": "The Rangers 'revelation' who trains in his local park",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 18:49:48 GMT",
-      "ts": 1797706188.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75bf/live/d6961e80-fbb9-11f1-8aa7-cd9aa2e3332e.jpg"
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 21:58:13 GMT",
+      "ts": 1797717493.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg"
+    },
+    {
+      "sport": "cricket",
+      "source": "GNews Cricket Live",
+      "title": "PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary - Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTdlZS1jMGJqelhHLUVrTk84U2tMclJHU1hjRVM3aUJhQk4wY3otektPemJfRFNxbGx0MTNUbURTZXdEUkpGbmM0cFhtVWctRnVnUmZTeVVGNWNXM3Exd0NLa2dWT0VyQ0YwMm9fV3JUUEhreVV6OEw3aEc5aTQ5WGZGNThzSVFXVkI2WHFpSXA3Z3RLYjAxajF0bUVKampCVlFz?oc=5",
+      "published": "Sat, 19 Dec 2026 20:32:24 GMT",
+      "ts": 1797712344.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 20:17:15 GMT",
+      "ts": 1797711435.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Coventry earn late point to extend Bournemouth's winless run",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 20:00:40 GMT",
+      "ts": 1797710440.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89dd/live/e8172b20-fbde-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 20:00:34 GMT",
+      "ts": 1797710434.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53aa/live/5a76c380-fbd3-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 20:00:31 GMT",
+      "ts": 1797710431.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c8c/live/811b9d40-fbe1-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 20:00:18 GMT",
+      "ts": 1797710418.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1641/live/bb0414a0-fbe7-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Gakpo double sees Liverpool jump to third in PL table",
+      "url": "https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
+      "published": "Sat, 19 Dec 2026 19:39:00 GMT",
+      "ts": 1797709140.0,
+      "image": "https://e0.365dm.com/26/12/1920x1080/sky-sports-premier-league-liverpool_7437867.jpg?20261219194131"
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
+      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+      "published": "Sat, 19 Dec 2026 19:25:00 GMT",
+      "ts": 1797708300.0,
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-cody-gakpo-liverpool_7437890.jpg?20261219195047"
     },
     {
       "sport": "football",
@@ -31,30 +103,12 @@
     },
     {
       "sport": "football",
-      "source": "BBC Football",
-      "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 18:37:44 GMT",
-      "ts": 1797705464.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34f2/live/cafb1d20-fbd0-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "sport": "football",
       "source": "Sky Sports",
-      "title": "World Darts Championship: De Decker vs Kumar with Aspinall to come LIVE!",
+      "title": "World Darts Championship: Woodhouse in action after Aspinall beats Van Schie LIVE!",
       "url": "https://www.skysports.com/darts/live-blog/12040/13623768/world-darts-championship-dave-chisnall-danny-noppert-and-nathan-aspinall-all-in-first-round-action-at-alexandra-palace",
       "published": "Sat, 19 Dec 2026 18:30:00 GMT",
       "ts": 1797705000.0,
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-world-darts-championship_7429811.jpg?20261210163233"
-    },
-    {
-      "sport": "rugby",
-      "source": "GNews Rugby Live",
-      "title": "Live: URC: Leinster v Glasgow updates - RTE.ie",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWG1LT204czFLd21BRkhMWjJMdUhHd2Y1a3hNa2RwblF6LWttWlg2Vkp2MDVNbkNBMHJ0QUpvT2FBYzQ1WndYd05TdUJMc05XTXRWLXVwYVNQcnRCQVRyVldnWEZ2MWx2LTVRZHJDNXI3cFBrdEZyWW5CR2FzOGNabmRWYzFzSlU?oc=5",
-      "published": "Sat, 19 Dec 2026 18:29:52 GMT",
-      "ts": 1797704992.0,
-      "image": ""
     },
     {
       "sport": "football",
@@ -64,24 +118,6 @@
       "published": "Sat, 19 Dec 2026 18:00:00 GMT",
       "ts": 1797703200.0,
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-root-england_7437731.jpg?20261219180615"
-    },
-    {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "Jaissle's improving Newcastle are Premier League's best away team",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 17:35:14 GMT",
-      "ts": 1797701714.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg"
-    },
-    {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "Boro stay top after edging past Portsmouth",
-      "url": "https://www.skysports.com/football/middlesbrough-vs-portsmouth/report/560754",
-      "published": "Sat, 19 Dec 2026 17:15:00 GMT",
-      "ts": 1797700500.0,
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tommy-conway-middlesbrough_7437541.jpg?20261219162703"
     },
     {
       "sport": "football",
@@ -111,48 +147,12 @@
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-erling-haaland-manchester-city_7437507.jpg?20261219161021"
     },
     {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "Sakamoto's late header earns Coventry crucial point at Bournemouth",
-      "url": "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595",
-      "published": "Sat, 19 Dec 2026 17:00:00 GMT",
-      "ts": 1797699600.0,
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tatsuhiro-sakamoto_7437574.jpg?20261219165858"
-    },
-    {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "Leeds late show sinks 10-man Fulham as VAR takes centre-stage",
-      "url": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
-      "published": "Sat, 19 Dec 2026 17:00:00 GMT",
-      "ts": 1797699600.0,
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-dominic-clavert-lewin_7437562.jpg?20261219164535"
-    },
-    {
       "sport": "golf",
       "source": "GNews Golf Live",
       "title": "2026 PNC Championship leaderboard, live updates, tee times for Saturday's Round 1 - Yahoo Sports",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaDZtTm95cGJ1UzhHVTAzWDRub05pN0plQVhCYlhJS1d0YkM0UzlOTnRNd0U5Ny0tcDNkdkJUM1RMWHRBcUMycm9wSUJwZDY2YW9GMVVKM0xzOHItdDNVYlJ3VEY3TU9tNTlOM3JRMXVBSUpBaTkyWmNJbHZYVTVzcjZuMTlIZHdmTTc3SXFLUXgzN1dfNVpZ?oc=5",
       "published": "Sat, 19 Dec 2026 12:02:11 GMT",
       "ts": 1797681731.0,
-      "image": ""
-    },
-    {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "Door 'even more closed' on Endrick exit - Mourinho",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 11:42:40 GMT",
-      "ts": 1797680560.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg"
-    },
-    {
-      "sport": "cricket",
-      "source": "GNews Cricket Live",
-      "title": "PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary - Cricbuzz",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTdlZS1jMGJqelhHLUVrTk84U2tMclJHU1hjRVM3aUJhQk4wY3otektPemJfRFNxbGx0MTNUbURTZXdEUkpGbmM0cFhtVWctRnVnUmZTeVVGNWNXM3Exd0NLa2dWT0VyQ0YwMm9fV3JUUEhreVV6OEw3aEc5aTQ5WGZGNThzSVFXVkI2WHFpSXA3Z3RLYjAxajF0bUVKampCVlFz?oc=5",
-      "published": "Sat, 19 Dec 2026 11:26:49 GMT",
-      "ts": 1797679609.0,
       "image": ""
     },
     {
@@ -165,22 +165,13 @@
       "image": ""
     },
     {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "Do Celtic face goalkeeping conundrum for critical spell?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 09:40:07 GMT",
-      "ts": 1797673207.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cec/live/e1c66f00-f964-11f1-86f1-6bc2a33d8627.jpg"
-    },
-    {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 07:39:44 GMT",
-      "ts": 1797665984.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ebe/live/1be53bb0-faf7-11f1-80c4-a99833a66197.jpg"
+      "sport": "rugby",
+      "source": "GNews Rugby Live",
+      "title": "RECAP: Stormers v Lions - Rugby365",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGRsT3J4VHhEQzdncVNMcVdUWU9kdUk4bm1Zcy12ZDdNdmhIMGxkOEdOd3ppdXFXakItUjN3NUU1MmdaNVRjVVNvTVRpUExsdDBhbUQxczhTcnozZEU5LUxON1NQN3k3ZWVmM0w5cTBLd3dmcUVmZWxjR0tsLWVNTlVGRTZTM0FFc0IwMDRvbkY?oc=5",
+      "published": "Sat, 19 Dec 2026 07:56:38 GMT",
+      "ts": 1797666998.0,
+      "image": ""
     },
     {
       "sport": "cricket",
@@ -201,12 +192,39 @@
       "image": ""
     },
     {
+      "sport": "athletics",
+      "source": "GNews Athletics Olympics",
+      "title": "The Athletic’s NFL Simulator 2026: Live forecast of playoff picture and outcomes for every team - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdDZ1bXc2WHpRS0tsb25VdjhNWFRJQ3IzUmtHNTQtLVh4cFdkWTlGeE9MZlZaMWlzaURNQnNESHA2d1dCelV4eU1UVm1ObVpFbUVNNEFiOXE0dVNwYUtzTXlRbE5ncnN4eDBVYlJLckpRb0JLYUx5OEZNM2xHZWo4VFgxSnp6dFE?oc=5",
+      "published": "Fri, 18 Dec 2026 16:36:59 GMT",
+      "ts": 1797611819.0,
+      "image": ""
+    },
+    {
       "sport": "rugby",
       "source": "GNews Rugby Live",
       "title": "Rugby today: 3 exciting Friday games, TV and teams - Dave.Sport",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hTi1UMHZLUHZuSkFsSGRyOWhZa0FqSjVQNXFVSXRvbVdnREhuRzVfNHcyaFpDdlliMkJ4MlRlRm9yRUxFOTl3c20wNTl0SnRwOVJHaUV1TWFDWmUyWll3aFlxOVY5QQ?oc=5",
       "published": "Fri, 18 Dec 2026 10:53:44 GMT",
       "ts": 1797591224.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "World Darts Championship schedule: Littler and Greaves headline Sunday",
+      "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
+      "published": "Fri, 18 Dec 2026 10:30:00 GMT",
+      "ts": 1797589800.0,
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-luke-littler-world-darts-championship_7430848.jpg?20261211212828"
+    },
+    {
+      "sport": "tennis",
+      "source": "GNews Tennis Live",
+      "title": "Nicola Ion Amadatus Admiraal live score and H2H results - Sofascore",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZnhVUjlXWjZhY0lXTy1EemZXWEFaMm1Zb1cyNXNYTHBjeWFHMEFYZmJsMUhpUjA0ZXZFdW11cUZRLWlTUEE0bkNhZHo0dFVsenRKa3VhYnJGZEswaGZMOGxXM2swTl9haWNqbzdvdlA4ZURNdDAxWWxyNXRyNS1CdlVFUQ?oc=5",
+      "published": "Thu, 17 Dec 2026 13:39:01 GMT",
+      "ts": 1797514741.0,
       "image": ""
     },
     {
@@ -237,15 +255,6 @@
       "image": ""
     },
     {
-      "sport": "golf",
-      "source": "GNews Golf Live",
-      "title": "DP World Tour Championship - Leaderboard - DP World Tour",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkM5S19lYkdFamtoV3dZZ2ljM0JTbVRVYUFyMThzeXZ1RkItNTlsU1hvaHhHV01xb3lkWUxtQnhOaFh2NHcycWdLMk9nLXcyZ0FOclVITkc5T1BwT2J6a29yeXdtUlVXZjExcWEtY0FabUd2clQxNENQZkNSZkxOVzJXakhYZ3VGQkN5QUxCRFNYNWlRYUtxR1JiWmFaTjEz?oc=5",
-      "published": "Tue, 15 Dec 2026 10:37:54 GMT",
-      "ts": 1797331074.0,
-      "image": ""
-    },
-    {
       "sport": "mma-boxing",
       "source": "GNews UFC Boxing Live",
       "title": "Final Results & Scorecards | Fury vs Joshua - UFC.com",
@@ -261,6 +270,15 @@
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYlgxQUloV2tlZC1OUDNhMmpkQ0szNTJ6NW1lN1hJSWpxamNNckkzb0ZMRm1NV29mQ1JWU2psVlVaWTZHOTBLQnRkU0RrSzdPVEY1a19TcG1mcUUxWC1fOFE2NlhjTUFyWlI2VHF6M0w2UUZ5THdjVmFjTVRlYk54VnNMc2tDdzNManhWZGp0eEQ3TjVKVGpuc1VGcERTREFwOUg3RS13WEROU2M2UDlKWVBWOU5FU1ZKZG9SOEswZm1aLTRmZ00yeEhNQXRGT0MtNmpkNU1DNGNtVWpTRFJfeDdkVmtnY011c1k3ZWFTUU9wVkVJLTFrQVluR3BHSVcw?oc=5",
       "published": "Wed, 09 Dec 2026 08:00:00 GMT",
       "ts": 1796803200.0,
+      "image": ""
+    },
+    {
+      "sport": "golf",
+      "source": "GNews Golf Live",
+      "title": "Rory McIlroy five back after 'scrappy' opening round at Australian Open - PGA Tour",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPXzdHY2lHRi1iQXdmS0pQd0F1YW1yMHBxcksyVjZiWW00bFNJTzVZQWJZYjJRVE9TNzZxUXRVaERTa0gtcmxhOFdPV3lPbUtpcU9ENXFLOE9CTjRjd215MmZNZVFNdk1pQ0hxcXNrV1Vqb085NF9WMF9WM3M5NG1qVHROVXQtN0o0OHl4VVI1T0h5VHJJc09yWFF4d2VPRHgtRm9fZVNpSWFYQlZSVlktVjd5SHZsdnFsMUVkczJDZ3IyRGx4LU1fTnB6TnBhNU1jcGlzLXdNNThjV2VDcjRMVHIwdVdVdXY2MldMdHpDQTVNVDQySU9sd2RUTnhhLXFERzRWYkxlQU9tTlU?oc=5",
+      "published": "Fri, 04 Dec 2026 18:27:54 GMT",
+      "ts": 1796408874.0,
       "image": ""
     },
     {
@@ -282,15 +300,6 @@
       "image": ""
     },
     {
-      "sport": "athletics",
-      "source": "GNews Athletics Olympics",
-      "title": "How fast can Agnes Ngetich run in her marathon debut at the Valencia Marathon? Start times and how to watch live - Olympics",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTRaQWxERkltaFBfR1piRGRwbVhuOUEyNlBjZ3h5anZXLWdxQ3Ftc2IyVjlVSlFTYjJ5ekN5RThTS1Q4cTJDT0RMc2JYVEIySFpVdDNuUEtxQzE5aXZyQmN5czdKcmxzWERNbG9JTUdyNW00VzVlaVBiamJzMGdyM0tMSHdzSzY5bDRWazZB?oc=5",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "ts": 1796025600.0,
-      "image": ""
-    },
-    {
       "sport": "rugby",
       "source": "GNews Rugby Live",
       "title": "How to watch Nations Championship Finals Weekend 2026: FREE live streams - TechRadar",
@@ -300,21 +309,21 @@
       "image": ""
     },
     {
+      "sport": "cricket",
+      "source": "GNews Cricket Live",
+      "title": "Super 90 League 2026 schedule, live scores and results - Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qRGdBN3hIbWp2by1nY0lTbHppckFOOVRYalZHVGJJY1lIVWRtMGZzRTV5UnpXeGt6MmZmMlk3cUwzWlRnRWtUZnk2SmFkWGprUFdkdUZ5QTJVcV9hc1BWQXo5QUhnMVh1SmlJN2pVRE5TdHVtVS0zTDV4VUpGV1k?oc=5",
+      "published": "Sat, 28 Nov 2026 12:03:24 GMT",
+      "ts": 1795867404.0,
+      "image": ""
+    },
+    {
       "sport": "rugby",
       "source": "GNews Rugby Live",
       "title": "How to watch Nations Championship 2026 rugby: Live streams, TV channels, start times, latest fixture schedule - Yahoo Sports",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObFhjOS0xOHVUc0xLRUFUeTFpamJ6akJtTTFXQm5XbEg0aFZubUhvWDllTkZpbG40eXdZSlhhLXkzejZodE1lNmdfbDZmVkUzbEpZVGpSZU9XRktOeFFpa2pIWnV5elVBU1BwbThUcERuQW0xQ29GdWJpSlJWNUtKWFR1TVNpcGdyQkdsOGJjYw?oc=5",
       "published": "Fri, 27 Nov 2026 08:00:00 GMT",
       "ts": 1795766400.0,
-      "image": ""
-    },
-    {
-      "sport": "cricket",
-      "source": "GNews Cricket Live",
-      "title": "Indian Softball Cricket League 2026 schedule, live scores and results - Cricbuzz",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0IyTmJrbEJ2T0p1ampibXYyazNXaXJLbEM2T0pSWHdTMEJ1SW85WlhrU3hxd2R6OWxvc3pLVzVXZEdxVVJZMWZKS0lXN0JiY0ZhMDJaam42eWxVYnhHM21EM25Sd253RHBobmNzVE56SlQzMmNBNDR1TFlScVRvbDhFQjEzTDBaRzJPYVNWcEhrZ2s?oc=5",
-      "published": "Mon, 23 Nov 2026 12:10:19 GMT",
-      "ts": 1795435819.0,
       "image": ""
     },
     {
@@ -333,6 +342,15 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tZ21YbTZqRkRlUV9lMTgxWnMxZlRES0ZRR3dKOEwzSnZ5ZkxPS0VNRUJaV01sQUxXZTMyeHluZHlESTdvTGdvVWxqeUxlbVlTLVJIQkpTYzBsLTZpem5IUnpSbjlFN3F2eEtYSA?oc=5",
       "published": "Thu, 19 Nov 2026 14:32:27 GMT",
       "ts": 1795098747.0,
+      "image": ""
+    },
+    {
+      "sport": "tennis",
+      "source": "GNews Tennis Live",
+      "title": "Tennis 2026 results: Grand Slams, plus the ATP and WTA Tours - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQmI5dmJjZUZRclhSTHlialVlTThiSy1BRlpTSmpOVUlvbnNOY3FXT0hiRWJ6NnRYQm1hYjVaZnJFSU9Ob3hFeHNxRHlrOWRuV3FTMEZWWFJXU0wyY3pQT0tzVGRaT3BFX0xTX1BpSnBFaDAyUWxaM2VDOTdJbEt3ZG5ESlM1TlBCSkw4MHk0a3A0RHk0Z2FSQUQ4TTd2Rm1qYWhva2VoZDRLOW1HNVBSS25QdVVpYi1XY1dOZ1pvSV9iNWk2ZEdJdFF3?oc=5",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "ts": 1794816000.0,
       "image": ""
     },
     {
@@ -369,6 +387,15 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdmpCaW5RRURSVFVIa2VUc2xKcENzX29RNlVmcnFGX0lwZm9HVjBTZzQ3WlFva0Vvd2FxWW1UQzZ2djBXS25sMzJqck4wa29nTGRkOXd5QnpsM2N0ZGFRa0tOeURTcnJ0OWVlU3ZwN0Vma0ZsbTdpdTZHeHltN1l2bXJPUThOcl9fbGFLcWJmWDd6TmUwd1dNc3pR?oc=5",
       "published": "Wed, 14 Oct 2026 02:42:23 GMT",
       "ts": 1791945743.0,
+      "image": ""
+    },
+    {
+      "sport": "cricket",
+      "source": "GNews Cricket Live",
+      "title": "ENGCH vs AUSCH, 16th Match, World Championship of Legends 2026 - Commentary - Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0otTkxWTlFoMlB6R1VtdWhiQVdvODBiek10SFJjMHRCRVBTSWo4c0FRUThBUDdXTy12Zkd6YThqWFVpbGszZ09BcGR6Nndsck1zeVcwUEJJeEY3eC0xZmc3X19TYkNDOEFOcEJPcnFSbTRHV2Y1WHI4MlZaT2VQM2hEVnV0andYMHFJSFdZOEZzRTh1eW4tX0hwYmI1WVM2UEw5UVNHSUpxay1oU1dhY2pR?oc=5",
+      "published": "Mon, 05 Oct 2026 14:40:45 GMT",
+      "ts": 1791211245.0,
       "image": ""
     },
     {
@@ -534,15 +561,6 @@
       "image": ""
     },
     {
-      "sport": "cricket",
-      "source": "GNews Cricket Live",
-      "title": "ICC Women's T20 World Cup Fixtures, Live Score, Schedule, Points Table & News - Cricinfo",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlYVdGaFRabUJ1U2ItZl93WDlrSVBVdlpFcXFXUTdJVjVkRXRlcXA1T3ZDeEYzems2TlNFY2xwak9PMVdLMlFXeDM0WTdKZGhfeGpkTmJnNlJaZEdBV3RVSUswOGpYbXVMQWZiSjBKeDk2ZVZNeEhOSW1n?oc=5",
-      "published": "Tue, 16 Jun 2026 13:39:10 GMT",
-      "ts": 1781617150.0,
-      "image": ""
-    },
-    {
       "sport": "tennis",
       "source": "GNews Tennis Live",
       "title": "Tennis: 2026 Indian Wells Open: All results, full set scores, and match winners - Olympics",
@@ -558,24 +576,6 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iWFN1YXRRX0NmRERXSTBlOXpORGYtSl91WFFiSzRIUURJRVEyWnpTOTlmNzRSMWVHc0NEU1B3LTRjUUJuQ0dmd0M1anNma3lHU3FENkxHWGZMblZmbmRvM0ZQTVBJNk1SVk13Z3dWczFSNUJMOHZR?oc=5",
       "published": "Thu, 09 Oct 2025 17:28:42 GMT",
       "ts": 1760030922.0,
-      "image": ""
-    },
-    {
-      "sport": "tennis",
-      "source": "GNews Tennis Live",
-      "title": "China Open 2026 Scores | Latest Scores & Live Updates - WTA Tennis",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LOFQwdGNNdUQwb0dCTnJaYTNvc0JSRGFfT3Y4SkFLX3Rud0Raa2pIVWFfNUl2ZGJZY21pNFBwSW9GbF9rbWp6M3pzZVhVSV82QVE3dkFRc25lY1ZWemRrdHdxazExV3N0R3dYVV93TQ?oc=5",
-      "published": "Thu, 09 Oct 2025 17:11:14 GMT",
-      "ts": 1760029874.0,
-      "image": ""
-    },
-    {
-      "sport": "tennis",
-      "source": "GNews Tennis Live",
-      "title": "Bad Homburg Open powered by Solarwatt 2026 Scores | Latest Scores & Live Updates - WTA Tennis",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xLXRwalhic1VGUjNCdzR5YkpmYWJtbkhfYUg5WTNRWUdPZ0ZRN09SWkZZT1Z3QWJYdWk1OG02ZzZwUzQ0SVE5LUE5MTZpdVZtT1JwckVMeUljcVZ0TmFUamNoV2x4RlNlV3JDWkZMeEdpVGxX?oc=5",
-      "published": "Thu, 09 Oct 2025 15:39:50 GMT",
-      "ts": 1760024390.0,
       "image": ""
     }
   ]
