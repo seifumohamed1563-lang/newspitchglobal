@@ -25,8 +25,7 @@
 </main>
 <nav class="bottom"><button class="active" onclick="switchTab('home',document.querySelector('[data-tab=home]'))"><span>🏠</span>Home</button><button onclick="switchTab('videos',document.querySelector('[data-tab=videos]'))"><span>🎬</span>Videos</button><button onclick="switchTab('live',document.querySelector('[data-tab=live]'))"><span>📡</span>Live</button><button onclick="showSaved()"><span>⭐</span>Saved</button><button onclick="showProfile()"><span>👤</span>Account</button></nav>
 <script>
-// Existing Cloudflare Worker account API and RSS feed worker.
-const API_BASE='https://newspitchglobal-api.seifumohamed1563.workers.dev';
+// Existing Cloudflare Worker account API and RSS feed worker
 const RSS_WORKER='https://rss-feed.seifumohamed1563.workers.dev/';
 const TOKEN_KEY='npg_session_v1',CACHE_KEY='npg_content_cache_v3',SEEN_KEY='npg_seen_links_v3';
 let activeTab='home',newsCategory='World News',contentCache=JSON.parse(localStorage.getItem(CACHE_KEY)||'{"news":[],"sports":[],"videos":[],"live":[]}'),seen=JSON.parse(localStorage.getItem(SEEN_KEY)||'[]'),saved=JSON.parse(localStorage.getItem('npg_saved_v2')||'[]'),likes=JSON.parse(localStorage.getItem('npg_likes_v1')||'{}'),subscriptions=JSON.parse(localStorage.getItem('npg_subscriptions_v1')||'[]'),notifications=JSON.parse(localStorage.getItem('npg_notifications_v1')||'[]'),busy=false;
