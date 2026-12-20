@@ -1,20 +1,299 @@
 {
   "app": "NewsPitchGlobal",
-  "updated_at": "2026-12-20T20:38:24.943474+00:00",
+  "updated_at": "2026-12-20T23:49:41.648399+00:00",
   "matches": [
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Source: Cowboys' Pickens benched for 1st series for disciplinary reasons",
+      "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
+      "published": "Sun, 20 Dec 2026 18:43:22 EST",
+      "ts": 1797810202.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Sources: Eagles' Milton has high ankle sprain, rest of season in jeopardy",
+      "url": "https://www.espn.com/nfl/story/_/id/50842348/sources-eagles-joe-milton-iii-high-ankle-sprain",
+      "published": "Sun, 20 Dec 2026 18:43:22 EST",
+      "ts": 1797810202.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Hopper loses front teeth, but Packers still show plenty of bite in win over Dolphins",
+      "url": "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins",
+      "published": "Sun, 20 Dec 2026 18:43:22 EST",
+      "ts": 1797810202.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Hit hard by injuries, Bears set to bring back DB Gardner-Johnson",
+      "url": "https://www.espn.com/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson",
+      "published": "Sun, 20 Dec 2026 18:43:22 EST",
+      "ts": 1797810202.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Commanders' Quinn says he's not thinking about job security after loss to Falcons",
+      "url": "https://www.espn.com/nfl/story/_/id/50842522/commanders-coach-dan-quinn-not-thinking-job-security",
+      "published": "Sun, 20 Dec 2026 18:43:22 EST",
+      "ts": 1797810202.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Falcons stun Commanders despite London, Robinson being sidelined with injuries",
+      "url": "https://www.espn.com/nfl/story/_/id/50839214/falcons-wr-drake-london-suffers-concussion-commanders",
+      "published": "Sun, 20 Dec 2026 18:43:22 EST",
+      "ts": 1797810202.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "Giants' rare rally puts them on verge of first NFC East title since 2011",
+      "url": "https://www.espn.com/nfl/story/_/id/50842266/giants-rare-rally-puts-verge-nfc-east-title",
+      "published": "Sun, 20 Dec 2026 18:43:22 EST",
+      "ts": 1797810202.0,
+      "image": ""
+    },
+    {
+      "sport": "american-football",
+      "source": "ESPN NFL",
+      "title": "QB Sanders takes blame for Browns' loss: 'Can't overcome three turnovers'",
+      "url": "https://www.espn.com/nfl/story/_/id/50842523/qb-shedeur-sanders-takes-blame-browns-loss-giants-3-turnovers",
+      "published": "Sun, 20 Dec 2026 18:43:22 EST",
+      "ts": 1797810202.0,
+      "image": ""
+    },
     {
       "sport": "football",
       "source": "BBC Football",
       "title": "Ipswich sack manager O'Neil after just six months",
       "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 20:18:17 GMT",
-      "ts": 1797797897.0,
+      "published": "Sun, 20 Dec 2026 22:54:58 GMT",
+      "ts": 1797807298.0,
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2927/live/85424d60-fcae-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
+      "url": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
+      "published": "Sun, 20 Dec 2026 17:50:08 EST",
+      "ts": 1797807008.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "VAR review: Man United fortunate to get penalty decision",
+      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+      "published": "Sun, 20 Dec 2026 17:50:08 EST",
+      "ts": 1797807008.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 22:48:41 GMT",
+      "ts": 1797806921.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a770/live/18cd3a70-fcb1-11f1-be28-a1b0fc90eb15.png"
+    },
+    {
+      "sport": "football",
       "source": "Sky Sports",
-      "title": "Ipswich latest: Keane says Ipswich 'lost trust' in O'Neil",
+      "title": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
+      "url": "https://www.skysports.com/football/news/12040/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
+      "published": "Sun, 20 Dec 2026 22:45:00 GMT",
+      "ts": 1797806700.0,
+      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
+      "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
+      "published": "Sun, 20 Dec 2026 17:29:14 EST",
+      "ts": 1797805754.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Pochettino: Bottom three a 'disaster' but Man United will survive",
+      "url": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
+      "published": "Sun, 20 Dec 2026 17:29:14 EST",
+      "ts": 1797805754.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401882763",
+      "published": "Sun, 20 Dec 2026 17:29:14 EST",
+      "ts": 1797805754.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Cristiano Ronaldo fails to edge closer to 1,000 goals, but notches crucial assist",
+      "url": "https://www.espn.com/soccer/story/_/id/50839529/cristiano-ronaldo-goals-assist-al-nassr-1000",
+      "published": "Sun, 20 Dec 2026 17:29:14 EST",
+      "ts": 1797805754.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "Sundowns' Arthur has emergency surgery after head injury in training",
+      "url": "https://www.espn.com/espn/story/_/id/50837365/mamelodi-sundowns-arthur-sales-undergoes-emergency-surgery-head-injury-training",
+      "published": "Sun, 20 Dec 2026 17:29:14 EST",
+      "ts": 1797805754.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "ESPN Soccer",
+      "title": "O'Neil sacked by Ipswich as fear of Premier League relegation hots up",
+      "url": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
+      "published": "Sun, 20 Dec 2026 17:29:14 EST",
+      "ts": 1797805754.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Stars expect Rantanen to miss some time after shot puck strikes hand",
+      "url": "https://www.espn.com/nhl/story/_/id/50838955/stars-place-mikko-rantanen-injured-reserve",
+      "published": "Sun, 20 Dec 2026 17:29:00 EST",
+      "ts": 1797805740.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Source: 76ers' Embiid (ankle) to be reevaluated in one week",
+      "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week",
+      "published": "Sun, 20 Dec 2026 17:04:57 EST",
+      "ts": 1797804297.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Magic's Bitadze out for season with ruptured pectoral tendon",
+      "url": "https://www.espn.com/nba/story/_/id/50839858/magic-bitadze-season-ruptured-pectoral-tendon",
+      "published": "Sun, 20 Dec 2026 17:04:57 EST",
+      "ts": 1797804297.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Grizzlies rookie Boozer on verge of return from ankle injury",
+      "url": "https://www.espn.com/nba/story/_/id/50840353/grizzlies-rookie-boozer-verge-return-ankle-injury",
+      "published": "Sun, 20 Dec 2026 17:04:57 EST",
+      "ts": 1797804297.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "In final outing as teenager, Flagg pours in 48 points in Mavericks victory",
+      "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
+      "published": "Sun, 20 Dec 2026 17:04:57 EST",
+      "ts": 1797804297.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Short-handed Lakers stay 'connected,' close road trip with victory in Denver",
+      "url": "https://www.espn.com/nba/story/_/id/50835675/shorthanded-lakers-rely-total-team-effort-victory",
+      "published": "Sun, 20 Dec 2026 17:04:57 EST",
+      "ts": 1797804297.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "NBA to strip Bucks of two first-round picks over Trent deal",
+      "url": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
+      "published": "Sun, 20 Dec 2026 17:04:57 EST",
+      "ts": 1797804297.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Injury-ravaged Thunder lose Mitchell for year with torn ACL, MCL",
+      "url": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
+      "published": "Sun, 20 Dec 2026 17:04:57 EST",
+      "ts": 1797804297.0,
+      "image": ""
+    },
+    {
+      "sport": "basketball",
+      "source": "ESPN NBA",
+      "title": "Love and basketball: A'ja Wilson, Bam Adebayo are engaged, expecting first child",
+      "url": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
+      "published": "Sun, 20 Dec 2026 17:04:57 EST",
+      "ts": 1797804297.0,
+      "image": ""
+    },
+    {
+      "sport": "golf",
+      "source": "GNews Golf Live",
+      "title": "2026 PNC Championship highlights: David Duval, son Brady win by 2 - Golfweek",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM2xTYkVyZ2k2YlYxUlRadTE5SzlQZmF4LXpVVkVEYkJzRURLR0hwTzYxSV9jWmdSSXYxXzkxaF9EejY4NnkzeWx2UFpzQWd6VHFsWURnS2xZN0FCdHhZZFFfVEFES0ZRYmVOcDFFby1vYl9rTWp1ZGUtSDBKbndERjI4Z01hY1F1eDVjazBsYnNQbFAwV0FDNmM3SUV1QkNvUWtRRGxsWERONWRsQktxRGJ4aGdoQ1JQTXFfWEdmanVCc1pkMDdrcVhwVE81ZlFFOFE?oc=5",
+      "published": "Sun, 20 Dec 2026 21:41:00 GMT",
+      "ts": 1797802860.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 21:30:14 GMT",
+      "ts": 1797802214.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4044/live/a25796e0-fcb7-11f1-95bb-413e7878ef9a.jpg"
+    },
+    {
+      "sport": "football",
+      "source": "BBC Football",
+      "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 21:04:39 GMT",
+      "ts": 1797800679.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "sport": "golf",
+      "source": "GNews Golf Live",
+      "title": "2026 PNC Championship leaderboard, live updates for Sunday's final round - Central Oregon Daily",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNc0tKWFJYZjljZG1vYkt4eWZMbkZCTE55dXRVS3NBanROTUxfN1VLUDZueUJYZ1IzVFR6dzJVVm5QMkZiZjgwS0FFSUZ5RXo4QzFYVTMzUUc5bDVENFhRc3FENGFfUE5JY2J2RkZnaS05b0x5MUpIaTFnTVVHS19TYlcwYzNmRjhVRklrRDZDX1ZCMFBuckxxN1RJX1BfcXRFd0w4UjJaZjFqd0QtOFFOdzhGcVdRVFBmTGVsZjR4YXc0NllHTUQ1eUpNUlhldTJJUWlFQ2hXTnZ5OEkxVU5zWGNiQWFJczFyMzYwQzVBXzRVSUVl?oc=5",
+      "published": "Sun, 20 Dec 2026 21:03:52 GMT",
+      "ts": 1797800632.0,
+      "image": ""
+    },
+    {
+      "sport": "football",
+      "source": "Sky Sports",
+      "title": "Ipswich latest: Three candidates in running for manager's job",
       "url": "https://www.skysports.com/football/live-blog/12040/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
       "published": "Sun, 20 Dec 2026 20:09:00 GMT",
       "ts": 1797797340.0,
@@ -23,20 +302,11 @@
     {
       "sport": "football",
       "source": "BBC Football",
-      "title": "Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas",
+      "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
       "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 20:03:21 GMT",
       "ts": 1797797001.0,
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "sport": "football",
-      "source": "Sky Sports",
-      "title": "Brighton thrash Ipswich to increase pressure on O'Neil",
-      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
-      "published": "Sun, 20 Dec 2026 19:55:00 GMT",
-      "ts": 1797796500.0,
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-diego-gomez-brighton_7438324.jpg?20261220144447"
     },
     {
       "sport": "football",
@@ -46,15 +316,6 @@
       "published": "Sun, 20 Dec 2026 19:49:00 GMT",
       "ts": 1797796140.0,
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-matheus-cunha-man-utd_7438717.jpg?20261220183649"
-    },
-    {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 19:13:16 GMT",
-      "ts": 1797793996.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/450a/live/9aebd100-fcb2-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "sport": "football",
@@ -84,6 +345,60 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed08/live/4e0d0160-fca3-11f1-b58d-1b7a227a3a13.jpg"
     },
     {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "McDavid matches Mario: First to 80 by holidays since '92 Lemieux",
+      "url": "https://www.espn.com/nhl/story/_/id/50838636/connor-mcdavid-1st-80-points-holidays-lemieux",
+      "published": "Sun, 20 Dec 2026 13:36:35 EST",
+      "ts": 1797791795.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Ex-NHL goaltender Niemi, who helped end Blackhawks' Cup drought, dies at 43",
+      "url": "https://www.espn.com/nhl/story/_/id/50837060/former-nhl-goaltender-antti-niemi-dies-age-43",
+      "published": "Sun, 20 Dec 2026 13:36:35 EST",
+      "ts": 1797791795.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Capitals' Jenner week-to-week with finger fracture",
+      "url": "https://www.espn.com/nhl/story/_/id/50819258/capitals-boone-jenner-week-week-finger-fracture",
+      "published": "Sun, 20 Dec 2026 13:36:35 EST",
+      "ts": 1797791795.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Bowness watches Jackets' OT win from press box due to ongoing health issue",
+      "url": "https://www.espn.com/nhl/story/_/id/50815800/ongoing-health-issue-keeps-blue-jackets-rick-bowness-away",
+      "published": "Sun, 20 Dec 2026 13:36:35 EST",
+      "ts": 1797791795.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "Ovechkin asked to be left off All-Star ballot: Wouldn't be 'fair' to take spot",
+      "url": "https://www.espn.com/nhl/story/_/id/50809771/sources-alex-ovechkin-asked-left-nhl-all-star-ballot",
+      "published": "Sun, 20 Dec 2026 13:36:35 EST",
+      "ts": 1797791795.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "🏆 NHL Awards Watch: Cole Hutson-mania has arrived",
+      "url": "https://www.espn.com/nhl/story/_/id/50780742/2026-27-nhl-awards-watch-ranking-ballots-hart-norris-calder-vezina-selke",
+      "published": "Sun, 20 Dec 2026 13:36:35 EST",
+      "ts": 1797791795.0,
+      "image": ""
+    },
+    {
       "sport": "football",
       "source": "Sky Sports",
       "title": "Arsenal edge thriller to leave Man Utd bottom at Christmas",
@@ -102,13 +417,67 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f40e/live/a8cd6a30-fc9f-11f1-b58d-1b7a227a3a13.jpg"
     },
     {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "Teenager Van den Berg gives Celtic glimpse of life without McGregor",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c60rrwznr0wzo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 18:08:06 GMT",
-      "ts": 1797790086.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/0eb13f20-fca0-11f1-b58d-1b7a227a3a13.jpg"
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "Sources: Angels significantly pare down candidate list for head of baseball ops",
+      "url": "https://www.espn.com/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops",
+      "published": "Sun, 20 Dec 2026 13:12:38 EST",
+      "ts": 1797790358.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "MLB does away with Pride Night uniforms, cites 'needless, counterproductive controversy'",
+      "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
+      "published": "Sun, 20 Dec 2026 13:12:38 EST",
+      "ts": 1797790358.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "After liaison to Latino players resigns, MLBPA chief defends union solidarity",
+      "url": "https://www.espn.com/mlb/story/_/id/50822637/mlbpa-meyer-rips-owners-view-latino-players-break-ranks",
+      "published": "Sun, 20 Dec 2026 13:12:38 EST",
+      "ts": 1797790358.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "Sources: MLB, union stick to details as lockout talks end for 2026",
+      "url": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement",
+      "published": "Sun, 20 Dec 2026 13:12:38 EST",
+      "ts": 1797790358.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "Japanese sensation Oda, 18, to pitch in NPB ahead of potential MLB move",
+      "url": "https://www.espn.com/mlb/story/_/id/50816115/mlb-hopeful-shoki-oda-pitch-npb-yomiuri-giants",
+      "published": "Sun, 20 Dec 2026 13:12:38 EST",
+      "ts": 1797790358.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "Skenes denies long-term deal with Pirates is 'off the board'",
+      "url": "https://www.espn.com/mlb/story/_/id/50801161/paul-skenes-says-extension-pirates-not-board",
+      "published": "Sun, 20 Dec 2026 13:12:38 EST",
+      "ts": 1797790358.0,
+      "image": ""
+    },
+    {
+      "sport": "tennis",
+      "source": "GNews Tennis Live",
+      "title": "Nicola Ion Amadatus Admiraal live score and H2H results - Sofascore",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZnhVUjlXWjZhY0lXTy1EemZXWEFaMm1Zb1cyNXNYTHBjeWFHMEFYZmJsMUhpUjA0ZXZFdW11cUZRLWlTUEE0bkNhZHo0dFVsenRKa3VhYnJGZEswaGZMOGxXM2swTl9haWNqbzdvdlA4ZURNdDAxWWxyNXRyNS1CdlVFUQ?oc=5",
+      "published": "Sun, 20 Dec 2026 18:11:00 GMT",
+      "ts": 1797790260.0,
+      "image": ""
     },
     {
       "sport": "football",
@@ -120,21 +489,21 @@
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-rangers-ryan-naderi_7438672.jpg?20261220175720"
     },
     {
-      "sport": "football",
-      "source": "BBC Football",
-      "title": "Moyes questions desire as Everton's season continues to drift",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 17:50:14 GMT",
-      "ts": 1797789014.0,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00b1/live/920a2510-fc8e-11f1-9ed3-398e6ca8259e.jpg"
-    },
-    {
       "sport": "cricket",
       "source": "GNews Cricket Live",
       "title": "PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary - Cricbuzz",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTdlZS1jMGJqelhHLUVrTk84U2tMclJHU1hjRVM3aUJhQk4wY3otektPemJfRFNxbGx0MTNUbURTZXdEUkpGbmM0cFhtVWctRnVnUmZTeVVGNWNXM3Exd0NLa2dWT0VyQ0YwMm9fV3JUUEhreVV6OEw3aEc5aTQ5WGZGNThzSVFXVkI2WHFpSXA3Z3RLYjAxajF0bUVKampCVlFz?oc=5",
       "published": "Sun, 20 Dec 2026 17:46:14 GMT",
       "ts": 1797788774.0,
+      "image": ""
+    },
+    {
+      "sport": "hockey",
+      "source": "ESPN NHL",
+      "title": "NHL Tonight: Morning hockey! Plus keys to all eight other games",
+      "url": "https://www.espn.com/nhl/story/_/id/50827932/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
+      "published": "Sun, 20 Dec 2026 12:30:21 EST",
+      "ts": 1797787821.0,
       "image": ""
     },
     {
@@ -158,37 +527,37 @@
     {
       "sport": "golf",
       "source": "GNews Golf Live",
-      "title": "2026 PNC Championship leaderboard, live updates for Sunday's final round - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbEdrUFN4enBFVllLZXZHUlFsYXh4WUFEQzRTRFFyVU01TlNXNnIyZEVxbUpWT3NHc1BwOGRldEpuM3BMU3dZd2E2dFdKdDVRRGE1RTZ3d3VVVXlxdmxmeHhYZElwaWJ2T2gteUlzRFdqNGZUVjhsVVVESXZ1cGY3SDJIMmhnSWt3bXBaYUN5VQ?oc=5",
-      "published": "Sun, 20 Dec 2026 12:01:20 GMT",
-      "ts": 1797768080.0,
-      "image": ""
-    },
-    {
-      "sport": "athletics",
-      "source": "GNews Athletics Olympics",
-      "title": "The Athletic’s NFL Simulator 2026: Live forecast of playoff picture and outcomes for every team - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdDZ1bXc2WHpRS0tsb25VdjhNWFRJQ3IzUmtHNTQtLVh4cFdkWTlGeE9MZlZaMWlzaURNQnNESHA2d1dCelV4eU1UVm1ObVpFbUVNNEFiOXE0dVNwYUtzTXlRbE5ncnN4eDBVYlJLckpRb0JLYUx5OEZNM2xHZWo4VFgxSnp6dFE?oc=5",
-      "published": "Sun, 20 Dec 2026 04:37:14 GMT",
-      "ts": 1797741434.0,
-      "image": ""
-    },
-    {
-      "sport": "golf",
-      "source": "GNews Golf Live",
-      "title": "2026 PNC Championship leaderboard, live updates, tee times for Saturday's Round 1 - Central Oregon Daily",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSGp4MWFMamZXS3hHTkktSm00Z3hZdk0yQmFieXdMd1JvaXJadWpOa0g0OG0wM3d3QmNlQTFtMnRSYm5jUFA5SFJxSnk4dkRwWnZjMWtDdlJoZVdTYlRKUHVHMFhtVUJ4VDZYcHdkWXZsTnhYTkFQSTlZTUtOdnFDUTM5T1RxZzZIUFhESGxySUZ5WTFDamItQ1FYUEdNeTFPanFNLXdQaGR3clI1ZXNFR3NfUTh2elR0UnBvbVVHaEJyOGk4NEMtVHBFYk5tYl9wWEFCdm1vTFA4RnR0VENUemFzMlBrTHJ0QXZNRkpZVm8yQUd0bTNsaW9VM1BhRDA?oc=5",
-      "published": "Sun, 20 Dec 2026 01:18:09 GMT",
-      "ts": 1797729489.0,
-      "image": ""
-    },
-    {
-      "sport": "golf",
-      "source": "GNews Golf Live",
       "title": "2026 PNC Championship leaderboard, live updates, tee times for Saturday's Round 1 - Golfweek",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcEVxaGx3YUMtb3ExM1ViYnRSQ0dZTjQxNXNKNWtHcWlVM1dUbTdjY011TUx1YnRGRG5SZ2g0UXp0UnlpN2h0c2tvM3ZlVmFablN1SWdwSF90dlZJNGpvSC1vckNEWFRacUxhampCc1FxUS1LMTZiQzRlbnZNSllVa1d0N3E1bEVXR0U0bEtDOUVJUFhPamRrQlJqei1tMEtsTDh4UHNqRmliempfejl2NGNYaGpIQVprNmpNOTY3b25jeU9CQVVmTDdyV0Zid2plT1E?oc=5",
       "published": "Sat, 19 Dec 2026 23:52:00 GMT",
       "ts": 1797724320.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "'That division stinks': State of the AL West, from best moves to biggest needs",
+      "url": "https://www.espn.com/mlb/story/_/id/50810378/al-west-state-mariners-rangers-astros-angels-athletics",
+      "published": "Sat, 19 Dec 2026 08:16:00 EST",
+      "ts": 1797686160.0,
+      "image": ""
+    },
+    {
+      "sport": "baseball",
+      "source": "ESPN MLB",
+      "title": "AL Central: Is Cleveland still the class of the division?",
+      "url": "https://www.espn.com/mlb/story/_/id/50809736/al-central-guardians-tigers-royals-twins-white-sox",
+      "published": "Sat, 19 Dec 2026 08:16:00 EST",
+      "ts": 1797686160.0,
+      "image": ""
+    },
+    {
+      "sport": "golf",
+      "source": "GNews Golf Live",
+      "title": "2026 PNC Championship leaderboard, live updates, tee times for Saturday's Round 1 - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaDZtTm95cGJ1UzhHVTAzWDRub05pN0plQVhCYlhJS1d0YkM0UzlOTnRNd0U5Ny0tcDNkdkJUM1RMWHRBcUMycm9wSUJwZDY2YW9GMVVKM0xzOHItdDNVYlJ3VEY3TU9tNTlOM3JRMXVBSUpBaTkyWmNJbHZYVTVzcjZuMTlIZHdmTTc3SXFLUXgzN1dfNVpZ?oc=5",
+      "published": "Sat, 19 Dec 2026 12:02:11 GMT",
+      "ts": 1797681731.0,
       "image": ""
     },
     {
@@ -201,12 +570,30 @@
       "image": ""
     },
     {
-      "sport": "tennis",
-      "source": "GNews Tennis Live",
-      "title": "Nicola Ion Amadatus Admiraal live score and H2H results - Sofascore",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZnhVUjlXWjZhY0lXTy1EemZXWEFaMm1Zb1cyNXNYTHBjeWFHMEFYZmJsMUhpUjA0ZXZFdW11cUZRLWlTUEE0bkNhZHo0dFVsenRKa3VhYnJGZEswaGZMOGxXM2swTl9haWNqbzdvdlA4ZURNdDAxWWxyNXRyNS1CdlVFUQ?oc=5",
-      "published": "Thu, 17 Dec 2026 13:39:01 GMT",
-      "ts": 1797514741.0,
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Ferrari rocked by second senior departure in a week as Togninalli leaves",
+      "url": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur",
+      "published": "Fri, 18 Dec 2026 05:45:51 EST",
+      "ts": 1797590751.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Ex-agent of motocross stars Jett, Hunter Lawrence found guilty of wire fraud",
+      "url": "https://www.espn.com/racing/story/_/id/50812360/jett-hunter-lawrence-agent-lucas-mirtl-trial-verdict",
+      "published": "Thu, 17 Dec 2026 19:09:46 EST",
+      "ts": 1797552586.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Connor Zilisch's rookie Cup campaign took him from prodigy to preaching patience",
+      "url": "https://www.espn.com/racing/nascar/story/_/id/50782797/connor-zilisch-nascar-rookie",
+      "published": "Thu, 17 Dec 2026 10:07:39 EST",
+      "ts": 1797520059.0,
       "image": ""
     },
     {
@@ -225,6 +612,51 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPUGtEaWdsamdROXk2el9CdVFSSWJ4bWZyTkdMa054Z2dRZ1BWYm5YUENVc2Q4S01QdnBOUUVJUjdVOGJWWllOZGV6N0V1V2l2Z3JDeGxiYmhORFg3aUY2U1RNVjRfc3pGODR1ZFlYMlB4Zw?oc=5",
       "published": "Thu, 17 Dec 2026 08:00:00 GMT",
       "ts": 1797494400.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Ferrari CEO won't comment on Horner links but says 'big name' not needed",
+      "url": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna",
+      "published": "Wed, 16 Dec 2026 12:08:28 EST",
+      "ts": 1797440908.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Long-time Verstappen engineer to start as McLaren chief racing officer in July",
+      "url": "https://www.espn.com/f1/story/_/id/50790393/max-verstappen-gianpiero-lambiase-red-bull-mclaren",
+      "published": "Tue, 15 Dec 2026 20:57:12 EST",
+      "ts": 1797386232.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Trial begins for motocross stars' agent charged with wire fraud",
+      "url": "https://www.espn.com/racing/story/_/id/50784642/trial-begins-motocross-stars-agent-wire-fraud",
+      "published": "Tue, 15 Dec 2026 16:59:07 EST",
+      "ts": 1797371947.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Brundle: Hamilton and Leclerc will be 'pretty shocked' by Vasseur exit",
+      "url": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari",
+      "published": "Tue, 15 Dec 2026 14:13:36 EST",
+      "ts": 1797362016.0,
+      "image": ""
+    },
+    {
+      "sport": "motorsport",
+      "source": "ESPN F1",
+      "title": "Hamilton pays tribute to Vasseur: F1 career wouldn't look the same without him",
+      "url": "https://www.espn.com/f1/story/_/id/50789233/lewis-hamilton-fred-vasseur-ferrari-exit",
+      "published": "Tue, 15 Dec 2026 09:59:24 EST",
+      "ts": 1797346764.0,
       "image": ""
     },
     {
@@ -264,12 +696,12 @@
       "image": ""
     },
     {
-      "sport": "golf",
-      "source": "GNews Golf Live",
-      "title": "2026 Rocket Classic leaderboard, live updates, Michael Brennan 8 straight birdies - Central Oregon Daily",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYlgxQUloV2tlZC1OUDNhMmpkQ0szNTJ6NW1lN1hJSWpxamNNckkzb0ZMRm1NV29mQ1JWU2psVlVaWTZHOTBLQnRkU0RrSzdPVEY1a19TcG1mcUUxWC1fOFE2NlhjTUFyWlI2VHF6M0w2UUZ5THdjVmFjTVRlYk54VnNMc2tDdzNManhWZGp0eEQ3TjVKVGpuc1VGcERTREFwOUg3RS13WEROU2M2UDlKWVBWOU5FU1ZKZG9SOEswZm1aLTRmZ00yeEhNQXRGT0MtNmpkNU1DNGNtVWpTRFJfeDdkVmtnY011c1k3ZWFTUU9wVkVJLTFrQVluR3BHSVcw?oc=5",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "ts": 1796803200.0,
+      "sport": "mma-boxing",
+      "source": "GNews UFC Boxing Live",
+      "title": "How To Watch Fury vs Joshua - UFC.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBanlMNFNncHZtMmZlUDEzckdYUE10eFlGeHNOeTFvUE1DWmRzbjF6T3Q2UUF4TTVrR2hTSGQxTVpqeEp6ODNHSEtfdl9BUUFFUGpNamRKT2wwTGpYT1czTHFn?oc=5",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "ts": 1796976000.0,
       "image": ""
     },
     {
@@ -354,6 +786,15 @@
       "image": ""
     },
     {
+      "sport": "athletics",
+      "source": "GNews Athletics Olympics",
+      "title": "Dakar 2026 Youth Olympic Games: How to watch day eight live – full schedule and medal events for Sunday 8 November - Olympic Channel",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWVkem1pRmtwWUNjMjhERm1SRE10V0RDdERycVB6R2pZWDM0NkZzVGhjT0Y5NHluRFp5U3dXVlhRNFJMUWNyMjdsYWhiVDEtbzczd1RHYWhfTHJaUC1JS2o3RXBBenhMbWJoSTBjZzFmQWhzSlVfZ3NUTDVlMzNfZENweXhnRmN4VFRLaHdFNnNUNUdKZzdVTEZqeVZVd05WMWFGU0pRUXo?oc=5",
+      "published": "Sun, 08 Nov 2026 08:00:00 GMT",
+      "ts": 1794124800.0,
+      "image": ""
+    },
+    {
       "sport": "mma-boxing",
       "source": "GNews UFC Boxing Live",
       "title": "Zuffa Boxing 12 Results & Scorecards - UFC.com",
@@ -399,21 +840,21 @@
       "image": ""
     },
     {
-      "sport": "athletics",
-      "source": "GNews Athletics Olympics",
-      "title": "20th Asian Games Aichi-Nagoya 2026: All athletics results and medallists live - Olympics",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczVTTGRaclFzN3BOalZVaE5Ca2RDWW5Xb0JaQkpMUUNadXJ2OUV0VjlnUXNUQl9pNXVsZ0dUVXUxMTNRWHdCNjFmclFpZHcxLVU4WVNKSzF4ekVuZHJSN2t3UlVRZWxqcFBTVFhkVFhmZnY5N0REenlHNnF0Z25GbkcteG5STG9ENDUzRGN4bC1qY0pHTl95UWR0YkdVaVE5X19rVEZfZmZuX0pPdXRsOENn?oc=5",
-      "published": "Tue, 29 Sep 2026 07:00:00 GMT",
-      "ts": 1790665200.0,
-      "image": ""
-    },
-    {
       "sport": "mma-boxing",
       "source": "GNews UFC Boxing Live",
       "title": "Zuffa Boxing 11 Results + Scorecards - UFC.com",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03cWg4MmxEaG43ZUZvdFVEYnM1Ym05MVdyUTFjUTRnaHNYV1VtN1R5U1BtRi1XaklRUEEzdVZHTUhCd29rNlFSX0g5cjBhOWdjS2J6M1dtMFhtazV6?oc=5",
       "published": "Sat, 26 Sep 2026 07:00:00 GMT",
       "ts": 1790406000.0,
+      "image": ""
+    },
+    {
+      "sport": "athletics",
+      "source": "GNews Athletics Olympics",
+      "title": "20th Asian Games Aichi-Nagoya 2026: All athletics results and medallists live - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczVTTGRaclFzN3BOalZVaE5Ca2RDWW5Xb0JaQkpMUUNadXJ2OUV0VjlnUXNUQl9pNXVsZ0dUVXUxMTNRWHdCNjFmclFpZHcxLVU4WVNKSzF4ekVuZHJSN2t3UlVRZWxqcFBTVFhkVFhmZnY5N0REenlHNnF0Z25GbkcteG5STG9ENDUzRGN4bC1qY0pHTl95UWR0YkdVaVE5X19rVEZfZmZuX0pPdXRsOENn?oc=5",
+      "published": "Tue, 22 Sep 2026 14:32:22 GMT",
+      "ts": 1790087542.0,
       "image": ""
     },
     {
@@ -513,15 +954,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qLVEzUXFabEpqdUV0WEVwalVyXzZxQmd5cXZ5SWc4RjhQUUh2SHpiMHNrLUl5NGdxS19iaHB0WW53NzlKME95UHRybDBUbFhLWWl0dFM1eWZkTXdfZFMxc3E5c3RTUQ?oc=5",
       "published": "Sun, 02 Aug 2026 07:00:00 GMT",
       "ts": 1785654000.0,
-      "image": ""
-    },
-    {
-      "sport": "mma-boxing",
-      "source": "GNews UFC Boxing Live",
-      "title": "Results + Scorecards | Zuffa Boxing 09: Berlanga vs Butler - UFC.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWGNPYVhSbk5vTlFjbHc2V3NuaEJBR0ZqYlBGT1cyVHctM2w5SFJ3Z0FxSThRYldUV3gtdnVTdGlSWXota29hRmlXY3hzQWNvQ3UwNnBIOEozTl9FY0MxcTBkcENDNFV4d0tDLXBTcGp6Z21QenFjOExwdDJ3T0d0dDR4bXEtdWlabU0xVTlPRllRUQ?oc=5",
-      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "ts": 1785135600.0,
       "image": ""
     },
     {
