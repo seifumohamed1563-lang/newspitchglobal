@@ -334,7 +334,7 @@ let npgFirstSync = true;
 async function syncFeedDelta() {
   if (document.hidden || (typeof loading !== "undefined" && loading)) return;
   try {
-    const res = await fetch("./feed.json?t=" + Date.now(), { cache: "no-store" });
+  const res = await fetch("https://rss-feed.seifumohamed1563.workers.dev/?type=feed&t=" + Date.now(), { cache: "no-store" });
     if (!res.ok) return;
     const data = await res.json();
     const raw = Array.isArray(data.items) ? data.items : [];
