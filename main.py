@@ -126,4 +126,4 @@ WORLD_COUNTRIES_2_EACH = [
     {"name": "KAN 11", "query": "KAN 11 live", "region": "Israel", "category": "news"},
     {"name": "WION", "query": "WION live", "region": "India", "category": "news"},
     {"name": "NDTV 24x7", "query": "NDTV 24x7 live", "region": "India", "category": "news"},
-    {"name": "Geo News", "query": "Geo News live", "region":
+{"name": "Geo News", "query": "Geo News live", "region": "PK", "category": "news"},
