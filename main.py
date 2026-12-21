@@ -127,3 +127,13 @@ WORLD_COUNTRIES_2_EACH = [
     {"name": "WION", "query": "WION live", "region": "India", "category": "news"},
     {"name": "NDTV 24x7", "query": "NDTV 24x7 live", "region": "India", "category": "news"},
 {"name": "Geo News", "query": "Geo News live", "region": "PK", "category": "news"},]
+@app.get("/health")
+def health():
+    return {"status": "ok"}
+
+@app.get("/live-videos")
+def live_videos(category: str | None = None, region: str | None = None):
+    return {
+        "channels": ETHIOPIA_OROMIA_CHANNELS + WORLD_COUNTRIES_2_EACH,
+        "filters": {"category": category, "region": region},
+    }
